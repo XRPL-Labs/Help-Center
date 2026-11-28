@@ -23,10 +23,10 @@ The first time you tap **Swap**, Xaman shows you a short notice about how swaps 
 
 2. Read the notice, and tap **I understand**. The provider screen opens.
 
-<figure><img src="../.gitbook/assets/swap-notice-i-understand-2x.png" alt="The Swap notice explaining that swaps run on the XRP Ledger, with the I understand button marked" width="375"><figcaption><p>Read the notice before you tap I understand</p></figcaption></figure>
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FHOstcBVyvNIMxm1glB1I%2Fswap-notice-i-understand-2x.png?alt=media&#x26;token=1baf918e-7225-46c6-86b2-f9eab6511470" alt="The Swap notice explaining that swaps run on the XRP Ledger, with the I understand button marked" width="375"><figcaption><p>Read the notice before you tap I understand</p></figcaption></figure>
 
-3. Select the provider you want to use. **Save & Start** becomes available.
-4. Tap **Save & Start**. The swap screen of your provider opens.
+2. Select the provider you want to use. **Save & Start** becomes available.
+3. Tap **Save & Start**. The swap screen of your provider opens.
 
 The notice is worth a moment of your time, since it explains who does what in a swap. Your swap runs on the XRP Ledger's own built-in exchange: its decentralized exchange (DEX) and its automated market makers (AMMs). Xaman and the swap providers give you a screen to use that exchange, and nothing more. Your funds stay in your own account and under your control the whole time, and neither Xaman nor any provider can reach them.
 
