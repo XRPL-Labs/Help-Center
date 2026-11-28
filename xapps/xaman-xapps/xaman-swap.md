@@ -1,5 +1,6 @@
 ---
 description: How to swap one token for another, and what to check before you sign
+hidden: true
 ---
 
 # Xaman Swap
