@@ -1,5 +1,7 @@
 ---
 description: How to choose your swap provider, and how to change it later
+hidden: true
+noIndex: true
 ---
 
 # Swap
