@@ -52,7 +52,7 @@ You can switch to a different provider at any time. Your choice only changes whi
 1. On the Home screen, tap **Swap**.
 2. Tap the settings icon in the top right corner. The provider screen opens.
 
-<figure><img src="../.gitbook/assets/swap-provider-icon-2x.png" alt="The Swap screen, with the provider settings icon in the top right corner marked" width="375"><figcaption><p>The top-right icon changes your swap provider</p></figcaption></figure>
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FUR5K5P0jKtJMdgcZg18u%2Fswap-provider-icon-2x.png?alt=media&#x26;token=7717cce4-9535-4f86-bc67-1f9bef52eb79" alt="The Swap screen, with the provider settings icon in the top right corner marked" width="375"><figcaption><p>The top-right icon changes your swap provider</p></figcaption></figure>
 
 3. Select the provider you want to use.
 4. Tap **Save & Start**.
