@@ -139,6 +139,7 @@
 
 ## Using the Xaman app
 
+* [Swapping tokens from the Home screen](using-the-xaman-app/swapping-tokens-from-the-home-screen.md)
 * [Understanding the Settings Options](using-the-xaman-app/understanding-the-settings-options/README.md)
   * [Events screen](using-the-xaman-app/understanding-the-settings-options/events-screen.md)
   * [Security screen](using-the-xaman-app/understanding-the-settings-options/security-screen.md)
@@ -162,7 +163,6 @@
   * [DEX Trade](xapps/xaman-xapps/dex-trade/README.md)
     * [The price difference between selling and buying is too high](xapps/xaman-xapps/dex-trade/the-price-difference-between-selling-and-buying-is-too-high.md)
   * [Path Finding](xapps/xaman-xapps/path-finding.md)
-  * [Swap](xapps/xaman-xapps/swap.md)
 * [XRPL Services](xapps/xrpl-services/README.md)
   * [Token Trasher](xapps/xrpl-services/token-trasher/README.md)
     * [How to remove a Trust Line](xapps/xrpl-services/token-trasher/how-to-remove-a-trust-line.md)
