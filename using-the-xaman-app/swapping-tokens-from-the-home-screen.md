@@ -1,7 +1,5 @@
 ---
 description: What the Swap button does, and how to choose or change your swap provider
-hidden: true
-noIndex: true
 ---
 
 # Swapping tokens from the Home screen
