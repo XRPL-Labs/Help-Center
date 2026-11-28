@@ -162,6 +162,7 @@
   * [DEX Trade](xapps/xaman-xapps/dex-trade/README.md)
     * [The price difference between selling and buying is too high](xapps/xaman-xapps/dex-trade/the-price-difference-between-selling-and-buying-is-too-high.md)
   * [Path Finding](xapps/xaman-xapps/path-finding.md)
+  * [Swap](xapps/xaman-xapps/swap.md)
 * [XRPL Services](xapps/xrpl-services/README.md)
   * [Token Trasher](xapps/xrpl-services/token-trasher/README.md)
     * [How to remove a Trust Line](xapps/xrpl-services/token-trasher/how-to-remove-a-trust-line.md)
