@@ -1,57 +1,56 @@
 ---
-description: Explaining a pre-funded Xaman card
+description: What a pre-funded card is, and how to claim the XRP that activates it
 ---
 
-# What is a "Pre-funded" Xaman card?
+# Pre-funded Xaman cards
 
-In case you were not aware, we offer a cold wallet for our users who are interested in the 'next level' of protection for their XRP Ledger (XRPL) account.
+Every new XRP Ledger (XRPL) account needs a little XRP before you can use it, to cover its reserve[^1]. One card in every set of Xaman cards comes pre-funded: we set aside enough XRP to activate its account, ready for you to claim. That saves you from buying XRP, or sending it from an exchange, before your cards are ready to use. You claim it in Xaman as part of importing the card, and it only takes a tap.
 
-If you've never heard about them or if you are interested in learning more, this article will provide you with all of the information you'll need.
+This article explains how pre-funding works, how to claim the XRP, and why you cannot spend it afterwards. If your cards have just arrived, [Setting up your Xaman cards](getting-started.md) takes you through the whole setup in order.
 
-{% content-ref url="xaman-tangem-cards.md" %}
-[xaman-tangem-cards.md](xaman-tangem-cards.md)
-{% endcontent-ref %}
+### How pre-funding works
 
-### How do I get a Xaman card?
+When we pack your order, we record the serial number of your pre-funded card. The first time you import that card, Xaman reads its serial number and checks whether XRP is waiting for it. If it is, Xaman offers to activate the card's account, and you claim the XRP with a tap. The XRP comes from us, straight to your card's new account, and you never need to share anything or send anything yourself.
 
-There is only one way get Xaman cards.
+Your pre-funded card becomes your Primary card, the one your XRP lives on, so it is the card to import first. Your Backup card only signs for your Primary account, so its own account never needs activating. Any extra cards in a bigger set are not pre-funded, so you activate each one yourself if you plan to use it as its own account.
 
-You can purchase two or more cards here:
+### Before you get started
 
-{% embed url="https://xaman.app/cards" %}
+* The pre-funded card from your order. It comes in a clear sleeve with an orange label telling you to import it first.
+* A phone with NFC, with NFC turned on.
+* The latest version of Xaman.
 
-### How does "pre-funding" work?
+<figure><img src="../.gitbook/assets/xaman-prepaid-label.png" alt="The orange label on the pre-funded card&#x27;s sleeve, which says to import this card first" width="375"><figcaption><p>This label marks your pre-funded card</p></figcaption></figure>
 
-1\) Order and pay for the cards.
+### Claim your pre-funded XRP
 
-2\) When we process your order, we pick one out of a box and scan the serial number of the card and record it on our systems.
+1. Import the card, as described in [Importing your Xaman card](...a-xaman-tangem-card.md).
+2. When the import finishes, tap **Activate your account**.
 
-3 When you receive the cards and import them into Xaman, our application detects the serial number and looks to see if there is a pre-funded amount waiting to be claimed. ( Normally 1 XRP).
+<figure><img src="../.gitbook/assets/prefunded-activate-your-account-2x.png" alt="The card account in Xaman, with the Activate your account button marked" width="375"><figcaption><p>Your card's account is waiting to be activated</p></figcaption></figure>
 
-4\) After the card creates it's account secret, you will see this screen with the, "Activate your account" button.
+3. Tap **Activate**. We send the XRP to your card's account.
 
-<figure><img src="../.gitbook/assets/activation 3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/prefunded-activate-2x.png" alt="The activation screen for a pre-funded card, with the Activate button marked" width="375"><figcaption><p>One tap claims the XRP for your card</p></figcaption></figure>
 
-5\) When you tap that button you will see this screen:
+4. Your card's account is now activated, and you can start using it.
 
-<figure><img src="../.gitbook/assets/activation 4.png" alt=""><figcaption></figcaption></figure>
+### Where the XRP goes
 
-6\) Tap the, "Activate" button and we will send 1 XRP to your newly created Xaman card account.
+The pre-funded XRP covers your card account's reserve, the XRP that every active XRP Ledger account must keep. It shows in your balance, but your account holds on to it for as long as the account exists, so you cannot spend it or send it on. That is a rule of the XRP Ledger, not a Xaman fee. To use your card account for savings, send XRP to it from another account or an exchange, the same way as for any account. [Reserves on the XRP Ledger](../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md) explains how the reserve works.
 
-### Frequently Asked Questions
+### Frequently asked questions
 
-#### I claimed the pre-funded amount but I can not see it in my account. What gives?
+**I claimed the pre-funded XRP, but I cannot spend it. Why?**
 
-In order to be able to hold XRP in an XRPL account, it must first be activated with a minimum of 1 XRP.
+That XRP is your account's reserve, the minimum every active XRP Ledger account must keep. It shows in your balance, but it stays locked for as long as the account exists. The network sets the amount, and it can change over time.
 
-The first 1 XRP deposited into an XRPL account will be used to meet the reserve requirements and will not be spendable (unless and until the account is deleted and the reserve gets moved to another account).
+### See also
 
-This article provides more information about this:
+* [Setting up your Xaman cards](getting-started.md)
+* [Importing your Xaman card](...a-xaman-tangem-card.md)
+* [Xaman cards](xaman-tangem-cards.md)
+* [Reserves on the XRP Ledger](../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md)
+* [Get Cards](get-cards-tangem.md)
 
-{% content-ref url="../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md" %}
-[about-reserves.md](../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md)
-{% endcontent-ref %}
-
-#### I didn't realize I had to claim the pre-funded XRP and activated the account from another source. Can I still claim the pre-funded XRP?
-
-You certainly can. Just In order to be able to hold XRP in an XRPL account, it must first be activated with a minimum of 1 XRP.
+[^1]: XRP that every active XRP Ledger account must keep and cannot spend. The network sets the amount, and it can change.
