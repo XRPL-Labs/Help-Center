@@ -62,7 +62,7 @@ When **Swap Successful!** appears, check the amount under **You received**. From
 
 ### How the rate and the quote work
 
-Prices on the XRP Ledger move all the time, so the rate you see is a quote, not a promise. Under the **Rate**, a countdown shows when the quote updates next. When it reaches zero, Xaman Swap checks the current rate again, and updates the amounts if the rate has changed.
+Prices on the XRP Ledger's decentralized exchange (DEX) move all the time, so the rate you see is a quote, not a promise. Under the **Rate**, a countdown shows when the quote updates next. When it reaches zero, Xaman Swap checks the current rate again, and updates the amounts if the rate has changed.
 
 Tap **Swap Details** to see how your swap is worked out:
 
@@ -80,7 +80,7 @@ Slippage is the room you give the rate to move between your quote and the moment
 
 To change it, tap the round settings icon just above **Selling**. It opens your swap options: **Theme** and **Slippage**. If you opened Xaman Swap with the **Swap** button on your Home screen, the top bar has a second settings icon, which changes your swap provider instead. Under **Slippage**, **Smart** lets Xaman Swap set it for you, based on how much is available to trade. **Manual** lets you pick **0.5%**, **1%**, **2.5%**, **5%**, **10%**, or **Custom**. For most swaps, **Smart** is the best choice.
 
-<figure><img src="../../.gitbook/assets/xaman-swap-options@2x.png" alt="The Xaman Swap options, with Smart slippage selected and the Manual percentages below" width="375"><figcaption><p>Smart slippage suits most swaps</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/xaman-swap-options@2x.png" alt="The Xaman Swap options, with Smart slippage selected and a note explaining how it works" width="375"><figcaption><p>Smart slippage suits most swaps</p></figcaption></figure>
 
 {% hint style="warning" %}
 A high slippage setting lets a swap complete at a much worse rate than the quote. You could receive far less than the estimate. Keep Smart slippage unless your swaps keep failing, and check Minimum receive before you sign.
@@ -115,7 +115,7 @@ If a swap does not work the way you expect, **Get help** at the bottom of Xaman 
 
 **Why does the rate change while I am looking at it?**
 
-The rate comes from the XRP Ledger's decentralized exchange (DEX), where prices move all the time. Xaman Swap rechecks it each time the countdown reaches zero, and updates the amounts if the rate has changed. What you sign is always the latest quote.
+The rate comes from the XRP Ledger DEX, where prices move all the time. Xaman Swap rechecks it each time the countdown reaches zero, and updates the amounts if the rate has changed. What you sign is always the latest quote.
 
 **Why does the transaction say Payment to my own account?**
 
@@ -129,9 +129,9 @@ Crypto assets can change in value. This article explains how the feature works a
 
 ### See also
 
-* [Understanding Xaman Service Fees](https://help.xaman.app/app/getting-started-with-xaman/what-is-xaman/understanding-the-xaman-service-fee)
+* [Understanding Xaman Service Fees](../xrpl-services/)
 * [Trust Lines on the XRP Ledger](../../tokens-trust-lines-and-nfts/trust-lines-on-the-xrp-ledger.md)
-* [Token vetting and the token warning](https://help.xaman.app/app/tokens-trust-lines-and-nfts/token-vetting-and-the-token-warning)
+* [Token vetting and the token warning](../../tokens-trust-lines-and-nfts/token-vetting-and-the-token-warning.md)
 * [Xaman xApps](./)
 * [Xaman Support](xaman-support.md)
 
