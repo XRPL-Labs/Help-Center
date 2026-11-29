@@ -59,8 +59,6 @@ You can switch to a different provider at any time. Your choice only changes whi
 
 The swap screen of your new provider opens, and **Swap** opens that provider from now on.
 
-The provider settings icon is only there when you open Swap from the Home screen. If you open Xaman Swap from the **xApps** screen instead, you go straight into Xaman Swap, and its top bar has no provider icon. The round settings icon below the top bar opens Xaman Swap's own options, such as slippage, not the list of providers. To change your provider, go back to the Home screen and tap **Swap**.
-
 ### Check every swap before you sign
 
 Whichever provider you choose, Xaman shows you the swap on the **Review transaction** screen before anything happens. Nothing leaves your account until you slide to accept. Check what you will spend and what you will receive there, every time, whichever provider built the swap.
@@ -69,9 +67,9 @@ Any issuer can create a token and give it any name, so the name alone does not t
 
 ### If a swap does not go as planned
 
-If a swap fails, or something about it looks wrong, contact Xaman Support first. The team wants to hear about any problem with a swap in Xaman, even when another provider handled it. Tell us which provider you used and what happened, and include a screenshot of any error message. If the problem needs Magnetic, xpert.page, or Ledger Swap to fix it, Xaman Support will tell you how to reach them.
+If a swap fails, or something about it looks wrong, contact us first. We want to hear about any problem with a swap in Xaman, even when another provider handled it. Tell us which provider you used and what happened, and include a screenshot of any error message. If the problem needs Magnetic, xpert.page, or Ledger Swap to fix it, we will will tell you how to reach them.
 
-The Xaman Support xApp is the only official way to reach the Xaman team, and Xaman does not offer support through social media. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
+The Xaman Support xApp is the only official way to reach us, and we do not offer support through social media. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
 
 <p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
