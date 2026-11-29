@@ -129,7 +129,7 @@ Crypto assets can change in value. This article explains how the feature works a
 
 ### See also
 
-* [Understanding Xaman Service Fees](../xrpl-services/)
+* [Understanding Xaman Service Fees](../../getting-started-with-xaman/what-is-xaman/understanding-the-xaman-service-fee.md)
 * [Trust Lines on the XRP Ledger](../../tokens-trust-lines-and-nfts/trust-lines-on-the-xrp-ledger.md)
 * [Token vetting and the token warning](../../tokens-trust-lines-and-nfts/token-vetting-and-the-token-warning.md)
 * [Xaman xApps](./)
