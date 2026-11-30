@@ -25,7 +25,7 @@ Tap **xApps** in the bottom navigation bar, then tap the search icon. Type Path 
 
 The example in this section uses two of our test accounts, "Stargate" and "Atlantis". They are not real accounts. The example sends 5 RLUSD to the Atlantis account from the Stargate account, which holds XRP but no RLUSD. Your own payment follows the same four steps.
 
-**Step 1: Choose who receives the payment**
+#### Step 1: Choose who receives the payment
 
 Under **Destination:**, Path Finding starts with your own account, shown as **Me**. To pay someone else, tap the destination, and the **Destination** screen opens. Select one of your own accounts under **My accounts**, or type a name or an address in **Enter a name or an address**. You can also tap the scan button to scan an address from a QR code. Check the name and the full r-address before you go on. A payment on the XRP Ledger cannot be reversed, by Xaman or by anyone else, so the destination is the one detail you cannot fix afterwards.
 
@@ -35,7 +35,7 @@ Under **Destination:**, Path Finding starts with your own account, shown as **Me
 Path Finding has no field for a Destination Tag. A payment to an exchange without its tag may never reach your exchange account. Pay exchanges with **Send** on your Home screen instead, and add the tag there.
 {% endhint %}
 
-**Step 2: Choose the currency they receive**
+#### Step 2: Choose the currency they receive
 
 Tap the currency button next to **Quantity**, which shows XRP to start. The **Select currency** list opens, with XRP first, then each currency the destination has a trust line for, with its issuer's name under it. Those are the only currencies the destination can receive. To find one quickly, type part of its name, or its issuer's, in **Filter tokens or issuers**. Tap the one the destination should get, such as RLUSD.
 
@@ -45,7 +45,7 @@ If more than one issuer[^3] uses that currency name, the list shows how many und
 
 The issuer matters, since any issuer can give a token any name. A token called RLUSD from an unknown issuer is not the RLUSD your friend expects. A token's issuer can also have powers XRP does not have, such as freezing its token or taking it back, depending on its settings. [Token vetting and the token warning](../../tokens-trust-lines-and-nfts/token-vetting-and-the-token-warning.md) explains how to check an issuer.
 
-**Step 3: Enter the amount, and choose what you pay with**
+#### Step 3: Enter the amount, and choose what you pay with
 
 Under **Recipient will receive:**, enter the amount in the **Quantity** field. This is the amount the destination gets, in the currency you chose, not the amount you spend. Until you enter one, Path Finding shows **Set a value and currency above**. As you type, it searches the XRP Ledger for routes, and lists them under **Offers:**. Each offer shows one asset in your account you could pay with, such as XRP, and how much of it the payment would cost you.
 
@@ -55,7 +55,7 @@ If more than one asset in your account can reach that currency, you see an offer
 
 If no route can deliver the amount, you see **No Available Offers, reduce quantity or change currency** instead. See the _When Path Finding cannot make a payment_ section below for what to do.
 
-**Step 4: Check and sign the payment**
+#### Step 4: Check and sign the payment
 
 On the **Review transaction** screen, check that **To** shows the account you chose, and check the amounts. See the _What the Review transaction screen shows_ section below for what each field means. When everything looks right, slide to accept, and enter your passcode or confirm with biometrics. Xaman shows **Verifying** while it sends your payment to the XRP Ledger, then **Submitted successfully**. Tap **Close**, and **Transaction details** opens.
 
