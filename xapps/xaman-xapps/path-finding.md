@@ -61,7 +61,7 @@ On the **Review transaction** screen, check that **To** shows the account you ch
 
 <figure><img src="../../.gitbook/assets/path-finding-review@2x.png" alt="The Review transaction screen for a Payment from Stargate to Atlantis, showing the amount to receive, the Send Maximum amount, the issuer fee, and the flags" width="375"><figcaption><p>Check who receives the payment before you sign</p></figcaption></figure>
 
-This is where you confirm the payment worked. Look for **Payment sent** with the **Success** label under it. The amount at the top is what actually left your account, which can be a little less than the Send Maximum amount, and **Description** shows the amount the payment was set to deliver. Tap the back arrow, and you are back in Path Finding, ready for another payment.
+**Transaction details** is where you confirm the payment worked. Look for **Payment sent** with the **Success** label under it. The amount at the top is what actually left your account, which can be a little less than the Send Maximum amount, and **Description** shows the amount the payment was set to deliver. Tap the back arrow, and you are back in Path Finding, ready for another payment.
 
 You can find the payment again later in **Events**, where it shows as **Payment sent** with the amount that left your account. **Events** does not mark it as a Path Finding payment, so it looks like any other payment you sent. The destination sees it as **Payment received**, with the currency they got.
 
