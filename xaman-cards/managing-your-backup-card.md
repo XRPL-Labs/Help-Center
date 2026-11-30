@@ -56,9 +56,9 @@ Replacing your Backup card links a different card in its place. Use it when your
 2. Tap **Replace back-up card**. The **Back-up card** setup opens at **Step 1 of 3**, the same steps you followed to link your first Backup card.
 3. Tap **Scan original card**, and hold your Primary card against your phone. Its card ID must match the one under **Card to back up**.
 4. Tap **Scan back-up card**, and hold the new card against your phone until the scan finishes. It must be a different Xaman card. If the card is empty, Xaman creates an account on it and adds it to Xaman for you.
-5. Finish the last step as you did the first time. [Setting up a Backup card](https://help.xaman.app/app/xaman-cards/setting-up-a-backup-card) walks you through it.
+5. Finish the last step as you did the first time. [Setting up a Backup card](setting-up-a-backup-card.md) walks you through it.
 
-When it is done, the **Back-up card** line shows your new card's name. \[Inferred]
+When it is done, the **Back-up card** line shows your new card's name.
 
 ### Remove your Backup card
 
@@ -85,7 +85,7 @@ Then confirm the removal with your Primary card:
 2. Hold your Primary card against your phone until the scan finishes.
 3. When **Back-up card removed** appears, tap **Done**.
 
-Once the link is removed, the line changes to **Has back-up card** and shows **Not set up yet** again, with a **Set up** button. When you have a new card, [Setting up a Backup card](https://help.xaman.app/app/xaman-cards/setting-up-a-backup-card) links it the same way as before.
+Once the link is removed, the line changes to **Has back-up card** and shows **Not set up yet** again, with a **Set up** button. When you have a new card, [Setting up a Backup card](setting-up-a-backup-card.md) links it the same way as before.
 
 Xaman is a self-custody[^3] wallet, so we cannot remove a link, recover a card, or reverse a transaction for you. Our support team will never ask for your account secret, or ask you to tap a card to fix your account. Anyone who asks is trying to take your funds.
 
