@@ -8,7 +8,7 @@ Path Finding lets you pay someone in a currency they hold, even when you do not 
 
 It works with XRP, the XRP Ledger's own coin, and with any token[^1] in your account that has a route to the currency you choose. You can also pay your own account, to change one currency you hold into another, although [Xaman Swap](https://xaman.app/detect/xapp:xaman.swapper) is built for that job, with a rate countdown and slippage settings. This article walks you through a payment screen by screen, and explains what to check before you slide to accept.
 
-#### Before you get started
+### Before you get started
 
 To use Path Finding, you need:
 
@@ -17,11 +17,11 @@ To use Path Finding, you need:
 * The XRP or tokens you want to pay with, in that account.
 * A destination that can receive the currency you want to pay in. For a token, the destination needs a [trust line](#user-content-fn-2)[^2] for it.
 
-#### Open Path Finding
+### Open Path Finding
 
 Tap **xApps** in the bottom navigation bar, then tap the search icon. Type Path Finding, and tap its card. You may also see it under **Popular** on the **Home** tab, although that list changes over time. The xApp opens with your account's r-address under **My account**. To pay from a different account, tap **Switch account**, and select it.
 
-#### Pay with Path Finding
+### Pay with Path Finding
 
 The example in this section uses two of our test accounts, "Stargate" and "Atlantis". They are not real accounts. The example sends 5 RLUSD to the Atlantis account from the Stargate account, which holds XRP but no RLUSD. Your own payment follows the same four steps.
 
@@ -65,7 +65,7 @@ This is where you confirm the payment worked. Look for **Payment sent** with the
 
 You can find the payment again later in **Events**, where it shows as **Payment sent** with the amount that left your account. **Events** does not mark it as a Path Finding payment, so it looks like any other payment you sent. The destination sees it as **Payment received**, with the currency they got.
 
-#### What the Review transaction screen shows
+### What the Review transaction screen shows
 
 A Path Finding payment is an ordinary **Payment** from your account to the destination, and the top of the screen shows Path Finding with **Type** **Payment**. The difference is the route it takes: on the way, it changes from the asset you pay with to the currency the destination receives, through offers on the XRP Ledger's decentralized exchange (DEX). These are the fields to check:
 
@@ -76,11 +76,11 @@ A Path Finding payment is an ordinary **Payment** from your account to the desti
 * **Flags:** **tfPartialPayment** lets the payment go through even if prices move before it completes. The destination may then receive less than the amount you entered, and you never spend more than the Send Maximum amount.
 * **Network & Service Fee:** the small XRP Ledger network fee, plus Xaman's service fee of 0.15 XRP. Tap the info icon next to it to see the two parts separately.
 
-#### What it costs
+### What it costs
 
 Every payment on the XRP Ledger pays a tiny network fee in XRP. In addition, Xaman charges a fixed service fee of 0.15 XRP for each Path Finding payment, since finding a route takes extra work. The fee applies even when you pay your own account. You see both fees together under **Network & Service Fee** on the **Review transaction** screen, before you slide to accept. [Understanding Xaman Service Fees](../../getting-started-with-xaman/what-is-xaman/understanding-the-xaman-service-fee.md) explains all of Xaman's fees.
 
-#### When Path Finding cannot make a payment
+### When Path Finding cannot make a payment
 
 Path Finding tells you when it cannot help, and its message usually points to the fix. These are the situations you may meet:
 
@@ -94,7 +94,7 @@ If you see something else, or a payment did not do what you expected, we are gla
 
 <p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
-#### Frequently asked questions
+### Frequently asked questions
 
 **What is the difference between Path Finding and Xaman Swap?**
 
