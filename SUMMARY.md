@@ -159,7 +159,7 @@
   * [Xaman Support](xapps/xaman-xapps/xaman-support.md)
   * [Xaman Swap](xapps/xaman-xapps/xaman-swap.md)
   * [Account Worth](xapps/xaman-xapps/account-worth.md)
-  * [Account Merge](xapps/xaman-xapps/account-merge.md)
+  * [Account merge](xapps/xaman-xapps/account-merge.md)
   * [Vanity Address xApp](xapps/xaman-xapps/vanity-address.md)
   * [DEX Trade](xapps/xaman-xapps/dex-trade.md)
   * [Path Finding](xapps/xaman-xapps/path-finding.md)
