@@ -8,7 +8,7 @@ Path Finding lets you pay someone in a currency they hold, even when you do not 
 
 It works with XRP, the XRP Ledger's own coin, and with any token[^1] in your account that has a route to the currency you choose. You can also pay your own account, to change one currency you hold into another, although [Xaman Swap](https://xaman.app/detect/xapp:xaman.swapper) is built for that job, with a rate countdown and slippage settings. This article walks you through a payment screen by screen, and explains what to check before you slide to accept.
 
-### Before you get started
+#### Before you get started
 
 To use Path Finding, you need:
 
@@ -17,53 +17,55 @@ To use Path Finding, you need:
 * The XRP or tokens you want to pay with, in that account.
 * A destination that can receive the currency you want to pay in. For a token, the destination needs a [trust line](#user-content-fn-2)[^2] for it.
 
-### Open Path Finding
+#### Open Path Finding
 
-Tap **xApps** in the bottom navigation bar, then tap the search icon. Type Path Finding, and tap its card. You may also see it under **Popular** on the **Home** tab, although that list changes over time. The xApp opens with your account's r-address under **My account:**. To pay from a different account, tap **Switch account**, and select it.
+Tap **xApps** in the bottom navigation bar, then tap the search icon. Type Path Finding, and tap its card. You may also see it under **Popular** on the **Home** tab, although that list changes over time. The xApp opens with your account's r-address under **My account**. To pay from a different account, tap **Switch account**, and select it.
 
-### Pay with Path Finding
+#### Pay with Path Finding
 
 The example in this section uses two of our test accounts, "Stargate" and "Atlantis". They are not real accounts. The example sends 5 RLUSD to the Atlantis account from the Stargate account, which holds XRP but no RLUSD. Your own payment follows the same four steps.
 
-#### Step 1: Choose who receives the payment
+**Step 1: Choose who receives the payment**
 
 Under **Destination:**, Path Finding starts with your own account, shown as **Me**. To pay someone else, tap the destination, and the **Destination** screen opens. Select one of your own accounts under **My accounts**, or type a name or an address in **Enter a name or an address**. You can also tap the scan button to scan an address from a QR code. Check the name and the full r-address before you go on. A payment on the XRP Ledger cannot be reversed, by Xaman or by anyone else, so the destination is the one detail you cannot fix afterwards.
 
-<figure><img src="../../.gitbook/assets/path-finding-destination@2x.png" alt="The Path Finding screen with Stargate as the paying account and Atlantis as the destination" width="375"><figcaption><p>Check the destination before you go on</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/path-finding-destination-v2@2x.png" alt="The Path Finding screen with Stargate as the paying account and Atlantis as the destination" width="375"><figcaption><p>Check the destination before you go on</p></figcaption></figure>
 
 {% hint style="warning" %}
 Path Finding has no field for a Destination Tag. A payment to an exchange without its tag may never reach your exchange account. Pay exchanges with **Send** on your Home screen instead, and add the tag there.
 {% endhint %}
 
-#### Step 2: Choose the currency they receive
+**Step 2: Choose the currency they receive**
 
-Tap **Select currency**. The list shows XRP first, then each currency the destination has a trust line for, since those are the only currencies the destination can receive. Select the one they should get, such as RLUSD.
+Tap the currency button next to **Quantity**, which shows XRP to start. The **Select currency** list opens, with XRP first, then each currency the destination has a trust line for, with its issuer's name under it. Those are the only currencies the destination can receive. To find one quickly, type part of its name, or its issuer's, in **Filter tokens or issuers**. Tap the one the destination should get, such as RLUSD.
 
-<figure><img src="../../.gitbook/assets/path-finding-select-currency@2x.png" alt="The Select currency list in Path Finding, showing XRP and RLUSD" width="375"><figcaption><p>Only currencies the destination can receive are listed</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/path-finding-select-currency-v2@2x.png" alt="The Select currency list in Path Finding, showing XRP and RLUSD from Ripple" width="375"><figcaption><p>Only currencies the destination can receive are listed</p></figcaption></figure>
 
-If more than one issuer[^3] uses that currency name, Path Finding asks you to choose with **Please select an issuer**. Any issuer can give a token any name, so a token called RLUSD from an unknown issuer is not the RLUSD your friend expects. A token's issuer can also have powers XRP does not have, such as freezing its token or taking it back, depending on its settings. Pick the issuer the destination asked for, and if you are not sure, ask them before you pay. [Token vetting and the token warning](../../tokens-trust-lines-and-nfts/token-vetting-and-the-token-warning.md) explains how to check an issuer.
+If more than one issuer[^3] uses that currency name, the list shows how many under it, such as **2 issuers**. Tap it, and a list of those issuers opens, with **Please select an issuer** at the top. Pick the issuer the destination asked for, and if you are not sure, ask them before you pay.
 
-#### Step 3: Enter the amount, and choose what you pay with
+The issuer matters, since any issuer can give a token any name. A token called RLUSD from an unknown issuer is not the RLUSD your friend expects. A token's issuer can also have powers XRP does not have, such as freezing its token or taking it back, depending on its settings. [Token vetting and the token warning](../../tokens-trust-lines-and-nfts/token-vetting-and-the-token-warning.md) explains how to check an issuer.
 
-Under **Recipient will receive:**, enter the amount in the **Quantity** field. This is the amount the destination gets, in the currency you chose, not the amount you spend. Until you enter one, Path Finding shows **Set a value and currency above**. As you type, it searches the XRP Ledger for routes, and lists them under **Offers:**. Each offer is one asset in your account you could pay with, such as XRP, with the amount of it the payment would cost you.
+**Step 3: Enter the amount, and choose what you pay with**
 
-<figure><img src="../../.gitbook/assets/path-finding-offers@2x.png" alt="The Path Finding screen paying 5 RLUSD, with an offer to pay in XRP and its Pay now! button marked" width="375"><figcaption><p>Each offer shows what the payment costs you</p></figcaption></figure>
+Under **Recipient will receive:**, enter the amount in the **Quantity** field. This is the amount the destination gets, in the currency you chose, not the amount you spend. Until you enter one, Path Finding shows **Set a value and currency above**. As you type, it searches the XRP Ledger for routes, and lists them under **Offers:**. Each offer shows one asset in your account you could pay with, such as XRP, and how much of it the payment would cost you.
 
-The Quantity field and the offers show only the first four characters of a currency's code, so RLUSD appears as RLUS. The **Review transaction** screen shows the code in full. The offers follow the market, so the amounts can change a little while you look. When you have decided which asset to pay with, tap **Pay now!** next to it, and the **Review transaction** screen opens.
+<figure><img src="../../.gitbook/assets/path-finding-offers-v2@2x.png" alt="The Path Finding screen paying 5 RLUSD, with an offer to pay in XRP and its Pay now! button marked" width="375"><figcaption><p>Each offer shows what the payment costs you</p></figcaption></figure>
 
-If no route can deliver the amount, you see **No Available Offers, reduce quantity or change currency** instead. See When Path Finding cannot make a payment below for what to do.
+If more than one asset in your account can reach that currency, you see an offer for each. The offers follow the market, so the amounts can change a little while you look. When you have decided which asset to pay with, tap **Pay now!** next to it, and the **Review transaction** screen opens.
 
-#### Step 4: Check and sign the payment
+If no route can deliver the amount, you see **No Available Offers, reduce quantity or change currency** instead. See the _When Path Finding cannot make a payment_ section below for what to do.
 
-On the **Review transaction** screen, check that **To** shows the account you chose, and check the amounts. See 'What the Review transaction screen shows' below for what each field means. When everything looks right, slide to accept, and confirm with your passcode or biometrics. Xaman shows **Submitted successfully** while the XRP Ledger confirms the payment. Tap **Close**, and **Transaction details** opens.
+**Step 4: Check and sign the payment**
+
+On the **Review transaction** screen, check that **To** shows the account you chose, and check the amounts. See the _What the Review transaction screen shows_ section below for what each field means. When everything looks right, slide to accept, and enter your passcode or confirm with biometrics. Xaman shows **Verifying** while it sends your payment to the XRP Ledger, then **Submitted successfully**. Tap **Close**, and **Transaction details** opens.
 
 <figure><img src="../../.gitbook/assets/path-finding-review@2x.png" alt="The Review transaction screen for a Payment from Stargate to Atlantis, showing the amount to receive, the Send Maximum amount, the issuer fee, and the flags" width="375"><figcaption><p>Check who receives the payment before you sign</p></figcaption></figure>
 
-This is where you confirm the payment worked. Look for **Payment sent** with the **Success** label under it. The amount at the top is what actually left your account, which can be a little less than the Send Maximum amount, and **Description** shows the amount the payment was set to deliver.
+This is where you confirm the payment worked. Look for **Payment sent** with the **Success** label under it. The amount at the top is what actually left your account, which can be a little less than the Send Maximum amount, and **Description** shows the amount the payment was set to deliver. Tap the back arrow, and you are back in Path Finding, ready for another payment.
 
 You can find the payment again later in **Events**, where it shows as **Payment sent** with the amount that left your account. **Events** does not mark it as a Path Finding payment, so it looks like any other payment you sent. The destination sees it as **Payment received**, with the currency they got.
 
-### What the Review transaction screen shows
+#### What the Review transaction screen shows
 
 A Path Finding payment is an ordinary **Payment** from your account to the destination, and the top of the screen shows Path Finding with **Type** **Payment**. The difference is the route it takes: on the way, it changes from the asset you pay with to the currency the destination receives, through offers on the XRP Ledger's decentralized exchange (DEX). These are the fields to check:
 
@@ -74,11 +76,11 @@ A Path Finding payment is an ordinary **Payment** from your account to the desti
 * **Flags:** **tfPartialPayment** lets the payment go through even if prices move before it completes. The destination may then receive less than the amount you entered, and you never spend more than the Send Maximum amount.
 * **Network & Service Fee:** the small XRP Ledger network fee, plus Xaman's service fee of 0.15 XRP. Tap the info icon next to it to see the two parts separately.
 
-### What it costs
+#### What it costs
 
 Every payment on the XRP Ledger pays a tiny network fee in XRP. In addition, Xaman charges a fixed service fee of 0.15 XRP for each Path Finding payment, since finding a route takes extra work. The fee applies even when you pay your own account. You see both fees together under **Network & Service Fee** on the **Review transaction** screen, before you slide to accept. [Understanding Xaman Service Fees](../../getting-started-with-xaman/what-is-xaman/understanding-the-xaman-service-fee.md) explains all of Xaman's fees.
 
-### When Path Finding cannot make a payment
+#### When Path Finding cannot make a payment
 
 Path Finding tells you when it cannot help, and its message usually points to the fix. These are the situations you may meet:
 
@@ -92,7 +94,7 @@ If you see something else, or a payment did not do what you expected, we are gla
 
 <p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
-### Frequently asked questions
+#### Frequently asked questions
 
 **What is the difference between Path Finding and Xaman Swap?**
 
