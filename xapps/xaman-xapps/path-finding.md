@@ -6,7 +6,7 @@ description: Pay someone in their currency, using the XRP or tokens you already 
 
 Path Finding lets you pay someone in a currency they hold, even when you do not hold it yourself. Say a friend wants to be paid in RLUSD, and all you have is XRP. Path Finding searches the XRP Ledger (XRPL) for a route that changes your XRP into RLUSD on the way, and shows you what the payment will cost before you sign anything. Your friend receives RLUSD, and you never need to hold it.
 
-It works with XRP, the XRP Ledger's own coin, and with any token[^1] in your account that has a route to the currency you choose. You can also pay your own account, to change one currency you hold into another, although [Xaman Swap](https://xumm.app/detect/xapp:xaman.swapper) is built for that job, with a rate countdown and slippage settings. This article walks you through a payment screen by screen, and explains what to check before you slide to accept.
+It works with XRP, the XRP Ledger's own coin, and with any token[^1] in your account that has a route to the currency you choose. You can also pay your own account, to change one currency you hold into another, although [Xaman Swap](https://xaman.app/detect/xapp:xaman.swapper) is built for that job, with a rate countdown and slippage settings. This article walks you through a payment screen by screen, and explains what to check before you slide to accept.
 
 ### Before you get started
 
@@ -49,17 +49,19 @@ Under **Recipient will receive:**, enter the amount in the **Quantity** field. T
 
 <figure><img src="../../.gitbook/assets/path-finding-offers@2x.png" alt="The Path Finding screen paying 5 RLUSD, with an offer to pay in XRP and its Pay now! button marked" width="375"><figcaption><p>Each offer shows what the payment costs you</p></figcaption></figure>
 
-The Quantity field and the offers show only the first four characters of a currency's code, so RLUSD appears as RLUS. The **Review transaction** screen shows the code in full. The offers follow the market, so the amounts can change a little while you look. When you have decided which asset to pay with, tap **Pay now!** next to it, and the **Review transaction** screen opens. See 'When Path Finding cannot make a payment' below for what to do.
+The Quantity field and the offers show only the first four characters of a currency's code, so RLUSD appears as RLUS. The **Review transaction** screen shows the code in full. The offers follow the market, so the amounts can change a little while you look. When you have decided which asset to pay with, tap **Pay now!** next to it, and the **Review transaction** screen opens.
+
+If no route can deliver the amount, you see **No Available Offers, reduce quantity or change currency** instead. See When Path Finding cannot make a payment below for what to do.
 
 #### Step 4: Check and sign the payment
 
 On the **Review transaction** screen, check that **To** shows the account you chose, and check the amounts. See 'What the Review transaction screen shows' below for what each field means. When everything looks right, slide to accept, and confirm with your passcode or biometrics. Xaman shows **Submitted successfully** while the XRP Ledger confirms the payment. Tap **Close**, and **Transaction details** opens.
 
+<figure><img src="../../.gitbook/assets/path-finding-review@2x.png" alt="The Review transaction screen for a Payment from Stargate to Atlantis, showing the amount to receive, the Send Maximum amount, the issuer fee, and the flags" width="375"><figcaption><p>Check who receives the payment before you sign</p></figcaption></figure>
+
 This is where you confirm the payment worked. Look for **Payment sent** with the **Success** label under it. The amount at the top is what actually left your account, which can be a little less than the Send Maximum amount, and **Description** shows the amount the payment was set to deliver.
 
 You can find the payment again later in **Events**, where it shows as **Payment sent** with the amount that left your account. **Events** does not mark it as a Path Finding payment, so it looks like any other payment you sent. The destination sees it as **Payment received**, with the currency they got.
-
-<figure><img src="../../.gitbook/assets/path-finding-review@2x.png" alt="The Review transaction screen for a Payment from Stargate to Atlantis, showing the amount to receive, the Send Maximum amount, the issuer fee, and the flags" width="375"><figcaption><p>Check who receives the payment before you sign</p></figcaption></figure>
 
 ### What the Review transaction screen shows
 
