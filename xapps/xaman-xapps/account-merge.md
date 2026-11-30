@@ -32,7 +32,7 @@ Deleting an account costs 0.2 XRP (as of November 2026). It is the XRP Ledger's 
 
 ### Open Account merge
 
-Tap **xApps** in the bottom navigation bar, tap the search icon, and search for Account merge. You can also open it straight from your phone with this link: [Open Account merge](https://xaman.app/detect/xapp:xumm.accountmerge) . Opening it from the account you want to delete saves a step, since Account merge starts with the account selected on your **Home** screen. You can still change it inside the xApp.
+Tap **xApps** in the bottom navigation bar, tap the search icon, and search for Account merge. You can also open it straight from your phone with this link: [Open Account merge](https://xaman.app/detect/xapp:xumm.accountmerge). Opening it from the account you want to delete saves a step, since Account merge starts with the account selected on your **Home** screen. You can still change it inside the xApp.
 
 ### Delete an account with Account merge
 
@@ -78,8 +78,8 @@ Trying again brings the same message back until whatever is blocking the deletio
 
 Two blockers cause the message far more often than anything else:
 
-* **A trust line, even one with no balance:** it still counts until you remove it, even when the token shows a zero balance. [How to remove a Trust Line](../xrpl-services/token-trasher/how-to-remove-a-trust-line.md) explains how.
-* **An NFT, including one the account minted:** the account cannot hold any NFTs, and every NFT it ever minted must be burned, even ones someone else owns now. [How to Burn an NFT](../../tokens-trust-lines-and-nfts/nfts/nft-burn-process.md) explains how.
+* **A trust line, even one with no balance.** It still counts until you remove it, even when the token shows a zero balance. [How to remove a Trust Line](../xrpl-services/token-trasher/how-to-remove-a-trust-line.md) explains how.
+* **An NFT, including one the account minted.** The account cannot hold any NFTs, and every NFT it ever minted must be burned, even ones someone else owns now. [How to Burn an NFT](../../tokens-trust-lines-and-nfts/nfts/nft-burn-process.md) explains how.
 
 If Account merge keeps showing **Oops**, and you cannot find what is blocking the deletion, we can look at it with you.
 
