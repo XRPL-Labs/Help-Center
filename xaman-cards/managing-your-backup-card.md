@@ -2,7 +2,6 @@
 description: >-
   How to check, replace, or remove the Backup card linked to your Primary
   account
-hidden: true
 ---
 
 # Managing your Backup card
@@ -74,19 +73,11 @@ Removing your Backup card leaves only your Primary card able to sign for your ac
 
 Xaman warns that your account will no longer have a back-up card.
 
-> **\[IMAGE PLACEHOLDER]**
->
-> * **Description:** xaman-backup-card-remove-warning\_2x.png (made November 27, 2026), width 426: the Remove back-up card warning, with the standard arrow pointing at Remove. Upload to GitBook and replace this block
-> * **Caption:** Xaman checks before it removes the link
-> * **Alt text:** The Remove back-up card warning, with Cancel and Remove buttons and an arrow pointing at Remove
+<figure><img src="../.gitbook/assets/xaman-backup-card-remove-warning@2x.png" alt="The Remove back-up card warning, with Cancel and Remove buttons and an arrow pointing at Remove" width="375"><figcaption><p>Xaman checks before it removes the link</p></figcaption></figure>
 
 If you are sure, tap **Remove**. Xaman shows the account and the Backup card it is about to unlink, with the card's ID.
 
-> **\[IMAGE PLACEHOLDER]**
->
-> * **Description:** xaman-backup-card-remove-confirm\_2x.png (made November 27, 2026), width 375: the confirm screen with the Stargate and Asgard demo addresses and a placeholder card ID. No arrow, since this step is a check. Upload to GitBook and replace this block
-> * **Caption:** Check the account and the card ID before you scan
-> * **Alt text:** The Remove back-up card screen, showing the selected Primary card account and the back-up card with its card ID
+<figure><img src="../.gitbook/assets/xaman-backup-card-remove-confirm@2x.png" alt="The Remove back-up card screen, showing the selected Primary card account and the back-up card with its card ID" width="375"><figcaption><p>Check the account and the card ID before you scan</p></figcaption></figure>
 
 Then confirm the removal with your Primary card:
 
@@ -106,10 +97,10 @@ That line, **Has back-up card**, is about whether the Backup card's own account 
 
 ### See also
 
-* [Setting up a Backup card](https://help.xaman.app/app/xaman-cards/setting-up-a-backup-card)
-* [Lost or damaged cards](https://help.xaman.app/app/xaman-cards/lost-or-damaged-cards)
-* [Xaman cards](https://help.xaman.app/app/xaman-cards/xaman-tangem-cards)
-* [Best security practices for the Xaman cards](https://help.xaman.app/app/xaman-cards/best-security-practices-using-a-xaman-card)
+* [Setting up a Backup card](setting-up-a-backup-card.md)
+* [Lost or damaged cards](lost-or-damaged-cards.md)
+* [Xaman cards](xaman-tangem-cards.md)
+* [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
 
 [^1]: A second key that can sign for your account, such as a Backup card.
 
