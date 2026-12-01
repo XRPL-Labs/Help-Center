@@ -134,7 +134,7 @@ Do not import the cards yet. Read [My card package arrived opened](my-card-packa
 
 * [Setting up a Backup card](setting-up-a-backup-card.md)
 * [Xaman cards](xaman-tangem-cards.md)
-* [How to import your Xaman card](...a-xaman-tangem-card.md)
+* [Import your Xaman card](...a-xaman-tangem-card.md)
 * [What is a "Pre-funded" Xaman card?](what-is-a-pre-funded-xaman-card.md)
 * [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
 * [Lost or damaged cards](lost-or-damaged-cards.md)
