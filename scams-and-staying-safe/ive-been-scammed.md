@@ -22,7 +22,7 @@ Anyone who has your account secret can sign for your account at any time. Every 
 
 Reporting the scam is the most important thing you can do. Only law enforcement can trace stolen funds, ask an exchange to freeze them, and prosecute the people behind a scam. Start with your local police, who can pass the case to a cybercrime unit. Examples include the FBI's Internet Crime Complaint Center in the United States, the Canadian Anti-Fraud Centre, and Report Fraud in England, Wales, and Northern Ireland.
 
-Report as soon as you can. Funds on the XRP Ledger\[^3] can reach an exchange within minutes, and an early report gives investigators the best chance of following them. A report does not guarantee that your funds come back, but without one, there is no chance at all. Exchanges, banks, and insurers also usually ask for a police report number before they act. If your funds went to an exchange, contact that exchange's support team too, and give them your report number.
+Report as soon as you can. Funds on the XRP Ledger can reach an exchange within minutes, and an early report gives investigators the best chance of following them. A report does not guarantee that your funds come back, but without one, there is no chance at all. Exchanges, banks, and insurers also usually ask for a police report number before they act. If your funds went to an exchange, contact that exchange's support team too, and give them your report number.
 
 #### Save the evidence
 
