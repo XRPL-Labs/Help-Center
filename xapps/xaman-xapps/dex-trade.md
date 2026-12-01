@@ -52,7 +52,7 @@ A trading pair is the two assets you trade between, such as XRP and RLUSD. The f
 4. To change the second asset, tap the asset under **Quote**.
 5. Select an asset from the list.
 6. Check the issuer name under each token.
-7. Tap the close button in the top corner of the panel.<br>
+7. Tap the close button in the top corner of the panel.
 
 <figure><img src="../../.gitbook/assets/dex-trade-currency-pair@2x.png" alt="The Currency Pair panel with XRP as the base and RLUSD as the quote" width="375"><figcaption><p>The issuer's name shows under each token</p></figcaption></figure>
 
@@ -145,7 +145,7 @@ If a token, an xApp, or an account looks suspicious, let us know through the Xam
 
 **Why does DEX Trade show a different price from Account Worth?**
 
-DEX Trade shows the last price something traded at. Account Worth works out what you would actually get if you sold now, based on the offers waiting in the order book. On a token with few offers, the two can be far apart, since a large sale would use up the best offers quickly. [_Account Worth_](https://help.xaman.app/app/xapps/xaman-xapps/account-worth) explains how it calculates value.
+DEX Trade shows the last price something traded at. Account Worth works out what you would actually get if you sold now, based on the offers waiting in the order book. On a token with few offers, the two can be far apart, since a large sale would use up the best offers quickly. [_Account Worth_](account-worth.md) explains how it calculates value.
 
 **What happens to my funds while an order is open?**
 
