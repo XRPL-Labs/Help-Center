@@ -26,7 +26,7 @@ A price alert tells you when XRP reaches a price you pick. Set it above the curr
 4. Turn **Recurring Alert** on or off. See the _One-time and recurring alerts_ section for the difference.
 5. Tap **Set price alert**.
 
-<figure><img src="../../.gitbook/assets/price-alerts-alert-by-price_2x.png" alt="The Alert by price screen in Price Alerts, with a target price entered and the Recurring Alert switch" width="375"><figcaption><p>Check the target price before you set the alert</p></figcaption></figure>
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2F85aHNh0BKA21RFDwARVH%2Fprice-alerts-alert-by-price_2x.png?alt=media&#x26;token=1ee5d2ce-2ca9-4ae6-bcba-cd41381b3add" alt="The Alert by price screen in Price Alerts, with a target price entered and the Recurring Alert switch" width="501"><figcaption><p>Check the target price before you set the alert</p></figcaption></figure>
 
 Your new alert appears in the **Alert list**. An alert above the current price shows as **Above** with its price, and one below it shows as **Below**.
 
@@ -42,7 +42,7 @@ A percentage alert watches how far XRP moves, rather than where it ends up. It i
 6. Turn **Recurring Alert** on or off.
 7. Tap **Set price alert**.
 
-<figure><img src="../../.gitbook/assets/price-alerts-alert-by-percent-arrow_2x.png" alt="The Alert by % screen in Price Alerts, with a percentage entered, a rise selected, and the 24hr and 1hr options" width="375"><figcaption><p>Choose the size of the move and how fast it happens</p></figcaption></figure>
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2F2WkeyxbvJht63aFEQ4G4%2Fprice-alerts-alert-by-percent-arrow_2x.png?alt=media&#x26;token=5fb17936-cebe-4d6b-971c-16d474444c29" alt="The Alert by % screen in Price Alerts, with a percentage entered, a rise selected, and the 24hr and 1hr options" width="421"><figcaption><p>Choose the size of the move and how fast it happens</p></figcaption></figure>
 
 Your new alert appears in the **Alert list**, ready to watch for that move.
 
@@ -54,7 +54,7 @@ Every alert can notify you once, or keep watching after it triggers. With **Recu
 
 The **Alert list** on the **Alerts** tab shows every alert you have set. Each row shows the alert's level, such as **Above** and a price, and when the alert was created or last triggered. An upward arrow marks an alert above the price, and a downward arrow marks one below it. You can change, pause, or remove an alert from its row.
 
-<figure><img src="../../.gitbook/assets/price-alerts-alert-list_2x.png" alt="The Alert list in Price Alerts, with one alert above a price and one below it, each with edit, delete, and on-off controls" width="375"><figcaption><p>Each alert shows its level and when it last triggered</p></figcaption></figure>
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2F2k29IY5ERHBBFCfyYL7O%2Fprice-alerts-alert-list_2x.png?alt=media&#x26;token=3fdce195-e21e-4d9b-bd93-903016a9fac9" alt="The Alert list in Price Alerts, with one alert above a price and one below it, each with edit, delete, and on-off controls" width="422"><figcaption><p>Each alert shows its level and when it last triggered</p></figcaption></figure>
 
 Each number in the image matches one of these controls:
 
