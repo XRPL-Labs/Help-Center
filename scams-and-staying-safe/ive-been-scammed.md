@@ -8,11 +8,11 @@ Losing funds to a scam is upsetting, but you do not have to work through it alon
 
 ### Move anything that is left
 
-Most thieves empty an account within seconds, often with an automated script. Sometimes something is left behind, such as an escrow[^1] that has not been released yet, or a investment in a yield product. If you still have anything in the account, move it to a safe account now. A Xaman card or a brand-new account that Xaman creates for you are both good choices.&#x20;
+Most thieves empty an account within seconds, often with an automated script. Sometimes something is left behind, such as an escrow[^1] that has not been released yet, or an investment in a yield product. If you still have anything in the account, move it to a safe account now. A Xaman card or a brand-new account that Xaman creates for you are both good choices.&#x20;
 
 Do this from a phone you trust. If you are not sure your devices are clean, [_Keeping your devices clean after a scam_](https://help.xaman.app/app/scams-and-staying-safe/keeping-your-devices-clean-after-a-scam) shows how to set one up without erasing anything the police may need. If something cannot be moved yet, such as an escrow, you can take back control of the account itself with [_Rekeying your XRP Ledger account_](../security/how-to-rekey-your-account.md) and [_Disabling your master key_](../security/how-to-disable-the-master-key.md).
 
-If you sent the funds to the scammer yourself and never shared your account secret, your account is most likely still yours, and you can go straight to the _Report it to law enforcement section_ below.
+If you sent the funds to the scammer yourself and never shared your account secret, your account is most likely still yours, and you can go straight to the _Report it to law enforcement_ section below.
 
 {% hint style="danger" %}
 Anyone who has your account secret can sign for your account at any time. Every transaction they sign is permanent. Move what is left before you do anything else, then report the scam.
