@@ -93,6 +93,7 @@ We are truly sorry, but there is no way to recover an account once both cards ar
 * [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
 * [Got a new phone?](../your-accounts/importing-your-account/migrate-to-a-new-phone.md)
 * [Recovery scams](../scams-and-staying-safe/recovery-scams.md)
+* [Managing your Backup card](managing-your-backup-card.md)
 
 [^1]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
 
