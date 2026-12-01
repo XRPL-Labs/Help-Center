@@ -18,7 +18,7 @@ Tap **xApps** in the bottom navigation bar, tap the search icon, and search for 
 
 ### Set an alert for a price
 
-A price alert tells you when XRP reaches a price you pick. Set it above the current price to hear when XRP climbs to it, or below to hear when it drops to it. The screen shows the current price under the box, so you can see how far away your level is. Prices are shown in US dollars. \[Uncertain: confirm whether Price Alerts always uses US dollars, or follows the currency set in Xaman.]
+A price alert tells you when XRP reaches a price you pick. Set it above the current price to hear when XRP climbs to it, or below to hear when it drops to it. The screen shows the current price under the box, so you can see how far away your level is. Prices are shown in US dollars.&#x20;
 
 1. On the **Alerts** tab, tap **+ Create Alert**. If you already have alerts, tap **+ Add alert** instead.
 2. Tap **Alert by price**.
