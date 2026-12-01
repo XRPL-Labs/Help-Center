@@ -89,7 +89,6 @@ Crypto assets can change in value. This article explains how the feature works a
 ### See also
 
 * [Xaman xApps](./)
-* [Setting the currency in Xaman](../../using-the-xaman-app/how-to-set-the-currency.md)
 
 [^1]: A small app that runs inside Xaman, made by Xaman or by other developers.
 
