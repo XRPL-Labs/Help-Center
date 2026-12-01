@@ -26,9 +26,9 @@ The weak spots in a disaster are the things between you and the XRP Ledger, and 
 
 * **Your phone: replaceable.** If your phone is damaged or lost, install Xaman on another phone and add your account again with your account secret or your Xaman card. [_Got a new phone?_](../../your-accounts/importing-your-account/migrate-to-a-new-phone.md) walks you through it. Your funds wait on the XRP Ledger in the meantime.
 * **Power and internet: needed to reach your account.** Xaman connects to the XRP Ledger over Wi-Fi or mobile data. Without a connection, you cannot send anything, and Xaman cannot show you anything new from the XRP Ledger. Your funds are not affected, and everything works again once your phone is back online.
-* **Xaman's own servers: not needed for the basics.** XRPL Labs, the company behind Xaman, runs servers that add extra features to the app. If Xaman cannot reach them, it switches automatically to talking to the XRP Ledger directly, so you can still send transactions and add [trust lines](#user-content-fn-5)[^5] yourself. You can also choose which XRP Ledger servers Xaman connects to, under **Settings** > **Advanced** > **Network settings**.
+*   **Xaman's own servers: not needed for the basics.** We run servers that add extra features to Xaman. If Xaman cannot reach them, it switches automatically to talking to the XRP Ledger directly, so you can still send transactions and add [trust lines](#user-content-fn-5)[^5] yourself. You can also choose which XRP Ledger servers Xaman connects to, under **Settings** > **Advanced** > **Network settings**.
 
-[_What happens to my account if Xaman shuts down?_](../../getting-started-with-xaman/what-is-xaman/what-happens-to-my-account-if-xaman-shuts-down.md) covers what would happen if XRPL Labs itself were gone.
+    [_What happens to my account if Xaman shuts down?_](../../getting-started-with-xaman/what-is-xaman/what-happens-to-my-account-if-xaman-shuts-down.md) covers what would happen if XRPL Labs, the company behind Xaman, were gone.
 
 ### What about Xaman cards?
 
