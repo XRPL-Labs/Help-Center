@@ -14,7 +14,7 @@ The Backup card is not a copy of your Primary card. Each card keeps its own [acc
 * Your second Xaman card. It does not need to be imported first, and it does not need any XRP.
 * An up-to-date version of Xaman, on a phone with NFC[^3] turned on.
 
-If your cards have just arrived, start with [Setting up your Xaman cards](getting-started.md), which covers importing and activating your Primary card.
+If your cards have just arrived, start with [_Setting up your Xaman cards_](getting-started.md), which covers importing and activating your Primary card.
 
 ### Set up your Backup card
 
@@ -55,7 +55,7 @@ You can also start at any time from **Settings** > **Accounts**: tap **Edit** ne
 
 <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FKX2hMJfqVTb02qftpWXW%2Fxaman-backup-card-linked.png?alt=media&#x26;token=05eb2272-a7a8-4c00-8e04-da00bccbade1" alt="The Back-up card linked screen, confirming that both cards can use the account" width="330"><figcaption><p>Your Backup card is linked</p></figcaption></figure>
 
-Your Primary card approves the link, since only your Primary card can add a second key to its own account. Xaman then waits a moment while the XRP Ledger confirms it. Once you tap **Done**, the **No back-up card configured** reminder is gone, and the **Back-up card** line on your Primary account's **Edit account** screen shows your Backup card's name. That is your sign that both cards are ready to use.
+Your Primary card approves the link, since only your Primary card can add a second key to its own account. To check which card is your Backup card, replace it, or remove it, see [_Managing your Backup card_](managing-your-backup-card.md). Xaman then waits a moment while the XRP Ledger confirms it. Once you tap **Done**, the **No back-up card configured** reminder is gone, and the **Back-up card** line on your Primary account's **Edit account** screen shows your Backup card's name. That is your sign that both cards are ready to use.
 
 ### Which card to carry day to day
 
@@ -63,7 +63,7 @@ We recommend that you keep your Primary card somewhere safe, such as a safe, a s
 
 ### If you lose a card
 
-Losing one card is exactly what a Backup card protects you from, since the other card still gets you into your account. The steps depend on which card is missing, and [Lost or damaged cards](lost-or-damaged-cards.md) walks you through each case. One thing is worth doing right now, while both cards are in your hands: write down your Primary account's r-address[^4] and keep it somewhere safe. If you ever lose your phone and your Primary card together, you need it to reach your account with your Backup card.
+Losing one card is exactly what a Backup card protects you from, since the other card still gets you into your account. The steps depend on which card is missing, and [_Lost or damaged cards_](lost-or-damaged-cards.md) walks you through each case. One thing is worth doing right now, while both cards are in your hands: write down your Primary account's r-address[^4] and keep it somewhere safe. If you ever lose your phone and your Primary card together, you need it to reach your account with your Backup card.
 
 Xaman is a self-custody[^5] wallet, so we cannot recover a lost card, freeze an account, or reverse a transaction for you. Our support team will never ask for your account secret, or ask you to tap a card to fix your account. Anyone who asks is trying to take your funds.
 
@@ -83,7 +83,7 @@ That line is about the Backup card's own account, not your Primary account, so i
 
 **Can I use a regular XRP Ledger account as my backup instead of a card?**
 
-You can, though we recommend a second card. If you still want to set one up, see [Rekeying your XRP Ledger account](../security/how-to-rekey-your-account.md).
+You can, though we recommend a second card. If you still want to set one up, see [_Rekeying your XRP Ledger account_](../security/how-to-rekey-your-account.md).
 
 **I cannot find where to set up my Backup card. What should I do?**
 
@@ -96,9 +96,10 @@ The setup inside Xaman needs an up-to-date version of the app, so update Xaman f
 * [Setting up your Xaman cards](getting-started.md)
 * [Xaman cards](xaman-tangem-cards.md)
 * [Lost or damaged cards](lost-or-damaged-cards.md)
-* [How to import your Xaman card](...a-xaman-tangem-card.md)
+* [Import your Xaman card](...a-xaman-tangem-card.md)
 * [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
 * [Rekeying your XRP Ledger account](../security/how-to-rekey-your-account.md)
+* [Managing your Backup card](managing-your-backup-card.md)
 
 [^1]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
 
