@@ -114,7 +114,7 @@
   * [Upgrading your encryption](security/all-about-security/upgrading-your-encryption.md)
   * [Does Xaman support Two-Factor Authentication (2FA)?](security/all-about-security/2fa-and-xaman.md)
   * [Quantum Attacks and Xaman](security/all-about-security/quantum-attacks-and-xaman.md)
-  * [Xaman & natural disasters](security/all-about-security/xaman-and-natural-disasters.md)
+  * [Natural disasters and your funds](security/all-about-security/xaman-and-natural-disasters.md)
   * [Account present on another device](security/all-about-security/account-present-on-another-device.md)
 * [Rekeying your XRP Ledger account](security/how-to-rekey-your-account.md)
 * [Disabling your master key](security/how-to-disable-the-master-key.md)
