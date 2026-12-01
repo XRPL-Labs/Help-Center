@@ -55,11 +55,11 @@ You can also start at any time from **Settings** > **Accounts**: tap **Edit** ne
 
 <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FKX2hMJfqVTb02qftpWXW%2Fxaman-backup-card-linked.png?alt=media&#x26;token=05eb2272-a7a8-4c00-8e04-da00bccbade1" alt="The Back-up card linked screen, confirming that both cards can use the account" width="330"><figcaption><p>Your Backup card is linked</p></figcaption></figure>
 
-Your Primary card approves the link, since only your Primary card can add a second key to its own account. To check which card is your Backup card, replace it, or remove it, see [_Managing your Backup card_](managing-your-backup-card.md). Xaman then waits a moment while the XRP Ledger confirms it. Once you tap **Done**, the **No back-up card configured** reminder is gone, and the **Back-up card** line on your Primary account's **Edit account** screen shows your Backup card's name. That is your sign that both cards are ready to use.
+Your Primary card approves the link, since only your Primary card can add a second key to its own account. Xaman then waits a moment while the XRP Ledger confirms it. Once you tap **Done**, the **No back-up card configured** reminder is gone, and the **Back-up card** line on your Primary account's **Edit account** screen shows your Backup card's name. That is your sign that both cards are ready to use.
 
 ### Which card to carry day to day
 
-We recommend that you keep your Primary card somewhere safe, such as a safe, a safe deposit box, or a locked drawer, and carry your Backup card for everyday signing. The Primary card is the key to the account your money lives in, so it makes sense to keep it out of harm's way. If you lose the Backup card you carry, your Primary card can remove its link and still controls everything.
+We recommend that you keep your Primary card somewhere safe, such as a safe, a safe deposit box, or a locked drawer, and carry your Backup card for everyday signing. The Primary card is the key to the account your money lives in, so it makes sense to keep it out of harm's way. If you lose the Backup card you carry, your Primary card can remove its link and still controls everything. To check which card is your Backup card, replace it, or remove it, see [_Managing your Backup card_](managing-your-backup-card.md).&#x20;
 
 ### If you lose a card
 
@@ -96,7 +96,7 @@ The setup inside Xaman needs an up-to-date version of the app, so update Xaman f
 * [Setting up your Xaman cards](getting-started.md)
 * [Xaman cards](xaman-tangem-cards.md)
 * [Lost or damaged cards](lost-or-damaged-cards.md)
-* [Import your Xaman card](...a-xaman-tangem-card.md)
+* [Importing your Xaman card](...a-xaman-tangem-card.md)
 * [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
 * [Rekeying your XRP Ledger account](../security/how-to-rekey-your-account.md)
 * [Managing your Backup card](managing-your-backup-card.md)
