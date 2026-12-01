@@ -8,7 +8,7 @@ Losing funds to a scam is upsetting, but you do not have to work through it alon
 
 ### Move anything that is left
 
-Most thieves empty an account within seconds, often with an automated script. Sometimes something is left behind, such as an escrow[^1] that has not been released yet, or an investment in a yield product. If you still have anything in the account, move it to a safe account now. A Xaman card or a brand-new account that Xaman creates for you are both good choices.&#x20;
+Most thieves empty an account within seconds, often with an automated script. Sometimes something is left behind, such as an escrow[^1] that has not been released yet, or an investment in a yield product. If you still have anything in the account, move it to a safe account now. A Xaman card or a brand-new account that Xaman creates for you are both good choices.
 
 Do this from a phone you trust. If you are not sure your devices are clean, [_Keeping your devices clean after a scam_](https://help.xaman.app/app/scams-and-staying-safe/keeping-your-devices-clean-after-a-scam) shows how to set one up without erasing anything the police may need. If something cannot be moved yet, such as an escrow, you can take back control of the account itself with [_Rekeying your XRP Ledger account_](../security/how-to-rekey-your-account.md) and [_Disabling your master key_](../security/how-to-disable-the-master-key.md).
 
@@ -58,7 +58,7 @@ The police are the ones who can tell you what to do with your devices and your r
 
 ### Finding out what happened
 
-Almost everyone who loses funds wants to know how it happened, and whether Xaman was involved. That is what the police investigation is for. Investigators can examine your devices, your internet records, and your Wi-Fi records together, and they have the legal power to request records from anyone involved, including us. If any system was involved, including ours, that is evidence they need to prosecute the thief.&#x20;
+Almost everyone who loses funds wants to know how it happened, and whether Xaman was involved. That is what the police investigation is for. Investigators can examine your devices, your internet records, and your Wi-Fi records together, and they have the legal power to request records from anyone involved, including us. If any system was involved, including ours, that is evidence they need to prosecute the thief.
 
 What we can do is go through your account's history on the XRP Ledger with you. It shows what happened, such as whether funds left in a payment signed with your account secret, or after you signed a request that let another account sign for yours. You can add what we find to your police report. To go through it together, [contact us](https://xaman.app/detect/xapp:xumm.support-md).
 
@@ -100,7 +100,9 @@ We hear this often, and we believe you. We cannot tell from here how your accoun
 
 No. Your passcode[^5] and your signing password unlock Xaman and protect the account secret on your phone. They do not change the account secret itself, so anyone who already has a copy of it can still sign for your account. To keep what is left out of their reach, follow the _Move anything that is left_ section.
 
-Not sure what to move, or where to move it? Tell us what happened, and we will help.
+
+
+Still have questions? Tell us what happened, and we will help.
 
 <p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
