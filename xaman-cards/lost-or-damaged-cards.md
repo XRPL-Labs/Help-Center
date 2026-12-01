@@ -12,7 +12,7 @@ That is why every order includes at least two cards. With a second card linked t
 
 When you set up your cards, Xaman links your Backup card to your Primary account. It uses the XRP Ledger's [regular key](#user-content-fn-3)[^3] feature, which lets a second key sign for an account. After the link, either card can sign for your Primary account, so losing one card does not lock you out.
 
-If you have not linked a Backup card yet, do it now, while both cards are with you. Open your Primary account in Xaman and tap **No back-up card configured**. [Setting up a Backup card](setting-up-a-backup-card.md) walks you through it.
+If you have not linked a Backup card yet, do it now, while both cards are with you. Open your Primary account in Xaman and tap **No back-up card configured**. [_Setting up a Backup card_](setting-up-a-backup-card.md) walks you through it. Not sure which of your cards is the Backup card? [_Managing your Backup card_ ](managing-your-backup-card.md)shows you how to check, and how to replace or remove it.
 
 {% hint style="info" %}
 Write down your Primary account's r-address and keep it somewhere safe. If you lose your phone and your Primary card together, you need it to reach your account with your Backup card.
@@ -32,9 +32,9 @@ Anyone holding your Primary card can sign for your Primary account. They could s
 2. Send your XRP and tokens to another account you control.
 3. Sign each transaction with your Backup card.
 
-To receive a token, the other account needs a [trust line](#user-content-fn-4)[^4] for it first. If you do not have another account yet, see [How to create an XRP Ledger account](../getting-started-with-xaman/what-is-xaman/how-to-create-an-xrpl-account.md), or set up a new pair of Xaman cards. Your funds have moved once they show in the other account.
+To receive a token, the other account needs a [trust line](#user-content-fn-4)[^4] for it first. If you do not have another account yet, see [_How to create an XRP Ledger account_](../getting-started-with-xaman/what-is-xaman/how-to-create-an-xrpl-account.md), or set up a new pair of Xaman cards. Your funds have moved once they show in the other account.
 
-Once your funds are safe, you can delete the old Primary account to get back most of its reserve, signing with your Backup card. [How to delete an XRPL account](../your-accounts/importing-your-account/how-to-delete-an-xrpl-account.md) explains how.
+Once your funds are safe, you can delete the old Primary account to get back most of its reserve, signing with your Backup card. [_How to delete an XRPL account_](../your-accounts/importing-your-account/how-to-delete-an-xrpl-account.md) explains how.
 
 #### If your Backup card is lost or damaged
 
@@ -53,13 +53,13 @@ Until you remove the link, anyone holding your Backup card can sign for your Pri
 7. Hold your Primary card against your phone until the scan finishes.
 8. When **Back-up card removed** appears, tap **Done**.
 
-Once the link is removed, the **Back-up card** line on your Primary account's **Edit account** screen shows **Not set up yet** again. If you have a spare card, tap **Set up** to link it as your new Backup card. [Setting up a Backup card](setting-up-a-backup-card.md) walks you through it.
+Once the link is removed, the **Back-up card** line on your Primary account's **Edit account** screen shows **Not set up yet** again. If you have a spare card, tap **Set up** to link it as your new Backup card. [_Setting up a Backup card_](setting-up-a-backup-card.md) walks you through it.
 
 #### If something here does not match what you see
 
 We can help you work out which card is affected and what to do next. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
 
-<a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Open the Xaman Support xApp</a>
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
 ### Frequently asked questions
 
@@ -68,14 +68,14 @@ We can help you work out which card is affected and what to do next. Our support
 You can still reach your account with your Backup card. This is where the r-address[^5] you wrote down comes in.
 
 1. Install Xaman on your new phone.
-2. Import your Backup card. See [How to import your Xaman card](...a-xaman-tangem-card.md).
-3. Add your Primary account in **Read only** mode by entering its r-address. See [How to import an account in Read Only mode](../your-accounts/importing-your-account/...in-read-only-mode.md).
+2. Import your Backup card. See [_Importing your Xaman card_](...a-xaman-tangem-card.md).
+3. Add your Primary account in **Read only** mode by entering its r-address. See [_How to import an account in Read Only mode_](../your-accounts/importing-your-account/...in-read-only-mode.md).
 4. Send your funds from the Primary account to another account you control.
 5. Sign each transaction with your Backup card.
 
 **What if I lose my phone but still have both cards?**
 
-Nothing is lost, since your account secrets are on your cards, not your phone. Install Xaman on your new phone and import both cards again. Your Backup card link is stored on the XRP Ledger, so it still works. See [Got a new phone?](../your-accounts/importing-your-account/migrate-to-a-new-phone.md).
+Nothing is lost, since your account secrets are on your cards, not your phone. Install Xaman on your new phone and import both cards again. Your Backup card link is stored on the XRP Ledger, so it still works. See [_Got a new phone?_](../your-accounts/importing-your-account/migrate-to-a-new-phone.md).
 
 **My card is damaged, but it still works sometimes. What should I do?**
 
@@ -83,7 +83,7 @@ Treat it as a lost card while you can still use it. If it is your Primary card, 
 
 **What if I lose both cards?**
 
-We are truly sorry, but there is no way to recover an account once both cards are lost. Neither we nor anyone else can reach the account secret on a card, and anyone who offers to recover it is trying to take your money (see [Recovery scams](../scams-and-staying-safe/recovery-scams.md)). Keeping your two cards in different places means a single fire, theft, or lost bag cannot take both. See [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md).
+We are truly sorry, but there is no way to recover an account once both cards are lost. Neither we nor anyone else can reach the account secret on a card, and anyone who offers to recover it is trying to take your money (see [_Recovery scams_](../scams-and-staying-safe/recovery-scams.md)). Keeping your two cards in different places means a single fire, theft, or lost bag cannot take both. See [_Best security practices for the Xaman cards_](best-security-practices-using-a-xaman-card.md).
 
 ### See also
 
