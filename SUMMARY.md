@@ -128,7 +128,7 @@
 
 ## Scams and staying safe
 
-* [I've been scammed!](scams-and-staying-safe/ive-been-scammed.md)
+* [I've been scammed](scams-and-staying-safe/ive-been-scammed.md)
 * [Recovery scams](scams-and-staying-safe/recovery-scams.md)
 * [Airdrop scams](scams-and-staying-safe/airdrop-scams.md)
 * [NFT scams](scams-and-staying-safe/nft-scams.md)
