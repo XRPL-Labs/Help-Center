@@ -85,6 +85,7 @@ You can use new network features as soon as they go live, without waiting for a 
 ### See also
 
 * [Setting up a Backup card](../xaman-cards/setting-up-a-backup-card.md)
+* [Managing your Backup card](../xaman-cards/managing-your-backup-card.md)
 * [Spam on the XRP Ledger](../scams-and-staying-safe/spam-on-the-xrp-ledger.md)
 * [Token vetting and the token warning](../tokens-trust-lines-and-nfts/token-vetting-and-the-token-warning.md)
 * [What's New in Xaman 5.0](previous-releases/whats-new-in-xaman-5.0.md)
