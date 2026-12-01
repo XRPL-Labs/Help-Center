@@ -139,8 +139,7 @@ Do not import the cards yet. Read [My card package arrived opened](my-card-packa
 * [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
 * [Lost or damaged cards](lost-or-damaged-cards.md)
 * [Activating a Xaman card account on Xahau](../xahau/activating-a-xahau-account/activating-a-xaman-card-account-on-xahau.md)
-
-
+* [Managing your Backup card](managing-your-backup-card.md)
 
 [^1]: Sending an account its first XRP, enough to cover its reserve. Until then, the account does not exist on the XRP Ledger.
 
