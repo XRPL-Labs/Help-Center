@@ -161,6 +161,7 @@
   * [Account Worth](xapps/xaman-xapps/account-worth.md)
   * [Account merge](xapps/xaman-xapps/account-merge.md)
   * [DEX Trade](xapps/xaman-xapps/dex-trade.md)
+  * [Price Alerts](xapps/xaman-xapps/price-alerts.md)
   * [Path Finding](xapps/xaman-xapps/path-finding.md)
 * [XRPL Services](xapps/xrpl-services/README.md)
   * [Token Trasher](xapps/xrpl-services/token-trasher/README.md)
