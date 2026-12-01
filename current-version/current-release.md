@@ -12,7 +12,7 @@ The update is a phased release, rolling out gradually on the App Store and Googl
 
 ### Set up your Xaman (Tangem) card backup
 
-Every Xaman Tangem card ships as a set, and the second card is your backup. If the original is ever lost or damaged, the backup keeps full access to the account. 5.4.0 makes setting it up a guided flow: scan the backup card, approve the link with your original card, and wait while the network confirms it. No funds need to be added to the backup card.
+Every Xaman Tangem card ships as a set, and the second card is your backup. If the original is ever lost or damaged, the backup keeps full access to the account. With 5.4.0, setting it up is a guided flow: scan the backup card, approve the link with your original card, and wait while the network confirms it. No funds need to be added to the backup card.
 
 1. Tap **Settings** > **Accounts**.
 2. Select your Xaman card account.
@@ -24,7 +24,7 @@ From the same screen you can also:
 * Replace a backup card
 * Remove a backup card, with a clear warning about what that means for your access
 
-A backup card is the difference between a lost card and a lost account. [_Setting up a Backup card_](../xaman-cards/setting-up-a-backup-card.md) covers the flow in detail.
+A backup card is the difference between a lost card and a lost account. [_Setting up a Backup card_](../xaman-cards/setting-up-a-backup-card.md) covers the flow in detail. [_Managing your Backup card_](../xaman-cards/managing-your-backup-card.md) shows you how to identify, replace, or remove one.
 
 ### Stronger scam warnings, and a faster way out
 
@@ -70,7 +70,7 @@ Once you have it: if you hold a Xaman Tangem card, open **Settings** > **Account
 
 As always, feedback helps shape the next releases. If you run into issues or notice anything off, report it through the Xaman Support xApp.
 
-<a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Open the Xaman Support xApp</a>
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
 ### Frequently asked questions
 
