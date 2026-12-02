@@ -20,7 +20,7 @@ The owner reserve can change too, and the **Reserved** screen lists it for every
 
 ### Before you get started
 
-* Your new account in Xaman. Its r-address shows under the account name on the **Home** screen.
+* Your new account in Xaman. Its r-address shows under the account name on the **Home** screen, and **Show account QR** opens it with **Copy** and **Share** buttons and a QR code.
 * To fund it from another account in Xaman, that account needs **Full access** and enough XRP above its own reserve.
 
 ### Choose a way to activate
@@ -81,14 +81,15 @@ Your XRP arrives once the provider completes the order, and your account is acti
 
 ### Withdraw XRP from an exchange
 
-If you already hold XRP on an exchange, you can withdraw it straight to your new account. The XRP is in the exchange's account until it arrives, so you make the withdrawal on the exchange's app or website, not in Xaman. For some exchanges, Xaman can show you how: tap **Fund via Exchange** on the **Activation** screen, select your exchange, and our instructions for it open. Those instructions explain the steps, but they do not move any XRP. On most exchanges, the steps look like this:
+If you already hold XRP on an exchange, you can withdraw it straight to your new account. The XRP is in the exchange's account until it arrives, so you make the withdrawal on the exchange's app or website, not in Xaman. For some exchanges, Xaman can show you how: tap **Fund via Exchange** on the **Activation** screen, select your exchange, and our instructions for it open. Those instructions explain the steps, but they do not move any XRP. On most exchanges, the steps look like this:<br>
 
-1. In Xaman, copy your new account's r-address from the **Home** screen.&#x20;
-2. On your exchange, open the withdrawal page for XRP.
-3. If the exchange asks for a network, select the XRP Ledger (XRPL).
-4. Paste your r-address as the withdrawal address.
-5. Leave the [Destination Tag](#user-content-fn-8)[^8] field empty.
-6. Enter the amount, and confirm the withdrawal.
+1. In Xaman, tap **Show account QR** on the **Home** screen.
+2. Tap **Copy** to copy your r-address.
+3. On your exchange, open the withdrawal page for XRP.
+4. If the exchange asks for a network, select the XRP Ledger (XRPL).
+5. Paste your r-address as the withdrawal address.
+6. Leave the [Destination Tag](#user-content-fn-8)[^8] field empty.
+7. Enter the amount, and confirm the withdrawal.
 
 Your Xaman account belongs only to you, so XRP sent to it does not need a Destination Tag. If your exchange will not let you leave the field empty, look for an option to send without a tag, or ask its support team. [_Destination tags_](../../sending-receiving-and-cashing-out/destination-tags.md) explains when a tag is needed.
 
@@ -117,7 +118,7 @@ If your exchange is not on the list, the steps above work for most exchanges, an
 
 ### Ask someone to send you XRP
 
-A friend or family member with an active XRP Ledger account can activate yours by sending XRP to it. Share your r-address with them, from under the account name on the **Home** screen. Your r-address is safe to share, since it only lets people send to you. Ask them to send at least the base reserve, and a little more if you plan to add tokens. If they use Xaman, [_Sending XRP and tokens from Xaman_](../../sending-receiving-and-cashing-out/sending-tokens-from-xaman.md) shows them how.
+A friend or family member with an active XRP Ledger account can activate yours by sending XRP to it. To share your r-address, tap **Show account QR** on the **Home** screen, then tap **Share**, or let them scan the QR code there. Your r-address is safe to share, since it only lets people send to you. Ask them to send at least the base reserve, and a little more if you plan to add tokens. If they use Xaman, [_Sending XRP and tokens from Xaman_](../../sending-receiving-and-cashing-out/sending-tokens-from-xaman.md) shows them how.
 
 {% hint style="danger" %}
 Activating an account never needs its account secret, only a payment to its r-address. Anyone who asks for your account secret is trying to take your funds. Never share it, whatever reason they give, and remember that our support team will never ask for it.
