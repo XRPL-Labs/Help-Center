@@ -37,7 +37,7 @@
 
 ## getting xrp into xaman
 
-* [Activating an account (XRPL)](getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/README.md)
+* [Activating your XRP Ledger account](getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/README.md)
   * [Sending from an exchange](getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/README.md)
     * [How to Send XRP from eToro](getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/how-to-send-xrp-from-etoro.md)
     * [How to Send XRP from Gemini](getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/how-to-send-xrp-from-gemini.md)
