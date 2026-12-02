@@ -8,7 +8,7 @@ A new account in Xaman gets its own r-address[^1] right away, but it does not ex
 
 Activation takes one payment, and you have five ways to make it. You can claim the XRP on a pre-funded Xaman card, fund the account from another of your accounts, buy XRP in Xaman, withdraw XRP from an exchange[^5], or ask someone you know to send it. This article explains how activation works, then takes you through each way, so you can pick the one that fits your situation.
 
-This article covers the XRP Ledger. To activate an account on Xahau, see [_Activating a Xahau account_](https://help.xaman.app/app/xahau/activating-a-xahau-account).
+This article covers the XRP Ledger. To activate an account on Xahau, see [_Activating a Xahau account_](../../getting-started-with-xumm/activating-a-xahau-account/).
 
 ### How activation works
 
@@ -16,7 +16,7 @@ Every active account on the XRP Ledger keeps a minimum amount of XRP, called the
 
 The reserve is not a fee. The XRP stays in your account and shows in your balance, but the account keeps it for as long as it exists, so you cannot send or spend it. That is why it helps to send a little more than the reserve. Every transaction pays a tiny [network fee](#user-content-fn-6)[^6], and each [trust line](#user-content-fn-7)[^7] you add holds another 0.2 XRP as an owner reserve (as of November 2026).
 
-The owner reserve can change too, and the **Reserved** screen lists it for every object your account holds. [_Reserves on the XRP Ledger_](https://help.xaman.app/app/xrp-ledger-basics/xrp-ledger-concepts/about-reserves) explains both kinds of reserve, and how to get them back.
+The owner reserve can change too, and the **Reserved** screen lists it for every object your account holds. [_Reserves on the XRP Ledger_](../../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md) explains both kinds of reserve, and how to get them back.
 
 ### Before you get started
 
@@ -35,27 +35,15 @@ The right way for you depends on what you already have:
 
 Three of these ways start from the same place. On the **Home** screen of your new account, tap **Activate your account**.&#x20;
 
-<figure><img src="../../.gitbook/assets/xaman-not-activated-notice-2x (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/xaman-not-activated-notice-2x (1).png" alt="The Your account is not activated! notice on the Xaman Home screen, with the Activate your account button marked" width="375"><figcaption><p>A new account shows this until its first XRP arrives</p></figcaption></figure>
 
 The **Activation** screen opens, with **Buy XRP**, **Fund with existing account**, and **Fund via Exchange**.
 
-<figure><img src="../../.gitbook/assets/xaman-activation-screen-2x (1).png" alt="" width="375"><figcaption></figcaption></figure>
-
-> **\[IMAGE PLACEHOLDER]**
->
-> * **Description:** The not-activated notice on the Home screen, cropped inside its panel: the heading Your account is not activated!, the text about an initial deposit of at least 1 XRP, and the Activate your account button. Standard arrow pointing right at the left edge of the button. Default theme.
-> * **Caption:** A new account shows this until its first XRP arrives
-> * **Alt text:** The Your account is not activated! notice on the Xaman Home screen, with the Activate your account button marked
-
-> **\[IMAGE PLACEHOLDER]**
->
-> * **Description:** The Activation screen (XRP Ledger), from the Activate your account heading down to the three buttons: Buy XRP, Fund with existing account, and Fund via Exchange. No arrow.
-> * **Caption:** Three ways to fund a new account, all in one place
-> * **Alt text:** The Xaman Activation screen with the Buy XRP, Fund with existing account, and Fund via Exchange buttons
+<figure><img src="../../.gitbook/assets/xaman-activation-screen-2x (1).png" alt="The Xaman Activation screen with the Buy XRP, Fund with existing account, and Fund via Exchange buttons" width="375"><figcaption><p>Three ways to fund a new account, all in one place</p></figcaption></figure>
 
 ### Claim the XRP on your pre-funded card
 
-If you have Xaman cards, one of them comes in a clear sleeve with an orange label. That is your pre-funded card, and it becomes your Primary card, so it is the one to import first. When the import finishes, Xaman offers to activate the card's account: tap **Activate your account**, then **Activate**, and we send the XRP to it. You never need to share anything or send anything yourself. [_Pre-funded Xaman cards_](https://help.xaman.app/app/xaman-cards/what-is-a-pre-funded-xaman-card) has the full steps, with pictures.
+If you have Xaman cards, one of them comes in a clear sleeve with an orange label. That is your pre-funded card, and it becomes your Primary card, so it is the one to import first. When the import finishes, Xaman offers to activate the card's account: tap **Activate your account**, then **Activate**, and we send the XRP to it. You never need to share anything or send anything yourself. [_Pre-funded Xaman cards_](../../xaman-cards/what-is-a-pre-funded-xaman-card.md) has the full steps, with pictures.
 
 ### Fund it from another of your accounts
 
@@ -89,7 +77,7 @@ We work with payment providers that sell XRP and send it straight to your accoun
 5. Under **Supported providers**, find a provider with Buy in its name, and tap **Open xApp**.
 6. Follow the steps in the provider's xApp.
 
-Your XRP arrives once the provider completes the order, and your account is active as soon as it does. How long that takes depends on the provider and your payment method. [_Buying XRP_](https://help.xaman.app/app/getting-xrp-into-xaman/buying-xrp) has more about the providers we work with.
+Your XRP arrives once the provider completes the order, and your account is active as soon as it does. How long that takes depends on the provider and your payment method. [_Buying XRP_](../buying-xrp/) has more about the providers we work with.
 
 ### Withdraw XRP from an exchange
 
@@ -102,7 +90,7 @@ If you already hold XRP on an exchange, you can withdraw it straight to your new
 5. Leave the [Destination Tag](#user-content-fn-8)[^8] field empty.
 6. Enter the amount, and confirm the withdrawal.
 
-Your Xaman account belongs only to you, so XRP sent to it does not need a Destination Tag. If your exchange will not let you leave the field empty, look for an option to send without a tag, or ask its support team. [_Destination tags_](https://help.xaman.app/app/sending-receiving-and-cashing-out/destination-tags) explains when a tag is needed.
+Your Xaman account belongs only to you, so XRP sent to it does not need a Destination Tag. If your exchange will not let you leave the field empty, look for an option to send without a tag, or ask its support team. [_Destination tags_](../../sending-receiving-and-cashing-out/destination-tags.md) explains when a tag is needed.
 
 Check the amount carefully. Exchanges usually charge a withdrawal fee and set a minimum withdrawal, so make sure the XRP that arrives, after the fee, is at least the base reserve. Some exchanges send withdrawals within minutes, while others hold them for a review first.
 
@@ -112,24 +100,24 @@ A withdrawal sent to the wrong address cannot be reversed. Once the XRP Ledger v
 
 We have step-by-step guides for these exchanges. We list them because many readers use them, not as a recommendation, and each exchange sets its own fees, limits, and rules:
 
-* [How to Send XRP from Binance](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-binance)
-* [How to Send XRP from Bitrue](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-bitrue)
-* [How to Send XRP from Bitstamp](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-bitstamp)
-* [How to Send XRP from Coinbase](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-coinbase)
-* [How to Send XRP from Crypto.Com](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-crypto.com)
-* [How to Send XRP from eToro](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/how-to-send-xrp-from-etoro)
-* [How to Send XRP from GateHub](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-gatehub)
-* [How to Send XRP from Gemini](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/how-to-send-xrp-from-gemini)
-* [How to Send XRP from Kraken](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-kraken)
-* [How to Send XRP from Kucoin](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-kucoin)
-* [How to Send XRP from Luno](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/how-to-send-xrp-from-luno)
-* [How to Send XRP from Uphold](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-uphold)
+* [How to Send XRP from Binance](sending-from-an-exchange/from-binance.md)
+* [How to Send XRP from Bitrue](sending-from-an-exchange/from-bitrue.md)
+* [How to Send XRP from Bitstamp](sending-from-an-exchange/from-bitstamp.md)
+* [How to Send XRP from Coinbase](sending-from-an-exchange/from-coinbase.md)
+* [How to Send XRP from Crypto.Com](sending-from-an-exchange/from-crypto.com.md)
+* [How to Send XRP from eToro](sending-from-an-exchange/how-to-send-xrp-from-etoro.md)
+* [How to Send XRP from GateHub](sending-from-an-exchange/from-gatehub.md)
+* [How to Send XRP from Gemini](sending-from-an-exchange/how-to-send-xrp-from-gemini.md)
+* [How to Send XRP from Kraken](sending-from-an-exchange/from-kraken.md)
+* [How to Send XRP from Kucoin](sending-from-an-exchange/from-kucoin.md)
+* [How to Send XRP from Luno](sending-from-an-exchange/how-to-send-xrp-from-luno.md)
+* [How to Send XRP from Uphold](sending-from-an-exchange/from-uphold.md)
 
 If your exchange is not on the list, the steps above work for most exchanges, and its own help pages show where to find its withdrawal screen.
 
 ### Ask someone to send you XRP
 
-A friend or family member with an active XRP Ledger account can activate yours by sending XRP to it. Share your r-address with them, from under the account name on the **Home** screen. Your r-address is safe to share, since it only lets people send to you. Ask them to send at least the base reserve, and a little more if you plan to add tokens. If they use Xaman, [_Sending XRP and tokens from Xaman_](https://help.xaman.app/app/sending-receiving-and-cashing-out/sending-tokens-from-xaman) shows them how.
+A friend or family member with an active XRP Ledger account can activate yours by sending XRP to it. Share your r-address with them, from under the account name on the **Home** screen. Your r-address is safe to share, since it only lets people send to you. Ask them to send at least the base reserve, and a little more if you plan to add tokens. If they use Xaman, [_Sending XRP and tokens from Xaman_](../../sending-receiving-and-cashing-out/sending-tokens-from-xaman.md) shows them how.
 
 {% hint style="danger" %}
 Activating an account never needs its account secret, only a payment to its r-address. Anyone who asks for your account secret is trying to take your funds. Never share it, whatever reason they give, and remember that our support team will never ask for it.
@@ -147,7 +135,7 @@ If the XRP left the sender and your account still shows as not activated, we can
 
 **My account is activated. Why can't I send all of my XRP?**
 
-Part of your balance is the account's reserve, which stays in the account for as long as it exists. The XRP Ledger sets it aside, not Xaman, so every wallet shows the same amount. Tap **Reserved** under your XRP balance to see how much you can send. [_Reserves on the XRP Ledger_](https://help.xaman.app/app/xrp-ledger-basics/xrp-ledger-concepts/about-reserves) explains the rest.
+Part of your balance is the account's reserve, which stays in the account for as long as it exists. The XRP Ledger sets it aside, not Xaman, so every wallet shows the same amount. Tap **Reserved** under your XRP balance to see how much you can send. [_Reserves on the XRP Ledger_](../../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md) explains the rest.
 
 **I tapped Fund via Exchange. Why is my account still not activated?**
 
@@ -159,18 +147,18 @@ No. Your Backup card only signs for your Primary account, so its own account nev
 
 **Can I get back the XRP I used to activate my account?**
 
-Yes, most of it, once you no longer need the account. The only way to recover the base reserve is to delete the account from the XRP Ledger, which sends its XRP to another account. Deleting an account costs 0.2 XRP (as of November 2026). It is the XRP Ledger's own fee, which it can change, and the **Review transaction** screen shows the current amount before you sign. [_How to delete an XRPL account_](https://help.xaman.app/app/your-accounts/importing-your-account/how-to-delete-an-xrpl-account) explains how.
+Yes, most of it, once you no longer need the account. The only way to recover the base reserve is to delete the account from the XRP Ledger, which sends its XRP to another account. Deleting an account costs 0.2 XRP (as of November 2026). It is the XRP Ledger's own fee, which it can change, and the **Review transaction** screen shows the current amount before you sign. [_How to delete an XRPL account_](../../your-accounts/importing-your-account/how-to-delete-an-xrpl-account.md) explains how.
 
 Crypto assets can change in value. This article explains how the feature works and is not financial advice.
 
 ### See also
 
-* [Reserves on the XRP Ledger](https://help.xaman.app/app/xrp-ledger-basics/xrp-ledger-concepts/about-reserves)
-* [Pre-funded Xaman cards](https://help.xaman.app/app/xaman-cards/what-is-a-pre-funded-xaman-card)
-* [Buying XRP](https://help.xaman.app/app/getting-xrp-into-xaman/buying-xrp)
-* [Destination tags](https://help.xaman.app/app/sending-receiving-and-cashing-out/destination-tags)
-* [How to create an XRP Ledger account](https://help.xaman.app/app/getting-started-with-xaman/what-is-xaman/how-to-create-an-xrpl-account)
-* [Activating a Xahau account](https://help.xaman.app/app/xahau/activating-a-xahau-account)
+* [Reserves on the XRP Ledger](../../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md)
+* [Pre-funded Xaman cards](../../xaman-cards/what-is-a-pre-funded-xaman-card.md)
+* [Buying XRP](../buying-xrp/)
+* [Destination tags](../../sending-receiving-and-cashing-out/destination-tags.md)
+* [How to create an XRP Ledger account](../../getting-started-with-xaman/what-is-xaman/how-to-create-an-xrpl-account.md)
+* [Activating a Xahau account](../../getting-started-with-xumm/activating-a-xahau-account/)
 
 [^1]: Your account's address on the XRP Ledger. It always starts with "r", and it is safe to share.
 
