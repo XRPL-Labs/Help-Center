@@ -83,7 +83,7 @@ Your XRP arrives once the provider completes the order, and your account is acti
 
 If you already hold XRP on an exchange, you can withdraw it straight to your new account. The XRP is in the exchange's account until it arrives, so you make the withdrawal on the exchange's app or website, not in Xaman. For some exchanges, Xaman can show you how: tap **Fund via Exchange** on the **Activation** screen, select your exchange, and our instructions for it open. Those instructions explain the steps, but they do not move any XRP. On most exchanges, the steps look like this:
 
-1. In Xaman, copy your new account's r-address from the **Home** screen. \[Uncertain: confirm how to copy it]
+1. In Xaman, copy your new account's r-address from the **Home** screen.&#x20;
 2. On your exchange, open the withdrawal page for XRP.
 3. If the exchange asks for a network, select the XRP Ledger (XRPL).
 4. Paste your r-address as the withdrawal address.
