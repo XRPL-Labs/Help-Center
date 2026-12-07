@@ -46,9 +46,9 @@ The research that drew the most attention, published by Anthropic on November 30
 
 ### What the XRP Ledger is doing
 
-Teams across the XRP Ledger community are building quantum-resistant signatures, and the work is moving quickly. The XRP Ledger Foundation has proposed a new kind of key, based on a signature standard the US National Institute of Standards and Technology (NIST) approved in 2024. Under that design, you would add a quantum-resistant key to your existing account and then turn off the old one. Your r-address, XRP, and tokens would stay&#x20;
+Teams across the XRP Ledger community are building quantum-resistant signatures, and the work is moving quickly. The XRP Ledger Foundation has proposed a new kind of key, based on a signature standard the US National Institute of Standards and Technology (NIST) approved in 2024. Under that design, you would add a quantum-resistant key to your existing account and then turn off the old one. Your r-address, XRP, and tokens would stay where they are.
 
-In early December 2026, all six validators on a Foundation test network switched to quantum-resistant keys without stopping the network. A test account then sent a payment signed with the new kind of key. The test showed that wallets and validators can both work with the new keys, on a test network kept separate from the XRP Ledger itself.
+In early December 2026, all six validators[^6] on a Foundation test network switched to quantum-resistant keys without stopping the network. A test account then sent a payment signed with the new kind of key. The test showed that wallets and validators can both work with the new keys, on a test network kept separate from the XRP Ledger itself.
 
 Any change to how the XRP Ledger signs transactions needs an amendment, which the validators vote on. An amendment activates only after more than 80% of trusted validators support it for two weeks in a row. As of December 2026, the new keys run only on test networks, and nothing has changed on the XRP Ledger itself. We are also working on quantum protection in Xaman itself. When it is ready, this article will explain how it works and how to use it.
 
@@ -98,3 +98,5 @@ No. The warning is about preparing for future risk, and the discoveries behind i
 [^4]: The key created with your account, from its account secret. It can be turned off once another key is in place.
 
 [^5]: A second key that can sign for your account, such as a Backup card.
+
+[^6]: A computer that helps the XRP Ledger agree on which transactions are valid. Validators cannot reverse or change transactions.
