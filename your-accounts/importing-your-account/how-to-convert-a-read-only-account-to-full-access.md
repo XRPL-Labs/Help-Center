@@ -44,9 +44,9 @@ then choose **Full access**.
 
 Xaman supports all industry-standard account secret types. When you created your account, you received one of them. Choose the type that matches your account, then follow that article to finish the import.
 
-* **Secret Numbers:** [How to import your Secret Numbers](https://help.xaman.app/app/getting-started-with-xaman/importing-your-account/...with-secret-numbers.md)
-* **Family Seed:** [How to import your Family Seed](https://help.xaman.app/app/getting-started-with-xaman/importing-your-account/...with-a-family-seed.md)
-* **Mnemonic:** [How to import your Mnemonic](https://help.xaman.app/app/getting-started-with-xaman/importing-your-account/...with-a-mnemonic.md)
+* **Secret Numbers:** [How to import your Secret Numbers](...with-secret-numbers.md)
+* **Family Seed:** [How to import your Family Seed](...with-a-family-seed.md)
+* **Mnemonic:** [How to import your Mnemonic](...with-a-mnemonic.md)
 
 ### What if you do not have your account secret?
 
@@ -57,7 +57,7 @@ Two facts matter here:
 * **Xaman cannot display or recover an account secret.** Xaman is built so that it never shows them. If you lose the account secret, Xaman cannot give it back to you.
 * **You cannot convert to Full access without it.** The conversion needs the correct account secret. If you do not have it, you cannot complete the conversion.
 
-If you do not have your account secret, read [I've lost my account secret!](https://help.xaman.app/app/learning-more-about-xaman/ive-lost-my-account-secret). That article covers all of your options. The short list:
+If you do not have your account secret, read [I've lost my account secret!](../../security/ive-lost-my-account-secret.md). That article covers all of your options. The short list:
 
 * **You still have signing access on a device:** create a new account in Xaman, activate it with 1 XRP, and move your assets over with the **Send** feature.
 * **Your account is on a Xaman card (Tangem):** the card is the key. Tap it to your phone and sign. There are no secret numbers to lose.
@@ -82,10 +82,10 @@ No. The XRP Ledger has no central authority and no way to link your identity to 
 
 _**Can Xaman give me my account secret back?**_
 
-No. Xaman cannot display or recover an account secret. See [Can I view/export my account secret?](https://help.xaman.app/app/learning-more-about-xaman/can-i-view-export-my-account-secret.md).
+No. Xaman cannot display or recover an account secret. See [Can I view/export my account secret?](../../security/can-i-view-export-my-account-secret.md).
 
 ### See also
 
-* [I've lost my account secret!](https://help.xaman.app/app/learning-more-about-xaman/ive-lost-my-account-secret)
-* [Can I view/export my account secret?](https://help.xaman.app/app/learning-more-about-xaman/can-i-view-export-my-account-secret)
+* [I've lost my account secret!](../../security/ive-lost-my-account-secret.md)
+* [Can I view/export my account secret?](../../security/can-i-view-export-my-account-secret.md)
 
