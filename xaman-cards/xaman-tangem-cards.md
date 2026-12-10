@@ -65,7 +65,7 @@ When your cards arrive, [_Setting up your Xaman cards_](getting-started.md) take
 
 Xaman cards are made by Tangem, but they run custom firmware that XRPL Labs tuned and re-audited for the XRP Ledger and Xahau. Tangem also sells its own cards, and those are a different product. The latest Tangem cards run a new firmware version that Xaman does not currently support, so a Tangem card bought from Tangem today will not work in Xaman, even if you set it up in Xaman first. If you want a card for your Xaman account, order Xaman cards from us, as the _Get Xaman cards_ section describes.
 
-A Xaman card bought from Xaman works with Xaman as this article describes. Set it up in Xaman first, and once it is set up, you can also import it into the Tangem app and use it there too. Any Tangem card you already use in the Tangem app keeps working there as usual. For questions about using a card in the Tangem app, Tangem support is the place to ask.
+A Xaman card bought from Xaman keeps working with every new release of Xaman. Set it up in Xaman first, and once it is set up, you can also import it into the Tangem app and use it there too. An older Tangem card that you already set up in Xaman keeps working with Xaman as well. Any Tangem card you already use in the Tangem app keeps working there as usual. For questions about using a card in the Tangem app, Tangem support is the place to ask.
 
 {% hint style="warning" %}
 The latest Tangem cards sold by Tangem run firmware that Xaman does not support. A card like this cannot be added to Xaman, even when you set it up in Xaman first. To use a card with Xaman, order Xaman cards from us.
@@ -87,7 +87,7 @@ Your Primary card's account needs to be activated, like any XRP Ledger account, 
 
 **Can I use my Tangem card with Xaman?**
 
-Not if it is one of the latest Tangem cards. Tangem's newest cards run a firmware version that Xaman does not currently support, so they cannot be added to Xaman, even if you have never set them up anywhere. Your Tangem card keeps working in the Tangem app as usual. If you'd like a card for your Xaman account, [_Get Cards_](get-cards-tangem.md) explains how to order Xaman cards in Xaman.
+Not if it is one of the latest Tangem cards. Tangem's newest cards run a firmware version that Xaman does not currently support, so they cannot be added to Xaman, even if you have never set them up anywhere. An older Tangem card that you already set up in Xaman keeps working with Xaman, and any Tangem card keeps working in the Tangem app as usual. If you'd like a card for your Xaman account, [_Get Cards_](get-cards-tangem.md) explains how to order Xaman cards in Xaman.
 
 **My card package arrived opened. Is my card still safe to use?**
 
