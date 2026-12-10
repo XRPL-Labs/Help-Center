@@ -76,7 +76,11 @@ Spreading your funds this way means that if someone ever gained access to one ac
 
 ### Only buy cards directly from Xaman
 
-Only buy Xaman cards from the official store at [xaman.app/cards](https://xaman.app/cards). Do not buy cards second-hand, from online marketplaces, or from other sellers. A card from anyone else could have been used before.
+Only buy Xaman cards from the official store on the [Xaman website](https://xaman.app/cards). Do not buy cards second-hand, from online marketplaces, or from other sellers, since a card from anyone else could have been used before.&#x20;
+
+{% hint style="info" %}
+Cards sold by Tangem, the company that makes Xaman cards, are a different product: the latest ones run a firmware version that Xaman does not currently support, so they cannot be added to Xaman at all. [_Xaman cards_](xaman-tangem-cards.md) explains the difference.
+{% endhint %}
 
 Xaman checks every new card the first time you tap it, to confirm the card is genuine and has never been used. If the app warns you that a card was used before, stop. Do not import that card, and contact us through the [Xaman Support xApp](#user-content-fn-12)[^12]. The warning is expected when you re-import one of your own cards, for example on a new phone.
 
