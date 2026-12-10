@@ -63,13 +63,12 @@ When your cards arrive, [Setting up your Xaman cards](getting-started.md) takes 
 
 ### Xaman cards and Tangem cards
 
-Xaman cards are branded Tangem cards, but they run custom firmware that XRPL Labs had tuned and re-audited for the XRP Ledger and Xahau. That gives you two kinds of cards, and what you can do with each depends on where you bought it and where you set it up first:
+Xaman cards are made by Tangem, but they run custom firmware that XRPL Labs had tuned and re-audited for the XRP Ledger and Xahau. Tangem also sells its own cards, and those are a different product. The latest Tangem cards run a new firmware version that Xaman does not currently support, so a Tangem card bought from Tangem today will not work in Xaman, even if you set it up in Xaman first. If you want a card for your Xaman account, order Xaman cards from us, as described in [Get Xaman cards](https://help.xaman.app/app/xaman-cards/xaman-tangem-cards#get-xaman-cards).
 
-* **A Xaman card, bought from Xaman: set it up in Xaman first.** Once it is set up in Xaman, you can also import it into the Tangem app and use it there too.
-* **A Tangem card, bought from Tangem: set it up in Xaman first if you want to use it with Xaman.** A Tangem card that was set up in the Tangem app first does not work in Xaman. It keeps working in the Tangem app as usual.
+A Xaman card bought from Xaman works just as before. Set it up in Xaman first, and once it is set up, you can also import it into the Tangem app and use it there too. Any Tangem card you already use in the Tangem app keeps working there as usual. For questions about using a card in the Tangem app, Tangem support is the place to ask.
 
 {% hint style="warning" %}
-A Tangem card set up in the Tangem app first does not work in Xaman. You can keep using it in the Tangem app, but not with Xaman. If you plan to use a new Tangem card with Xaman, set it up in Xaman first.
+The latest Tangem cards sold by Tangem do not work in Xaman, even when you set them up in Xaman first. To use a card with Xaman, order Xaman cards from Xaman.
 {% endhint %}
 
 ### Frequently asked questions
@@ -88,7 +87,7 @@ No. ATMs and payment terminals do not recognize Xaman cards, since the chip only
 
 **Can I use my Tangem card with Xaman?**
 
-Yes, if you have not set it up in the Tangem app yet. Set up the card in Xaman first, as described in [How to import your Xaman card](...a-xaman-tangem-card.md). After that, you can also import it into the Tangem app. If you already set up the card in the Tangem app, you cannot add it to Xaman, and you can keep using it with the Tangem app as usual.
+Not if it is one of the latest Tangem cards. Tangem's newest cards run a firmware version that Xaman does not currently support, so they cannot be added to Xaman, even if you have never set them up anywhere. Your Tangem card keeps working in the Tangem app as usual. If you'd like a card for your Xaman account, you can order Xaman cards in Xaman with the [Get Cards xApp](get-cards-tangem.md).
 
 **My card package arrived opened. Is my card still safe to use?**
 
