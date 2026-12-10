@@ -75,11 +75,7 @@ The latest Tangem cards sold by Tangem run firmware that Xaman does not support.
 
 **Does a Xaman card have its own r-address?**
 
-Yes. A new card creates its own XRP Ledger account, with its own r-address[^6]. You can also link a card to an account you already have. See [How to link an existing account to a Xaman card](how-to-link-an-existing-account-to-a-xaman-card.md).
-
-**Does a card account need its own reserve?**
-
-Your Primary card's account needs to be activated, like any XRP Ledger account, so it keeps a reserve[^7]. Your Backup card's account does not need activation, since it only signs for your Primary account. See [Activating an account (XRPL)](../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/) and [Reserves on the XRP Ledger](../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md).
+Yes. A new card creates its own XRP Ledger account, with its own r-address[^6]. You can also link a card to an account you already have. See [_How to link an existing account to a Xaman card_](how-to-link-an-existing-account-to-a-xaman-card.md).
 
 **Can I use a Xaman card like a bank card?**
 
@@ -87,7 +83,7 @@ No. ATMs and payment terminals do not recognize Xaman cards, since the chip only
 
 **Does a card account need its own reserve?**
 
-Your Primary card's account needs to be activated, like any XRP Ledger account, so it keeps a reserve. Your Backup card's account does not need activation, since it only signs for your Primary account. See [_Activating your XRP Ledger account_](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account) and [_Reserves on the XRP Ledger_](https://help.xaman.app/app/xrp-ledger-basics/xrp-ledger-concepts/about-reserves).
+Your Primary card's account needs to be activated, like any XRP Ledger account, so it keeps a reserve[^7]. Your Backup card's account does not need activation, since it only signs for your Primary account. See [_Activating your XRP Ledger account_](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account) and [_Reserves on the XRP Ledger_](https://help.xaman.app/app/xrp-ledger-basics/xrp-ledger-concepts/about-reserves).
 
 **Can I use my Tangem card with Xaman?**
 
@@ -95,7 +91,7 @@ Not if it is one of the latest Tangem cards. Tangem's newest cards run a firmwar
 
 **My card package arrived opened. Is my card still safe to use?**
 
-A new card holds no account secret until you set it up, and Xaman checks every new card the first time you tap it, to confirm it is genuine and has never been used. If Xaman warns that a card was used before, stop. Do not import that card, and contact us through the Xaman Support xApp, the only official way to reach us. [My card package arrived opened](my-card-package-arrived-opened.md) explains what to check.
+A new card holds no account secret until you set it up, and Xaman checks every new card the first time you tap it, to confirm it is genuine and has never been used. If Xaman warns that a card was used before, stop. Do not import that card, and contact us through the Xaman Support xApp, the only official way to reach us. [_My card package arrived opened_](my-card-package-arrived-opened.md) explains what to check.
 
 <p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
