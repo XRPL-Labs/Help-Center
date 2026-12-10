@@ -1,96 +1,72 @@
 ---
-description: >-
-  Are your Xaman cards safe when your package arrives opened, and how do you set
-  them up?
+description: Why your cards may arrive loose or opened, and how Xaman checks each one
 ---
 
 # My card package arrived opened
 
-You ordered your Xaman cards directly from us. They arrived, but something looks different from what you expected:
+When your Xaman cards arrive, the package may not look the way you expected. The cards might be loose, the pouch might be cut open, or one card might sit in its own clear sleeve. Each of these has an ordinary explanation, and none of them can expose your account. A new card holds nothing worth taking until you set it up, and Xaman checks every card the first time you tap it, so you know for certain before you trust a card with anything.
 
-* the cards are loose in the package
-* the package is cut open
-* one card has a clear plastic sleeve and the others do not
+This article is for cards you ordered from us. If your cards came from anyone else, such as a second-hand seller or an online marketplace, read [_Best security practices for the Xaman cards_](best-security-practices-using-a-xaman-card.md) before you use them.
 
-Nothing you are seeing means your cards are unsafe. This article answers the questions we get most often.
+### What you see
 
-#### Why are the cards loose in the package?
+Most surprises in a card package come down to how we pack and ship your order:
 
-Your cards come from the factory in plain bulk boxes, not in individual packages. When your order is ready, we take the cards out of that box and ship them in a sealed pouch. Loose cards in the pouch are normal.
+* **The cards are loose in the pouch: this is normal.** Your cards come from the factory in plain bulk boxes, and we take them out and pack your order in a single sealed pouch. Every order travels this way.
+* **The pouch or mailer is cut open: usually customs.** Customs officers sometimes open international packages to check that the contents match the invoice. A clean cut along the seal is the usual sign of an official inspection.
+* **One card is in a clear sleeve: that is your pre-funded card.** The orange label on the sleeve tells you to import that card first. The sleeve only helps you spot it, and it does not change how the card works.
+* **The cards have different designs: you picked them.** When you order, you can choose from several designs, so one order can hold a mix. Every design works the same way and gives the same protection.
 
-#### Why is each card not individually packaged?
+### Why your account stays protected
 
-We ship cards together in a single, minimalist pouch for several practical reasons:
+A new card ships without an [account secret](#user-content-fn-1)[^1]. The card's chip creates the secret itself the first time you set it up, and from then on the secret never leaves the chip. Until that moment, the card holds nothing to read, copy, or steal, so a package that was opened on its way to you has not exposed anything.
 
-* **Direct cost savings**: Custom retail packaging adds unnecessary manufacturing overhead. Omitting it allows us to pass those savings straight to you and keep card prices as low as possible.
-* **Less single-use waste**: Individual retail packaging is typically discarded immediately. Using simple, shared packaging significantly cuts down on material waste.
-* **Customer-driven choice**: When surveyed, our community overwhelmingly preferred lower card prices over paying extra for branded presentation boxes.
-* **Resale deterrence**: Unbranded packaging helps discourage scalpers and unauthorized third parties from marking up and reselling individual cards.
+The card itself cannot be changed either. Its hardware and its firmware, the software on the chip, cannot be modified after the card leaves the factory, and every feature Xaman does not use is turned off there. That leaves one question worth asking about any card: is it genuine, and has anyone used it before? Xaman answers both the first time you tap it.
 
-#### Why does one card have a clear plastic sleeve but the others do not?
+### What you can do
 
-The sleeve marks your pre-funded card. There should be a label on it saying,
+#### Check each card at first tap
 
-"THIS IS THE CARD WITH\
-PRE PAID XRP\
-Import this card first, and tap the\
-"Activate Card" button"\
-\
-We put it in a sleeve with a label so you can tell at a glance which card to import first.
+When you import a new card, Xaman checks that the card is genuine, that it runs our firmware, and that it has never been set up. A brand-new card passes all three, and Xaman tells you so. [_Importing your Xaman card_](...a-xaman-tangem-card.md) walks you through the import, screen by screen.
 
-The sleeve does not change the card.&#x20;
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FM9rp8i88UeBFWUBtQ0I3%2Fimage.png?alt=media&#x26;token=aecbddf1-9029-4b98-9881-47857d1f3ad5" alt="The screen confirming that the card is brand new, with a Continue button" width="293"><figcaption><p>A new card has never been used</p></figcaption></figure>
 
-#### Why do the cards have different colours or designs?
+If a card was set up before, Xaman shows a warning instead of the brand-new message. On one of your own cards, such as one you are importing again on a new phone, that warning is expected. On a card you just received, it means someone may have set the card up before you.
 
-When you order the cards, you have the option to select from a few different colours and styles, which means a single order can include a mix of different card designs.
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FICBBQEaL4PsfFgYEbCwD%2Fimage.png?alt=media&#x26;token=1683e5bd-8729-4bf1-81bf-9ed1d9a7c84a" alt="The warning that the card was used before, with Cancel, Contact support, and Continue anyway buttons" width="289"><figcaption><p>The warning for a card set up before</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Gemini_Generated_Image_lwuv3glwuv3glwuv.jpeg" alt="Card design options in the Xaman app" width="375"><figcaption></figcaption></figure>
+{% hint style="danger" %}
+A new card that shows the used-before warning may already be controlled by someone else. Anything you send to its account could be taken. Tap **Cancel**, do not import the card, and contact us through the Xaman Support xApp.
+{% endhint %}
 
-Every card in your order works the same way and provides the same security. The colour or artwork on the cards does not change how the cards work.&#x20;
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
-#### Why was my package opened by customs, and are my cards still safe?
+Our support team will never ask for your account secret, or ask you to tap your card to fix your account. Anyone who asks is trying to take your funds.
 
-International packages are sometimes inspected by customs authorities to verify that the physical contents match the attached commercial invoice. A clean cut along the pouch seal or outer mailer is a standard indicator of an official inspection.
+#### Set up your cards
 
-Your cards are completely safe and secure:
+Once your cards pass the check, you can set them up as usual. Import your pre-funded card first, then link your second card to it as your Backup card. Your Backup card does not need importing, since Xaman adds it for you when you link it. [_Setting up your Xaman cards_](getting-started.md) walks you through every step, from the sealed pouch to two cards protecting one account.
 
-* **No stored account secret.** Your account secret is created inside the card when you initialize it in the Xaman app. A brand-new card holds no account secret and no pre-configured account.
-* **Nothing to intercept**: Because an uninitialized chip holds zero account data, there is no sensitive information for anyone to read, copy, or steal.
-* **Cryptographic verification**: Physical tampering cannot bypass on-chip security. The moment you first tap the card to your phone, the Xaman app automatically validates the chip's cryptographic integrity to confirm it is genuine and untouched.
+### Frequently asked questions
 
-#### How do I know the cards have not been tampered with?
+**Why is each card not packaged on its own?**
 
-Three layers protect you.
+We pack your cards together in one simple pouch on purpose. Retail boxes add a cost that ends up in the card price, and most of that packaging goes straight in the trash. When we asked our community, most people preferred lower prices over branded boxes. Plain packaging also makes the cards less tempting for resellers who buy them up and sell them on at a markup.
 
-1. **A new card holds no account secret.** Your account secret is created inside the card when you set it up. Opening a package cannot copy something that does not exist yet.
-2. **The card itself cannot be altered.** The card hardware and its firmware cannot be modified. Xaman can accurately verify that it was originally produced by Tangem for us and that our firmware was installed on it.
-3. **The final check is in the app, on every card, at first tap.** When you first tap a new card, the Xaman app verifies that the card was made by Tangem and that it runs our firmware. The app then shows:
+**Could someone have copied my account secret while the package was open?**
 
-<figure><img src="../.gitbook/assets/Card import -2.png" alt="Xaman app confirming a brand new card" width="375"><figcaption></figcaption></figure>
+No. Your account secret does not exist until you set up the card, and the chip creates it and keeps it inside. Opening the package cannot copy something that is not there yet.
 
-If a card was used before you, the app shows a warning instead:
+**Is a card in a different design, or without a sleeve, any less secure?**
 
-<figure><img src="../.gitbook/assets/Card import - 1.png" alt="Xaman app warning that a card was used before" width="375"><figcaption></figcaption></figure>
+No. Every Xaman card has the same chip and the same protections, whatever its design. The sleeve only marks your pre-funded card, and the designs are the ones you picked when you ordered.
 
-If you see that warning on a card you just received, stop. Do not import that card. Contact [**Xaman Support**](https://xaman.app/detect/xapp:xumm.support-md) before you do anything else.
+### See also
 
-#### How do I get started configuring the cards?
+* [Setting up your Xaman cards](getting-started.md)
+* [Importing your Xaman card](...a-xaman-tangem-card.md)
+* [Pre-funded Xaman cards](what-is-a-pre-funded-xaman-card.md)
+* [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
+* [Xaman cards](xaman-tangem-cards.md)
 
-The full step-by-step guide can be found here: [Getting started with your new cards](getting-started.md). The short version:
-
-1. Install or update the official Xaman app from the App Store or Google Play.
-2. Make sure NFC is on.
-3. Tap **Settings**, then **Accounts**, then **+ Add account**.
-4. Tap **Add Tangem card** and hold the card against the back of your phone.
-5. Tap **Generate account**, then **Verify** when the app asks.
-6. Confirm the r-address and give the account a name.
-
-If your order includes a pre-funded card, import that card first. After import, the app shows an **Activate** button that claims your pre-funded 1 XRP.
-
-Most people import a second card as a backup. If you lose or damage the first card, the backup card still controls the same account. The import guide covers this too.
-
-#### See also
-
-* [Getting started with your new cards](getting-started.md)
-* [How to import your Xaman card](...a-xaman-tangem-card.md)
-* [What is a "Pre-funded" Xaman card?](what-is-a-pre-funded-xaman-card.md)
+[^1]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
