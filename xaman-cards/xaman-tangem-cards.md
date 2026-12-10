@@ -63,12 +63,12 @@ When your cards arrive, [Setting up your Xaman cards](getting-started.md) takes 
 
 ### Xaman cards and Tangem cards
 
-Xaman cards are made by Tangem, but they run custom firmware that XRPL Labs had tuned and re-audited for the XRP Ledger and Xahau. Tangem also sells its own cards, and those are a different product. The latest Tangem cards run a new firmware version that Xaman does not currently support, so a Tangem card bought from Tangem today will not work in Xaman, even if you set it up in Xaman first. If you want a card for your Xaman account, order Xaman cards from us, as described in [Get Xaman cards](https://help.xaman.app/app/xaman-cards/xaman-tangem-cards#get-xaman-cards).
+Xaman cards are made by Tangem, but they run custom firmware that XRPL Labs tuned and re-audited for the XRP Ledger and Xahau. Tangem also sells its own cards, and those are a different product. The latest Tangem cards run a new firmware version that Xaman does not currently support, so a Tangem card bought from Tangem today will not work in Xaman, even if you set it up in Xaman first. If you want a card for your Xaman account, order Xaman cards from us, as the _Get Xaman cards_ section describes.
 
-A Xaman card bought from Xaman works just as before. Set it up in Xaman first, and once it is set up, you can also import it into the Tangem app and use it there too. Any Tangem card you already use in the Tangem app keeps working there as usual. For questions about using a card in the Tangem app, Tangem support is the place to ask.
+A Xaman card bought from Xaman works with Xaman as this article describes. Set it up in Xaman first, and once it is set up, you can also import it into the Tangem app and use it there too. Any Tangem card you already use in the Tangem app keeps working there as usual. For questions about using a card in the Tangem app, Tangem support is the place to ask.
 
 {% hint style="warning" %}
-The latest Tangem cards sold by Tangem do not work in Xaman, even when you set them up in Xaman first. To use a card with Xaman, order Xaman cards from Xaman.
+The latest Tangem cards sold by Tangem run firmware that Xaman does not support. A card like this cannot be added to Xaman, even when you set it up in Xaman first. To use a card with Xaman, order Xaman cards from us.
 {% endhint %}
 
 ### Frequently asked questions
@@ -85,9 +85,13 @@ Your Primary card's account needs to be activated, like any XRP Ledger account, 
 
 No. ATMs and payment terminals do not recognize Xaman cards, since the chip only works with apps that support it, such as Xaman. You can pay a business with your card only where it accepts XRP or XRP Ledger tokens, by signing the payment in Xaman.
 
+**Does a card account need its own reserve?**
+
+Your Primary card's account needs to be activated, like any XRP Ledger account, so it keeps a reserve. Your Backup card's account does not need activation, since it only signs for your Primary account. See [_Activating your XRP Ledger account_](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account) and [_Reserves on the XRP Ledger_](https://help.xaman.app/app/xrp-ledger-basics/xrp-ledger-concepts/about-reserves).
+
 **Can I use my Tangem card with Xaman?**
 
-Not if it is one of the latest Tangem cards. Tangem's newest cards run a firmware version that Xaman does not currently support, so they cannot be added to Xaman, even if you have never set them up anywhere. Your Tangem card keeps working in the Tangem app as usual. If you'd like a card for your Xaman account, you can order Xaman cards in Xaman with the [Get Cards xApp](get-cards-tangem.md).
+Not if it is one of the latest Tangem cards. Tangem's newest cards run a firmware version that Xaman does not currently support, so they cannot be added to Xaman, even if you have never set them up anywhere. Your Tangem card keeps working in the Tangem app as usual. If you'd like a card for your Xaman account, [_Get Cards_](get-cards-tangem.md) explains how to order Xaman cards in Xaman.
 
 **My card package arrived opened. Is my card still safe to use?**
 
