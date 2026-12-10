@@ -6,7 +6,7 @@ description: How Xaman cards keep your account secret on a chip, and how to use 
 
 Xaman cards are NFC cards made by Tangem for use with Xaman. Each card has a secure chip that creates and stores the [account secret](#user-content-fn-1)[^1] for an XRP Ledger (XRPL) account, and that secret never leaves the chip. You use the card together with Xaman on your phone: Xaman shows you each transaction, and the card signs it when you hold it against your phone. It is a way to keep the key to your savings in your own hand.
 
-This article explains how the cards work, what protects them, and why every card account needs a Backup card. If your cards have just arrived, [Setting up your Xaman cards](getting-started.md) walks you through the setup step by step.
+This article explains how the cards work, what protects them, and why every card account needs a Backup card. If your cards have just arrived, [_Setting up your Xaman cards_](getting-started.md) walks you through the setup step by step.
 
 ### How a Xaman card works
 
@@ -28,7 +28,7 @@ NFC only works over a few centimeters, so anyone trying to talk to your card wou
 * **Unused features turned off.** The chip can do far more than Xaman needs, and every feature Xaman does not use is turned off at the factory.
 * **Genuine-card checks.** Xaman checks every new card the first time you tap it, to confirm the card is genuine and has never been used.
 
-The real risk to a card is the same as for cash: someone getting hold of the card itself, or talking you into signing something. Keep your cards somewhere only you can reach, and read every transaction before you tap. Our support team will never ask for your account secret, or ask you to tap your card to fix your account. Anyone who asks is trying to take your funds. If a card is lost or stolen, [Lost or damaged cards](lost-or-damaged-cards.md) walks you through what to do.
+The real risk to a card is the same as for cash: someone getting hold of the card itself, or talking you into signing something. Keep your cards somewhere only you can reach, and read every transaction before you tap. Our support team will never ask for your account secret, or ask you to tap your card to fix your account. Anyone who asks is trying to take your funds. If a card is lost or stolen, [_Lost or damaged cards_](lost-or-damaged-cards.md) walks you through what to do.
 
 ### When to use a Xaman card
 
@@ -47,7 +47,7 @@ That is why every order includes at least two cards. Your second card becomes a 
 
 To set up your Backup card, tap **Settings** > **Accounts**, tap **Edit** next to your Primary card account, and tap **Set up** next to **Back-up card**. Xaman guides you from there: you scan your Primary card, scan your second card, and approve the link with your Primary card. Your second card's account is added to Xaman for you, and it needs no XRP of its own.
 
-Once the link is in place, the **Back-up card** line shows your Backup card and an **Update** button. Tapping **Update** lets you identify, replace, or remove your Backup card, so you can always check that the card in your hand is the one linked to your account. [Setting up a Backup card](setting-up-a-backup-card.md) walks you through the setup step by step.
+Once the link is in place, the **Back-up card** line shows your Backup card and an **Update** button. Tapping **Update** lets you identify, replace, or remove your Backup card, so you can always check that the card in your hand is the one linked to your account. [_Setting up a Backup card_](setting-up-a-backup-card.md) walks you through the setup step by step.
 
 The guided setup needs an up-to-date version of Xaman. If you do not see it, update Xaman from the App Store or Google Play, and check again.
 
@@ -57,9 +57,9 @@ A card account without a Backup card depends on that one card. If the card is lo
 
 ### Get Xaman cards
 
-You can order Xaman cards in Xaman with the [Get Cards xApp](https://xaman.app/detect/xapp:xumm.tangem-order), or on the [Xaman website](https://xaman.app/cards). If you'd like to know more first, [Get Cards](get-cards-tangem.md) explains how the xApp works.
+You can order Xaman cards in Xaman with the [Get Cards xApp](https://xaman.app/detect/xapp:xumm.tangem-order), or on the [Xaman website](https://xaman.app/cards). If you'd like to know more first, [_Get Cards_](get-cards-tangem.md) explains how the xApp works.
 
-When your cards arrive, [Setting up your Xaman cards](getting-started.md) takes you from the sealed pouch to a working setup.
+When your cards arrive, [_Setting up your Xaman cards_](getting-started.md) takes you from the sealed pouch to a working setup.
 
 ### Xaman cards and Tangem cards
 
@@ -83,7 +83,7 @@ No. ATMs and payment terminals do not recognize Xaman cards, since the chip only
 
 **Does a card account need its own reserve?**
 
-Your Primary card's account needs to be activated, like any XRP Ledger account, so it keeps a reserve[^7]. Your Backup card's account does not need activation, since it only signs for your Primary account. See [_Activating your XRP Ledger account_](https://help.xaman.app/app/getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account) and [_Reserves on the XRP Ledger_](https://help.xaman.app/app/xrp-ledger-basics/xrp-ledger-concepts/about-reserves).
+Your Primary card's account needs to be activated, like any XRP Ledger account, so it keeps a reserve[^7]. Your Backup card's account does not need activation, since it only signs for your Primary account. See [_Activating your XRP Ledger account_](../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/) and [_Reserves on the XRP Ledger_](../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md).
 
 **Can I use my Tangem card with Xaman?**
 
