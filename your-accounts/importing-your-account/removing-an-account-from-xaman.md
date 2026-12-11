@@ -26,11 +26,11 @@ Removing an account takes a few taps from its settings. Xaman asks you to confir
 2. Tap **Edit** beside the account. The **Edit account** screen opens.
 3. Scroll to the bottom and tap **Remove from Xaman**.
 
-<figure><img src="../../.gitbook/assets/edit-account-remove-from-xaman@2x.png" alt="The bottom of the Edit account screen, with the Transaction Push Notifications and Hidden switches and the Remove from Xaman button"><figcaption><p>Remove from Xaman sits at the bottom of Edit account</p></figcaption></figure>
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FB0DwtCNc4XzkZS0hfm8y%2Fedit-account-remove-from-xaman%402x.png?alt=media&#x26;token=da4d9dfd-c220-49ec-9357-98b1f21f1b1e" alt="The bottom of the Edit account screen, with the Transaction Push Notifications and Hidden switches and the Remove from Xaman button" width="443"><figcaption><p>Remove from Xaman sits at the bottom of Edit account</p></figcaption></figure>
 
 4. Tap **Yes, I'm sure** on the warning.
 
-<figure><img src="../../.gitbook/assets/remove-account-warning@2x.png" alt="The Warning message saying the account will be removed from this device, with Cancel and Yes, I&#x27;m sure buttons"><figcaption><p>Xaman asks you to confirm before it removes an account</p></figcaption></figure>
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FMzvFsvvweXHGNZFzPX8h%2Fremove-account-warning%402x.png?alt=media&#x26;token=cda37cda-1346-4cc0-9ba7-c338b0d7f859" alt="The Warning message saying the account will be removed from this device, with Cancel and Yes, I&#x27;m sure buttons" width="369"><figcaption><p>Xaman asks you to confirm before it removes an account</p></figcaption></figure>
 
 5. For a **Full access** account, enter your passcode.
 
