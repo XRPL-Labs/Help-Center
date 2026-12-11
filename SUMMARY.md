@@ -120,7 +120,7 @@
 * [Disabling your master key](security/how-to-disable-the-master-key.md)
 * [How to enable the Master Key](security/how-to-enable-the-master-key.md)
 * [Changing or resetting your 6-digit passcode](security/how-to-reset-the-6-digit-passcode.md)
-* [Resetting the (account) signing password](security/resetting-the-account-signing-password.md)
+* [Changing or resetting your account password](security/resetting-the-account-signing-password.md)
 * [How to configure biometrics](security/how-to-configure-biometrics.md)
 * [How to Test or Verify your Account Secret](security/how-to-test-your-account-secret.md)
 * [Can I view/export my account secret?](security/can-i-view-export-my-account-secret.md)

@@ -1,39 +1,120 @@
 ---
-description: How to reset the signing password on your account
+description: How to change your Extra security password, or reset one you have forgotten
 ---
 
-# Resetting the (account) signing password
+# Changing or resetting your account password
+
+When you add an account to Xaman, you choose a security level for it. With **Standard**, you sign transactions with your passcode[^1] or biometrics. With **Extra security**, you create a separate password for that one account, sometimes called the signing password, and Xaman asks for it every time you sign. Many people choose it for an account that holds long-term savings, since nobody can sign for that account with your passcode alone. You choose the level when you add the account to Xaman, and it stays fixed after that.
+
+The password locks the copy of your [account secret](#user-content-fn-2)[^2] that Xaman keeps on your phone. It never leaves your phone, and Xaman has no copy of it, so nobody can look it up or reset it for you, including our support team. That is a large part of what makes it strong protection. It also means a forgotten password takes a few more steps to fix than a forgotten email password would.
+
+If you know your password and want a new one, you can change it from the account's settings in about a minute. If you have forgotten it, the way back is to remove the account from Xaman and add it again with its account secret, choosing a new password as you go. Adding a password to an account set to **Standard** works the same way. Your account stays exactly as it is on the XRP Ledger (XRPL) the whole time. All of this works the same whether you use the account on the XRP Ledger or on Xahau.
+
+### Before you get started
+
+* An account with **Full access** in Xaman. **Read only** accounts cannot sign, so they have no password.
+* To change your password, the current password.
+* To reset a forgotten password, or to add a password to a **Standard** account, the account's Secret Numbers, Family Seed, or Mnemonic, and your Xaman passcode.
+
+### When Xaman says your password is incorrect
+
+When you sign with an Extra security account, Xaman asks for that account's password, naming the account so you know which one it wants. If the password you enter does not match, Xaman shows an **Incorrect password** message. It reminds you that this is the password you entered when you added the account to Xaman. Tap **Try again** to have another go.
+
+The password has to match exactly, including capital letters, spaces, and symbols. Take your time with capital letters, since a password that differs by a single capital does not work. Tap the eye icon in the password field to see what you typed, which makes a typo easy to spot. It is worth trying any variations you might have used, such as a different number at the end. If none of them work, the _Reset a forgotten password_ section explains what to do next.
+
+### Change your password
+
+You can change the password whenever you know the current one. The **Change Password** option appears on the **Edit account** screen only for accounts whose **Security level** shows **Password**. An account set to **Standard** shows **Passcode** there, with no **Change Password** option.
+
+1. Tap **Settings** > **Accounts**.
+2. Tap **Edit** beside the account. The **Edit account** screen opens.
+3. Tap **Change Password**.
+4. Enter your current password in **Current password**.
+5. Enter your new password in **New password** and in **Repeat password**.
+6. Tap **Save**.
+
+As you type the new password, a bar under it shows how strong it is, with a label that runs from **Pathetically weak** to **Unbelievably strong**. Xaman accepts the password only once it is strong enough, which usually means **Strong** or better. Length counts for the most, so a short sentence only you would think of, with a few numbers mixed in, is both stronger and easier to remember than a short password full of symbols.
+
+When you tap **Save**, Xaman shows **Encrypting...** while it locks your account secret with the new password. Keep Xaman open and your phone unlocked until it finishes, as the screen asks. A short message then confirms the change, and from then on you sign with the new password. Keeping a copy of the password somewhere safe, away from your phone, means a forgotten password never turns into a problem.
+
+### Add a password to a Standard account
+
+The security level is set once, when you add an account to Xaman, and the **Edit account** screen has no way to change it later. To give a **Standard** account a password, you remove the account and add it again with its account secret, choosing **Extra security** this time. Nothing changes on the XRP Ledger. The account keeps its address, balance, and history, and only the way Xaman protects it on your phone is different.
+
+The steps are the same as in the _Reset a forgotten password_ section, and so is its warning, since you need the account secret to add the account back. Test it first, then follow both steps there. In Step 2, select **Extra security** when Xaman asks you to choose a security level.
+
+### Reset a forgotten password
+
+Xaman cannot show or reset a forgotten password, since it never had a copy of it. Your account secret is what proves the account is yours, so it is also your way back in. When you remove the account and add it again, Xaman stores a fresh copy of the secret, locked with a new password. The account itself does not change, and the same r-address[^3], balance, tokens, and history are there when you return.
 
 {% hint style="danger" %}
-This article assumes that you have the account secret for your XRP Ledger account. You **must** know the account secret in order to proceed. You will not be able to access your XRPL account without it.
+Removing an account from Xaman cannot be undone. Without its account secret, you cannot add the account back, and you lose access to its funds. Test your account secret first with [_How to Test or Verify your Account Secret_](how-to-test-your-account-secret.md).
 {% endhint %}
 
-### **Background**
+#### Step 1: Remove the account from Xaman
 
-When Xumm is installed, you are presented with the option to select Standard security or Extra security.
+Xaman asks for your passcode, not your account password, when you remove an account. A forgotten password does not stop you at this step.
 
-<figure><img src="../.gitbook/assets/Install - Extra Security screen - 1.png" alt=""><figcaption></figcaption></figure>
+1. Tap **Settings** > **Accounts**.
+2. Tap **Edit** beside the account.
+3. Scroll to the bottom and tap **Remove from Xaman**.
+4. Tap **Yes, I'm sure**.
+5. Enter your passcode.
 
-The following table explains the differences.
+The account disappears from the **Accounts** list. [_How to remove an account from Xaman_](../your-accounts/importing-your-account/how-to-remove-an-account-from-xaman.md) explains removal in more detail.
 
-| Option                                              | Explanation                                                                                                                                                         |
-| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![](<../.gitbook/assets/image (1) (2) (3).png>)     | Standard security is a great option your daily spending account. You can sign with your 6 digit passcode or enable biometrics and sign with your face/finger print. |
-| ![](<../.gitbook/assets/image (3) (1) (2) (2).png>) | Extra security allows you to enter a separate signing password. This is the best option for your long term storage account.                                         |
+If your passcode does not work either, the only way to reset it is to uninstall and reinstall Xaman, which removes every account from your phone. [_Changing or resetting your 6-digit passcode_](how-to-reset-the-6-digit-passcode.md) walks you through it. Have the account secret ready for each account you use in Xaman.
 
-If you selected **Extra security** you would have created a separate signing password. If you have forgotten that signing password, if it is not working, or you would like to change it, here are the instructions on how to do this.
+#### Step 2: Add the account again with a new password
 
-### Step 1 - Remove the account from Xumm
+You add the account back exactly as you did the first time. This time, you choose a new password when Xaman asks for a security level.
 
-1. Launch Xumm and press **Settings** -> **Accounts** -> then press the **Edit** button beside the account to be removed. (Note: This does not delete your account from the XRP Ledger, it simply removes your account from Xumm. )
-2. Select **Remove from Xumm** then **Yes, I’m Sure**’ on the warning screen.
+1. Tap **Settings** > **Accounts** > **+ Add account**.
+2. Tap **Import an existing account**, then select **Full access**.
+3. Select your secret type and enter your account secret.
+4. When Xaman asks you to choose a security level, select **Extra security**, then tap **Next**.
+5. Enter your new password in **Enter password** and again in **Repeat password**.
+6. Tap **Next**, then follow the remaining screens to finish.
 
-{% hint style="warning" %}
-Note: This assumes that you have the passcode to remove the account. If you do not have the passcode (or your passcode does not work), you are going to need **uninstall** Xumm, then **reinstall** in Xumm then move on to Step 2 below.
-{% endhint %}
+The strength bar under **Enter password** works the same way as in the _Change your password_ section, and **Next** stays dimmed until the password is strong enough. If the two entries do not match, Xaman tells you before it moves on.
 
-### Step 2 - Import your account secret back into Xumm
+Each secret type has its own walkthrough: [_How to import your Secret Numbers_](../your-accounts/importing-your-account/...with-secret-numbers.md), [_How to import your Family Seed_](../your-accounts/importing-your-account/...with-a-family-seed.md), and [_How to import your Mnemonic_](../your-accounts/importing-your-account/...with-a-mnemonic.md).
 
-1. Your account secret will come in the the form of a set of secret numbers / Family seed /Mnemonic. This article will guide you through importing your account with which ever one you have:\
-   \
-   [<mark style="color:blue;">**Importing your account into Xumm**</mark>](../your-accounts/importing-your-account/)
+To check that it worked, find the account in the **Accounts** list with the same r-address as before. Tap **Edit** beside it, and **Security level** shows **Password**. If you would rather sign with your passcode from now on, choose **Standard** in step 4 instead.
+
+### Frequently asked questions
+
+**Can Xaman support reset my password for me?**
+
+No. Xaman is a self-custody wallet, so only you hold your account secret and your password, and we cannot recover, reset, or get around either one. For the same reason, Xaman cannot freeze an account or reverse a transaction. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. The [_Xaman Support_](https://help.xaman.app/app/xapps/xaman-xapps/xaman-support) xApp is our only official support channel, and we do not offer support through social media.
+
+**Can I stop using a password and go back to Standard?**
+
+Yes, in the same way you add one. Remove the account and add it again with its account secret, then select **Standard** when Xaman asks you to choose a security level. From then on, you sign for that account with your passcode or biometrics.
+
+**Is my account password the same as my passcode?**
+
+No. Your passcode is the six-digit code that unlocks Xaman, and it also signs for accounts set to **Standard**. An account password belongs to one Extra security account, and Xaman asks for it instead of your passcode or biometrics whenever you sign with that account. If you have several Extra security accounts, each one can have its own password.
+
+**What if I have forgotten my password and lost my account secret?**
+
+Keep the account in Xaman, and do not remove it. As long as the account stays in Xaman, the password still works if you remember it later, so keep trying the variations you might have used. Without the password or the account secret, Xaman cannot sign for the account, and neither can we. [_I've lost my account secret_](https://help.xaman.app/app/security/ive-lost-my-account-secret) explains what options remain. Anyone who offers to crack your password or recover your account for a fee is trying to take your funds.
+
+### See also
+
+* [How to remove an account from Xaman](https://help.xaman.app/app/your-accounts/importing-your-account/how-to-remove-an-account-from-xaman)
+* [Importing your account (XRPL)](https://help.xaman.app/app/your-accounts/importing-your-account)
+* [How to Test or Verify your Account Secret](https://help.xaman.app/app/security/how-to-test-your-account-secret)
+* [Changing or resetting your 6-digit passcode](https://help.xaman.app/app/security/how-to-reset-the-6-digit-passcode)
+* [I've lost my account secret](https://help.xaman.app/app/security/ive-lost-my-account-secret)
+* [Security in Xama](https://help.xaman.app/app/security/security-in-xaman)n
+
+
+
+
+
+[^1]: The six-digit code that unlocks Xaman and approves transactions on your phone. It is not your account secret.
+
+[^2]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
+
+[^3]: Your account's address on the XRP Ledger. It always starts with "r", and it is safe to share.
