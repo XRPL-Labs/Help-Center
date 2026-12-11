@@ -80,7 +80,7 @@ You add the account back exactly as you did the first time. This time, you choos
 
 
     <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FjbRrnBJh2pZ6W2OcL1Qc%2Fsecurity-level-extra-security%402x.png?alt=media&#x26;token=8d5ea7d1-0752-4a73-9410-7e6cc16ea620" alt="The security level screen, with the Standard and Extra security options" width="443"><figcaption><p>Choose Extra security to set a new password</p></figcaption></figure>
-5. Enter your new password in **Enter password** and again in **Repeat password.**
+5. Enter your new password in **Enter password** and again in **Repeat password**.
 
 <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FpV02eMxxDxUW0Zz9M40b%2Fnew-password-fields%402x.png?alt=media&#x26;token=8edea761-1ce0-48f1-bdbc-cc0298aa8077" alt="The Password screen, with the Enter password and Repeat password fields and the strength bar between them" width="424"><figcaption><p>The bar under the first field shows how strong the password is</p></figcaption></figure>
 
