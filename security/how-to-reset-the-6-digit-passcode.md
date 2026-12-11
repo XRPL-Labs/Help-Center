@@ -104,13 +104,17 @@ Keep Xaman installed, and do not reset your passcode yet. While the account is s
 
 Xaman does not change your passcode by itself. If Xaman keeps rejecting a passcode you are sure of, the _Reset a passcode that no longer works_ section is the way forward, and your accounts are waiting for you on the XRP Ledger.
 
+Still have questions about your passcode? Tell us what is going on, and we will help.
+
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
+
 ### See also
 
 * [Security screen](../using-the-xaman-app/understanding-the-settings-options/security-screen.md)
 * [How to configure biometrics](how-to-configure-biometrics.md)
 * [How to Test or Verify your Account Secret](how-to-test-your-account-secret.md)
 * [I've lost my account secret](ive-lost-my-account-secret.md)
-* [Resetting the (account) signing password](resetting-the-account-signing-password.md)
+* [Changing or resetting your account password](resetting-the-account-signing-password.md)
 * [Got a new phone?](../your-accounts/importing-your-account/migrate-to-a-new-phone.md)
 
 [^1]: Unlocking Xaman with your face or fingerprint instead of typing your passcode.
