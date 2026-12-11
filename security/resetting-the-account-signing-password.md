@@ -66,7 +66,7 @@ Xaman asks for your passcode, not your account password, when you remove an acco
 4. Tap **Yes, I'm sure**.
 5. Enter your passcode.
 
-The account disappears from the **Accounts** list. [_How to remove an account from Xaman_](../your-accounts/importing-your-account/how-to-remove-an-account-from-xaman.md) explains removal in more detail. If your passcode does not work either, the only way to reset it is to uninstall and reinstall Xaman, which removes every account from your phone. [_Changing or resetting your 6-digit passcode_](how-to-reset-the-6-digit-passcode.md) walks you through it. Have the account secret ready for each account you use in Xaman.
+The account disappears from the **Accounts** list. [_How to remove an account from Xaman_](../your-accounts/importing-your-account/removing-an-account-from-xaman.md) explains removal in more detail. If your passcode does not work either, the only way to reset it is to uninstall and reinstall Xaman, which removes every account from your phone. [_Changing or resetting your 6-digit passcode_](how-to-reset-the-6-digit-passcode.md) walks you through it. Have the account secret ready for each account you use in Xaman.
 
 #### Step 2: Add the account again with a new password
 
@@ -112,7 +112,7 @@ Still have questions about your password? Tell us what is going on, and we will 
 
 ### See also
 
-* [How to remove an account from Xaman](../your-accounts/importing-your-account/how-to-remove-an-account-from-xaman.md)
+* [How to remove an account from Xaman](../your-accounts/importing-your-account/removing-an-account-from-xaman.md)
 * [Importing your account (XRPL)](../your-accounts/importing-your-account/)
 * [How to Test or Verify your Account Secret](how-to-test-your-account-secret.md)
 * [Changing or resetting your 6-digit passcode](how-to-reset-the-6-digit-passcode.md)

@@ -31,7 +31,7 @@
   * [How to recover a Casinocoin (CSC) account](your-accounts/importing-your-account/how-to-recover-a-casinocoin-csc-account.md)
   * [Got a new phone?](your-accounts/importing-your-account/migrate-to-a-new-phone.md)
   * [Moving your XRPL account to another wallet](your-accounts/importing-your-account/moving-your-xrpl-account-to-another-wallet.md)
-  * [How to remove an account from Xaman](your-accounts/importing-your-account/how-to-remove-an-account-from-xaman.md)
+  * [Removing an account from Xaman](your-accounts/importing-your-account/removing-an-account-from-xaman.md)
   * [How to delete an XRPL account](your-accounts/importing-your-account/how-to-delete-an-xrpl-account.md)
 * [Taxes and your XRPL/Xahau accounts](your-accounts/taxes-and-your-xrpl-account.md)
 

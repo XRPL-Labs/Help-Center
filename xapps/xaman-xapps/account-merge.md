@@ -89,7 +89,7 @@ If Account merge keeps showing **Oops**, and you cannot find what is blocking th
 
 Deleting an account removes it from the XRP Ledger, but its address and its past transactions stay public. Anyone can still send XRP to that address, and enough XRP to cover the reserve brings the account back as a fresh account. To reach those funds, you need the same [account secret](#user-content-fn-15)[^15], or the same Xaman card. Keep it stored the way you always have, even once the account is gone.
 
-If you no longer want to see the deleted account in Xaman, you can remove it. [How to remove an account from Xaman](../../your-accounts/importing-your-account/how-to-remove-an-account-from-xaman.md) explains how. Removing it deletes the account secret from Xaman on this phone, so check that your own backup is in a safe place first.
+If you no longer want to see the deleted account in Xaman, you can remove it. [How to remove an account from Xaman](../../your-accounts/importing-your-account/removing-an-account-from-xaman.md) explains how. Removing it deletes the account secret from Xaman on this phone, so check that your own backup is in a safe place first.
 
 ### Frequently asked questions
 
@@ -111,7 +111,7 @@ If the account ever minted NFTs, every NFT it minted must be burned before the a
 * [Reserves on the XRP Ledger](../../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md)
 * [How to remove a Trust Line](../xrpl-services/token-trasher/how-to-remove-a-trust-line.md)
 * [How to Burn an NFT](../../tokens-trust-lines-and-nfts/nfts/nft-burn-process.md)
-* [How to remove an account from Xaman](../../your-accounts/importing-your-account/how-to-remove-an-account-from-xaman.md)
+* [How to remove an account from Xaman](../../your-accounts/importing-your-account/removing-an-account-from-xaman.md)
 * [Xaman xApps](./)
 
 [^1]: A public network, run by independent computers around the world, that records who owns what. XRP is its native coin.
