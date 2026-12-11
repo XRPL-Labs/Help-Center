@@ -20,6 +20,8 @@ If you know your password and want a new one, you can change it from the account
 
 When you sign with an Extra security account, Xaman asks for that account's password, naming the account so you know which one it wants. If the password you enter does not match, Xaman shows an **Incorrect password** message. It reminds you that this is the password you entered when you added the account to Xaman. Tap **Try again** to have another go.
 
+<figure><img src="../.gitbook/assets/incorrect-password-dialog@2x.png" alt="The Incorrect password message, with Troubleshoot and Try again buttons" width="375"><figcaption><p>The message Xaman shows after a password that does not match</p></figcaption></figure>
+
 The password has to match exactly, including capital letters, spaces, and symbols. Tap the eye icon in the password field to see what you typed, which helps you spot a typo. It is worth trying any variations you might have used, such as a different number at the end. If none of them work, the _Reset a forgotten password_ section explains what to do next.
 
 ### Change your password
@@ -29,6 +31,9 @@ You can change the password whenever you know the current one. The **Change Pass
 1. Tap **Settings** > **Accounts**.
 2. Tap **Edit** beside the account. The **Edit account** screen opens.
 3. Tap **Change Password**.
+
+<figure><img src="../.gitbook/assets/edit-account-change-password@2x.png" alt="The Security panel of the Edit account screen, with Security level set to Password and the Change Password option below it" width="375"><figcaption><p>Change Password appears only for Extra security accounts</p></figcaption></figure>
+
 4. Enter your current password in **Current password**.
 5. Enter your new password in **New password** and in **Repeat password**.
 6. Tap **Save**.
@@ -70,8 +75,15 @@ You add the account back exactly as you did the first time. This time, you choos
 1. Tap **Settings** > **Accounts** > **+ Add account**.
 2. Tap **Import an existing account**, then select **Full access**.
 3. Select your secret type and enter your account secret.
-4. When Xaman asks you to choose a security level, select **Extra security**, then tap **Next**.
-5. Enter your new password in **Enter password** and again in **Repeat password**.
+4.  When Xaman asks you to choose a security level, select **Extra security**, then tap **Next**.<br>
+
+    <figure><img src="../.gitbook/assets/security-level-extra-security@2x.png" alt="The security level screen, with the Standard and Extra security options" width="375"><figcaption><p>Choose Extra security to set a new password</p></figcaption></figure>
+
+
+5. Enter your new password in **Enter password** and again in **Repeat password**
+
+<figure><img src="../.gitbook/assets/new-password-fields@2x.png" alt="The Password screen, with the Enter password and Repeat password fields and the strength bar between them" width="375"><figcaption><p>The bar under the first field shows how strong the password is</p></figcaption></figure>
+
 6. Tap **Next**, then follow the remaining screens to finish.
 
 The strength bar under **Enter password** works the same way as in the _Change your password_ section, and **Next** stays dimmed until the password is strong enough. If the two entries do not match, Xaman tells you before it moves on. To check that it worked, find the account in the **Accounts** list with the same r-address as before. Tap **Edit** beside it, and **Security level** shows **Password**. If you would rather sign with your passcode from now on, choose **Standard** in step 4 instead.
