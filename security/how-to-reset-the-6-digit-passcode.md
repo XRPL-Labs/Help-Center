@@ -1,74 +1,130 @@
 ---
-description: How to reset your 6 digit passcode/pin
+description: How to change your passcode, and what to do if it no longer works
 ---
 
-# How to reset the 6 digit passcode
+# Changing or resetting your 6-digit passcode
 
-#### **Background**
+Your passcode is the 6-digit code you chose when you first set up Xaman. Xaman asks for it, or for your biometrics[^1], when you open the app and when you sign a transaction. If you chose a separate signing password for an account, that password approves the account's transactions instead. A passcode nobody can guess means that someone who picks up your phone still cannot open Xaman or move your funds.
 
-When you install Xaman, the first thing it asks you to do is to enter a 6 digit passcode/pin.
+Your passcode is not your [account secret](#user-content-fn-2)[^2]. The passcode protects Xaman on this one phone, while the account secret is what controls your account on the [XRP Ledger (XRPL)](#user-content-fn-3)[^3]. Forgetting your passcode therefore does not cost you your accounts, as long as you still have the account secret for each one. The passcode protects the app itself, so everything here works the same for your accounts on the XRP Ledger and on Xahau[^4].
 
-This 6 digit code is one of the primary ways to access the Xaman application. (The other way is via Biometrics.) If, during the installation of Xaman, you did not select "Extra Security", the 6 digit passcode is also one of the ways to sign a transaction in the application.
+What to do next depends on whether Xaman still accepts your passcode:
 
-#### **My 6 digit passcode works fine, I just want to change it**
+* **It still works, and you want a new one: change it in Settings.** Your accounts stay exactly as they are, and it takes about a minute. The _Change your passcode_ section shows how.
+* **It no longer works: reinstall Xaman.** Xaman has no way to reset a passcode, so you remove the app, install it again, and add your accounts back. The _Reset a passcode that no longer works_ section walks you through it safely.
 
-To change your passcode, launch Xaman, press **Settings** then **Security** then **Change passcode**.
+### Before you get started
 
-<figure><img src="../.gitbook/assets/Security passcode.png" alt=""><figcaption></figcaption></figure>
+* To change your passcode, you need your current passcode.
+* To reset a passcode that no longer works, you need the account secret for each account you want back, or the [Xaman card](#user-content-fn-5)[^5] for a card account.
 
-Enter in your current passcode, then enter in your new passcode. You have 1 million possible combinations to choose from. This is one of the primary security measures for protecting your funds, so do not choose 123456, 000000, 111111 or something similar. Your passcode should be difficult to guess.
+### Change your passcode
 
-#### **My 6 digit passcode is not working**
+If you can still open Xaman, you can change your passcode from the **Security** screen. Nothing else changes: your accounts, contacts, and settings all stay where they are.
 
-If the passcode does not work, the only way to reset it is to **uninstall Xaman and reinstall it.**&#x20;
+1. Tap **Settings** > **Security**.
+2.  Tap **Change passcode**.
 
-{% hint style="info" %}
-We strongly recommend that you test your account secret before continuing.\
-\
-[**How to test your account secret**](how-to-test-your-account-secret.md)
+    <figure><img src="../.gitbook/assets/security-change-passcode@2x.png" alt="The Xaman Security screen, with an arrow pointing to the Change passcode option" width="375"><figcaption><p>Change passcode on the Security screen</p></figcaption></figure>
+3. Enter your current passcode.
+4. Enter your new passcode.
+5. Enter your new passcode again to confirm it. Xaman shows **Encrypting** for a moment, then returns to the **Security** screen.
+
+The next time Xaman asks for your passcode, your new one opens it.
+
+Pick a passcode that someone who knows you could not guess. Repeated or sequential digits, such as 111111 or 123456, are the first ones anyone tries, and so are birthdays and other dates that mean something to you. Anyone who has your phone and your passcode can open Xaman, and can sign for every account that does not use a separate signing password. Treat your passcode the way you would treat the key to your front door.
+
+### Reset a passcode that no longer works
+
+Your passcode never leaves your phone, so nobody at XRPL Labs, including our support team, can look it up or reset it. The only way to set a new passcode without the old one is to delete Xaman, install it again, and add your accounts back. Deleting the app removes everything Xaman kept on this phone. Your accounts themselves are on the XRP Ledger, though, and deleting an app cannot touch them. When you add an account back with its account secret, you get the very same account, with the same r-address[^6], balance, and tokens.
+
+#### Stop guessing if Erase data might be on
+
+Xaman has an option called **Erase data** on the **Security** screen. When it is on, Xaman erases all of its account data after 10 failed passcode attempts and starts over like a fresh install. That ends in the same place as a reinstall, only it can happen before you have your account secrets ready. **Erase data** is off unless you turned it on yourself.
+
+{% hint style="warning" %}
+With **Erase data** on, 10 wrong passcodes remove every account from Xaman. An account whose secret you have not found yet could then be out of reach. Stop guessing until you have the account secret for every account.
 {% endhint %}
 
-**Before you uninstall, make sure you have your account secret(s) for all of your accounts.** You'll need each account's secret — its Secret Numbers, Family Seed, or Mnemonic — to access them again after the re-installation.&#x20;
+#### Find what each account needs
 
+Each kind of account comes back in its own way, so go through your accounts one at a time:
 
+* **An account you created or imported with an account secret: its secret.** That is its Secret Numbers, Family Seed, or Mnemonic. You enter it again to bring the account back.
+* **A Xaman card account: the card.** The account secret never leaves the card's chip, so you bring the account back by importing the card again. Have your Primary card ready, and your Backup card if you use one.
+* **A** [**Read only**](#user-content-fn-7)[^7] **account: its r-address.** Xaman never held a secret for this account, so its address is all you need to add it again.
 
-1. Uninstall Xaman, then install it again. (See: [**Installing Xaman**](../getting-started-with-xaman/what-is-xaman/installing-xaman.md))
-2. When Xaman asks you to set a passcode, enter your new 6 digit code.
-3. Bring each account back: press **+ Add account**, then **Import an existing account**, and enter its **account secret**. (See: [**How to import your account**](../your-accounts/importing-your-account/))
+If Xaman still opens with your face or fingerprint, take a few minutes for one useful check first. Write down the r-address of each account you see, so you have a list of exactly what you are bringing back. Then test each account secret you wrote down against that list, as [_How to Test or Verify your Account Secret_](how-to-test-your-account-secret.md) explains. When every secret opens the account you expect, you can reinstall knowing each account will come back.
 
-Because the app data is wiped when you remove Xaman from your phone, a couple of things do not come back on their own:
+{% hint style="danger" %}
+Deleting Xaman removes every account from the app. An account whose secret or Xaman card you do not have cannot be added back, and its funds stay out of your reach. Find the secret or card for each account first.
+{% endhint %}
 
-* **Your Address Book** is cleared.
-* **Xaman Support tickets** you created are no longer reachable from the app.
+If a secret is missing, keep Xaman installed and read [_I've lost my account secret_](ive-lost-my-account-secret.md) first. Xaman is a self-custody[^8] wallet: only you hold your account secrets, so we cannot recover one, freeze an account, or reverse a transaction. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. We offer support only through the Xaman Support xApp, never on social media.
 
-What _does_ come back: each account's r-address, balance and tokens are on the ledger and never leave it — re-importing with the same secret logs you back into the _same_ account, not a new one.
+#### Reinstall Xaman and add your accounts back
 
-#### **Which route for which situation?**
+Once you have a secret or card for every account, the reinstall itself takes a few minutes.
 
-| Your situation                                  | Route                                 |
-| ----------------------------------------------- | ------------------------------------- |
-| You know your passcode and want a different one | Settings → Security → Change passcode |
-| Passcode not working or lost                    | Uninstall and reinstall               |
+1. Delete Xaman from your phone.
+2. Install Xaman again from the App Store or Google Play.
+3. Open Xaman and follow the setup screens.
+4. When Xaman asks for a passcode, enter a new one that nobody could guess.
 
-#### **Frequently asked questions**
+[_Installing Xaman_](../getting-started-with-xaman/what-is-xaman/installing-xaman.md) has the full install steps if you need them. Then add each account back, in the way that fits it:
 
-**Where can find the account secret in Xaman?**
+* **An account with an account secret:** tap **Settings** > **Accounts** > **+ Add account**, then **Import an existing account**. [_How to import your Secret Numbers_](../your-accounts/importing-your-account/...with-secret-numbers.md), [_How to import your Family Seed_](https://help.xaman.app/app/your-accounts/importing-your-account/...with-a-family-seed), and [_How to import your Mnemonic_](https://help.xaman.app/app/your-accounts/importing-your-account/...with-a-mnemonic) cover each format step by step.
+* **A Xaman card account:** import the card again, as [_Importing your Xaman card_](../xaman-cards/...a-xaman-tangem-card.md) describes.
+* **A Read only account:** add it with its r-address, as [_How to import an account in Read Only mode_](../your-accounts/importing-your-account/...in-read-only-mode.md) describes.
 
-If you created your account using Xaman, you would have received a set of ‘secret numbers’. (8 rows of numbers, A to H, each with 6 digits.)  The app does not have the ability to display or recover your secret numbers. They are only displayed once, when an account is created. After that, there is no way to see them again.
+Each account you add back appears with its usual r-address and balance. If an r-address is not the one you expected, the secret you entered belongs to a different account. Your original account is still on the XRP Ledger, and it comes back when you enter its own secret.
 
-You can read more about this here:
+#### What a reinstall does not bring back
 
-[**Can I view/export my account secret?**](can-i-view-export-my-account-secret.md)
+A fresh install starts with a clean slate, so a few things that lived only in the app on this phone do not return:
 
-\
-**I've lost my account secret, what should I do?**
+* **Your Address Book: cleared.** Add your saved contacts again as you need them.
+* **Your Xaman Support tickets: no longer reachable from the app.** Open a new ticket if you still need help.
+* **Your app settings and account names: back to their defaults.** Set them again in **Settings** > **General**.
+* **Separate signing passwords: chosen again.** If an account had its own signing password, you choose one again when you import it.
 
-Xaman does not have an account secret recovery mechanism — no cloud backup, no "email me my seed," no support reset. If you lose your account secret, your funds remain safe on the XRPL ledger but become **permanently inaccessible** without it.
+Your balances, tokens, NFTs, and transaction history all return, since they are on the XRP Ledger rather than in the app.
 
-If your account secret is truly lost, you only have a couple of options. See this article for the full picture:
+### Frequently asked questions
 
-[**I've lost my account secret!**](https://help.xaman.app/app/learning-more-about-xaman/ive-lost-my-account-secret)\
-\
-**How can my passcode work one minute, then completely stop working the next?**\
-\
-Xaman can be very sensitive to changes made to a phone, an operating system or to Xaman itself. Anything that might compromise the security of your XRP Ledger account is viewed as suspicious and may require that you prove account ownership. (Although this security feature may be a bit annoying, it helps ensure the safety of your account.)
+**Where can I find my account secret in Xaman?**
+
+Xaman shows the Secret Numbers for a new account only once, while you create it, and asks you to write them down. After that, Xaman has no way to show them again, and neither do we. If you imported an account with a Family Seed or a Mnemonic, the secret is wherever you kept it when you imported it. [_Can I view/export my account secret?_](can-i-view-export-my-account-secret.md) explains why Xaman works this way.
+
+**I've lost my account secret. What should I do?**
+
+Keep Xaman installed, and do not reset your passcode yet. While the account is still in Xaman on this phone, the app may be the only way left to sign for it. [_I've lost my account secret_](ive-lost-my-account-secret.md) explains the options you still have, and which one fits your situation.
+
+**How can my passcode work one minute and stop working the next?**
+
+Xaman does not change your passcode by itself. If Xaman keeps rejecting a passcode you are sure of, the _Reset a passcode that no longer works_ section is the way forward, and your accounts are waiting for you on the XRP Ledger.
+
+### See also
+
+* [Security screen](../using-the-xaman-app/understanding-the-settings-options/security-screen.md)
+* [How to configure biometrics](how-to-configure-biometrics.md)
+* [How to Test or Verify your Account Secret](how-to-test-your-account-secret.md)
+* [I've lost my account secret](ive-lost-my-account-secret.md)
+* [Resetting the (account) signing password](resetting-the-account-signing-password.md)
+* [Got a new phone?](../your-accounts/importing-your-account/migrate-to-a-new-phone.md)
+
+[^1]: Unlocking Xaman with your face or fingerprint instead of typing your passcode.
+
+[^2]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
+
+[^3]: A public network, run by independent computers around the world, that records who owns what. XRP is its native coin.
+
+[^4]: A separate network, related to the XRP Ledger, with its own accounts and its own coin, XAH.
+
+[^5]: A physical card with a secure chip that creates and keeps an account secret. The secret never leaves the card.
+
+[^6]: Your account's address on the XRP Ledger. It always starts with "r", and it is safe to share.
+
+[^7]: An account you can view in Xaman but cannot sign transactions for.
+
+[^8]: You alone hold the keys to your account. No company, including Xaman, can move, freeze, or recover your funds for you.
