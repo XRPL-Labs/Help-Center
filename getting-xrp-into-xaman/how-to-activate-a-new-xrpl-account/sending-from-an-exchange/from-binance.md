@@ -30,4 +30,4 @@ You should not need to enter anything into the MEMO field.
 
 5\) Finally, **enter the amount of XRP** you would like to withdraw and press the **Withdraw** button.
 
-Your XRP will arrive in your XRP Ledger account managed with Xumm shortly 🎉
+Your XRP will arrive in your XRP Ledger account shortly 🎉
