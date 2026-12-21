@@ -142,7 +142,7 @@ Stuck at any step of the setup? Tell us where you are, and we will help you thro
 * [Setting up a Backup card](setting-up-a-backup-card.md)
 * [Xaman cards](xaman-tangem-cards.md)
 * [Importing your Xaman card](...a-xaman-tangem-card.md)
-* [Pre-funded Xaman cards?](what-is-a-pre-funded-xaman-card.md)
+* [Pre-funded Xaman cards](what-is-a-pre-funded-xaman-card.md)
 * [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
 * [Lost or damaged cards](lost-or-damaged-cards.md)
 * [Activating a Xaman card account on Xahau](../xahau/activating-a-xahau-account/activating-a-xaman-card-account-on-xahau.md)
