@@ -6,7 +6,7 @@ description: From sealed pouch to two cards protecting one account
 
 Your Xaman cards have arrived, so let's open the package together. In about ten minutes, you go from a sealed pouch to a working cold-wallet setup: two cards, one account, and your XRP protected by a card you can hold in your hand. This article walks you through every step, from your first tap to linking your [Backup card](#user-content-fn-1)[^1], and explains why you have two cards and what each one is for.
 
-Xaman cards work on both the XRP Ledger (XRPL) and Xahau. The steps here are for the XRP Ledger. Once your cards are set up, [_Activating a Xaman card account on Xahau_](../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/) covers Xahau.
+Xaman cards work on both the XRP Ledger (XRPL) and Xahau. The steps here are for the XRP Ledger. Once your cards are set up, [_Activating a Xaman card account on Xahau_](../xahau/activating-a-xahau-account/activating-a-xaman-card-account-on-xahau.md) covers Xahau.
 
 ### Before you get started
 
@@ -141,8 +141,8 @@ Stuck at any step of the setup? Tell us where you are, and we will help you thro
 
 * [Setting up a Backup card](setting-up-a-backup-card.md)
 * [Xaman cards](xaman-tangem-cards.md)
-* [Import your Xaman card](...a-xaman-tangem-card.md)
-* [What is a "Pre-funded" Xaman card?](what-is-a-pre-funded-xaman-card.md)
+* [Importing your Xaman card](...a-xaman-tangem-card.md)
+* [Pre-funded Xaman cards?](what-is-a-pre-funded-xaman-card.md)
 * [Best security practices for the Xaman cards](best-security-practices-using-a-xaman-card.md)
 * [Lost or damaged cards](lost-or-damaged-cards.md)
 * [Activating a Xaman card account on Xahau](../xahau/activating-a-xahau-account/activating-a-xaman-card-account-on-xahau.md)
