@@ -248,6 +248,10 @@
 
 ## Xaman Pro
 
+```yaml
+hidden: true
+```
+
 * [😎 What is Xaman Pro?](xaman-pro/what-is-xumm-pro.md)
 * [How to subscribe to Xaman Pro](xaman-pro/how-to-subscribe-to-pro.md)
 * [Features of Pro](xaman-pro/features-of-pro/README.md)
