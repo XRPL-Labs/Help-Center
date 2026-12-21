@@ -1,90 +1,92 @@
 ---
-description: I received an escrow transaction
+description: What to do when an escrow you did not expect shows up in your account
 ---
 
 # Escrow scams
 
-On the XRP Ledger, an escrow is a built-in mechanism that locks assets, either XRP or supported tokens, directly on the blockchain. These funds are securely locked and are only released to the recipient when predefined conditions are met, such as a specific date and time passing.
+An escrow is a feature of the [XRP Ledger](#user-content-fn-1)[^1] that locks XRP or a token[^2] until a set time or condition. When the time comes, it releases the funds to a chosen account. Anyone can create an escrow that names your account, without asking you first, and scammers use this to make a large, tempting balance appear in your Xaman. A message attached to it asks you to visit a website to "release" or "finalize" the funds.
 
-### What does an escrow scam look like?
+The escrow itself cannot hurt you. Receiving one does not give anyone access to your account, and it costs you nothing. The danger is the website it points to, and this article explains why, how to spot these escrows, and what to do when one arrives.
 
-A scammer sends you an unsolicited escrow that appears to hold a large amount of a token. They attach a memo with a link telling you to visit a website to "finalize" or "release" it. The escrow itself is not the attack. **The signature on the website is the attack.**
+### What you see
 
-This escrow scam is a form of phishing that works in two distinct steps:
+An unexpected escrow shows up in **Events**, on the **Planned** tab, under the date it can be released. Most of these escrows share the same signs:
 
-* The "lure" via memos: The XRP Ledger is public and permissionless, so anyone can initiate an escrow naming your account as the destination. Scammers send an unsolicited escrow appearing to hold a large amount of value, then attach custom text in the `Memo` field containing a phishing link. This link tells you to visit an external website to "verify," "claim," "finalize," or "release" the funds. The high token value is purely a lure.
-* The true vector of attack: Simply receiving an unsolicited escrow on-chain does not grant a scammer access to your account or endanger your funds, the escrow object itself is not the attack. The actual attack occurs off-chain when you visit the scammer's website and sign a malicious transaction with your wallet (such as a `SetRegularKey` transaction, which hands signing control of your XRPL account over to the attacker).
+* It comes from an address you have never dealt with, and the same escrow may arrive from several addresses in turn.
+* It holds a large amount of a token with a familiar-sounding name, sometimes even one claimed to be XRP.
+* The token's issuer[^3] is an account you do not recognize.
+* Its message carries a link, with wording such as "Finalize Escrow" and the name of a website.
+* The same kind of escrow arrives more than once, or goes to many accounts at the same time.
 
-### What the attacker is trying to do
+When an escrow comes from an account Xaman already knows, Xaman hides its message, so you may see the escrow without its link. [_Events screen_](../using-the-xaman-app/understanding-the-settings-options/events-screen.md) explains the **Planned** tab and what else can appear there.
 
-The goal is to make a large, tempting balance appear in your account, and then get you to act on it. The token amount looks valuable, so you are more likely to want to claim it.
+### Why it happens
 
-The token is almost always a fake look-alike, issued by an account you do not recognize. Some memos even claim it is XRP, but it is a fake token you have never heard of. You could not spend it, and you could not claim it on the ledger yourself.
+The escrow is the bait, and the website is the trap. A large balance gets attention, so the scammer locks a worthless token in an escrow that names your account and attaches a link. The site behind the link asks you to connect your wallet and sign a transaction to "receive" the funds. That signature is the real attack.
 
-A conditional escrow only releases once its condition is met, and the attacker is the one who set that condition. The token on the screen is worthless, so "releasing" it hands you nothing of value. The value was never there. The website is just the excuse to get your signature.
+What you would sign is not a release at all. It can send your XRP and tokens to the scammer, or set a [regular key](#user-content-fn-4)[^4] that hands the scammer control of your account. Once you sign it, it is final, and neither Xaman nor anyone else can reverse it.
 
-On that website, you are asked to connect your wallet and sign a transaction to "receive" the funds. **Do not sign it.** That transaction is not a harmless release. It is designed to take your real assets, or to give the attacker control of your account. You never actually receive the token amount you were shown.
+The token on the screen has no value either. Any issuer can give a token any name, so a token called "XRP" or a well-known stablecoin is not the real thing just because of its name. The scammer also chose the escrow's release condition, so it may never release at all. Even if it did, you would get a worthless token, and depending on its settings, its issuer could freeze it or claw it back.
 
-### What it looks like
+### What you can do
 
-* An escrow from an address you have never dealt with.
-* A large amount of a token with a familiar-sounding name, such as "USDT0" or "XRPL", sometimes claimed to be "XRP".
-* A memo with a link, for example "Finalize Escrow at \[some-website]".
-* Often repeated, or sent to many accounts at once.
-* Sometimes from a _rotation_ of different sender addresses.
-* The token issuer is an account you do not recognize.
+An unexpected escrow needs nothing from you. Here is how to handle one safely:
 
-### Is my account compromised?
+1. Leave the escrow where it is. You do not need to finish it, cancel it, or reply.
+2. Do not open the link in its message.
+3. Never sign a transaction a website gives you to "release" or "claim" the funds.
+4. Do not pay anyone who offers to remove the escrow. No one can delete a record from the XRP Ledger.
+5. Treat anyone who contacts you about it afterward as part of the scam.
 
-No. An unsolicited escrow:
+{% hint style="danger" %}
+A website that asks you to sign a transaction to release escrowed funds is trying to take your account. A signed transaction is final, and no one can reverse it. Close the site, and sign nothing it shows you.
+{% endhint %}
 
-* does not spend your XRP
-* does not cost you network fees
-* does not change any settings on your account
-* does not give the sender any access to your account
-* does not add to your reserve or block your account, because the escrow object belongs to the sender, not to you.
+Scams like this often come back as a second contact, from someone posing as Xaman support or a "recovery" service. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. We offer support only through the Xaman Support xApp, never through social media, and [_Recovery scams_](recovery-scams.md) shows how fake recovery offers work.
 
-The only thing it changes is your transaction history. The record of the transaction is public and permanent, and cannot be deleted.
+If you already opened the link or signed something, [_I've been scammed_](ive-been-scammed.md) walks you through securing your account and reporting what happened. If you are not sure whether an escrow is a scam, ask us before you act, and we will check it for you.
 
-### What to do
+### What Xaman does about scams
 
-1. **Ignore it.** You do not need to take any action. The escrow cannot be used against you directly.
-2. **Do not click the link in the memo.** It leads to a site the sender chose. It is not a safe place.
-3. **Do not try to "finalize" or "release" the funds.** You never receive the token. The amount is only there to get you to act.
-4. **Never sign a transaction you did not start yourself.** If a site asks you to connect your wallet and sign something to receive the funds, that signature is what steals your real assets. Do not sign it.
-5. **Do not pay anyone to "clean it up" or "recover" it.** On-chain records cannot be deleted, by anyone.
-6. **If you clicked a link or signed something**, follow the steps in [_I've been scammed_](ive-been-scammed.md)_._
+Xaman keeps a list of thousands of known scam and spam accounts, updated every day from several sources and our own monitoring. When an escrow or payment comes from an account on that list, Xaman flags it and hides its message, so a phishing link does not sit in your history looking like a real note. If you try to send to a listed address, Xaman warns you before you sign. We also report websites that pretend to be Xaman so they can be taken down, and report scam accounts on social media.
 
-### **Can you block these transactions?**
+Some things are out of anyone's reach. The XRP Ledger is a public network with no central authority, so no one can stop an escrow from arriving, delete one, or reverse a transaction once it is final. Xaman is a self-custody[^5] wallet, so only you hold your account secret, and Xaman cannot recover it, freeze your account, or undo a transaction. A brand-new scam account may not be on our list yet either, which is why your own care matters most.
 
-No. You cannot stop incoming escrows at the account level. The correct response is still to ignore the transaction and never sign what a link sends you to.
+### Frequently asked questions
 
-### What we are doing about scams
+**Is my account compromised?**
 
-The XRP Ledger is a decentralized, public network. There are no "network police," no central authority that can reverse a transaction, block an address at the protocol level, or remove a scammer from the ledger. Every address is public, and anyone can send XRP, a token, an escrow, or an NFT to any other address. You are responsible for your own funds, and the strongest defence is recognizing a scam before you act on it.
+No. Receiving an escrow does not spend your XRP, cost you a fee, change your settings, or give the sender any access to your account. It does not add to your reserve[^6] either, since the escrow belongs to the account that created it. The only change is a new entry in your history, and that entry is permanent, like every record on the XRP Ledger.
 
-What we do, every day:
+**Can I block escrows from reaching my account?**
 
-* **Blacklist.** Xaman maintains a blacklist of thousands of known scam and spam accounts, updated daily from multiple sources: Ripple's own flags, the xrpl.to scam database, OFAC sanctions, and our internal monitoring. When you try to send to a blacklisted address, the app shows a warning before you sign.
-* **Pre-sign warnings.** Before you confirm any transaction, Xaman checks the destination against the blacklist and other threat feeds. Known-bad addresses are flagged so you see the warning before you tap sign.
-* **Memo suppression.** Memos from blacklisted or known-spam accounts are hidden by default, so a phishing link does not sit in your transaction history looking like a legitimate message.
-* **Scam website takedowns.** We actively report and pursue takedown of websites that impersonate Xaman or the XRP Ledger.
-* **Social media enforcement.** We report scam accounts on X and other platforms for removal.
-* **Support-led forensics.** When you report a suspicious transaction, our team pulls the full ledger history, checks every involved address against the blacklist, and identifies the attack pattern. This is how new scam accounts get flagged and added.
-* **NFT offer blocking.** You can turn off incoming NFT offers in your account settings so unsolicited buy offers stop appearing in your app.
+No. There is no setting that stops incoming escrows. The safe response is always the same: leave it alone, and never sign what its link sends you to.
 
-What we cannot do:
+Not sure about an escrow in your account? Tell us what you see before you act, and we will check it for you.
 
-* Reverse or delete a completed transaction.
-* Stop an unsolicited incoming payment, escrow, or NFT at the protocol level.
-* Control what a third-party website asks you to sign.
-* Guarantee that a brand-new scam account has already been flagged.
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
-The single best way to keep your assets safe in the future is[ **to contact us**](https://xumm.app/detect/xapp:xumm.support) if you are ever unsure about something. We live and breathe the XRP Ledger. We are constantly searching for new scams and are always here to help you verify whether an offer, airdrop, or transaction is safe before you "Slide to send."
+### See also
 
-It is very important that you **never sign a transaction you did not start yourself**. If something looks unexpected, contact [**Xaman Support**](https://xumm.app/detect/xapp:xumm.support) before you act. We will check it for you.
+* [I've been scammed](ive-been-scammed.md)
+* [Recovery scams](recovery-scams.md)
+* [Spam on the XRP Ledger](spam-on-the-xrp-ledger.md)
+* [NFT scams](nft-scams.md)
+* [Dust attacks](dust-attacks.md)
+* [Events screen](../using-the-xaman-app/understanding-the-settings-options/events-screen.md)
 
 
 
-**See also:** [_I've been scammed_](ive-been-scammed.md) · [_Spam on the XRP Ledger_](spam-on-the-xrp-ledger.md) · [_Dust attacks_](dust-attacks.md)
 
+
+[^1]: A public network, run by independent computers around the world, that records who owns what. XRP is its native coin.
+
+[^2]: A digital asset created on the XRP Ledger by an issuer. Unlike XRP, a token's value depends on whoever issued it.
+
+[^3]: The account that creates a token. Anyone can be an issuer, and any issuer can give a token any name.
+
+[^4]: A second key that can sign for your account, such as a Backup card.
+
+[^5]: You alone hold the keys to your account. No company, including Xaman, can move, freeze, or recover your funds for you.
+
+[^6]: XRP that every active XRP Ledger account must keep and cannot spend. The network sets the amount, and it can change.
