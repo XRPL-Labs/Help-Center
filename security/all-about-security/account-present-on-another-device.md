@@ -90,7 +90,7 @@ Not sure which option to choose, or need a hand? Tell us what happened, and we w
 * [Rekeying your XRP Ledger account](../how-to-rekey-your-account.md)
 * [Disabling your master key](../how-to-disable-the-master-key.md)
 * [Sending XRP and tokens from Xaman](../../sending-receiving-and-cashing-out/sending-tokens-from-xaman.md)
-* [I've been scammed!](../../scams-and-staying-safe/ive-been-scammed.md)
+* [I've been scammed](../../scams-and-staying-safe/ive-been-scammed.md)
 
 [^1]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
 
