@@ -12,7 +12,7 @@ Most thieves empty an account within seconds, often with an automated script. So
 
 Do this from a phone you trust. If you are not sure your devices are clean, [_Keeping your devices clean after a scam_](https://help.xaman.app/app/scams-and-staying-safe/keeping-your-devices-clean-after-a-scam) shows how to set one up without erasing anything the police may need. If something cannot be moved yet, such as an escrow, you can take back control of the account itself with [_Rekeying your XRP Ledger account_](../security/how-to-rekey-your-account.md) and [_Disabling your master key_](../security/how-to-disable-the-master-key.md).
 
-If you sent the funds to the scammer yourself and never shared your account secret, your account is most likely still yours, and you can go straight to the _Report it to law enforcement_ section below.
+If you sent the funds to the scammer yourself and never shared your [account secret](#user-content-fn-2)[^2], your account is most likely still yours, and you can go straight to the _Report it to law enforcement_ section below.
 
 {% hint style="danger" %}
 Anyone who has your account secret can sign for your account at any time. Every transaction they sign is permanent. Move what is left before you do anything else, then report the scam.
@@ -29,7 +29,7 @@ Report as soon as you can. Funds on the XRP Ledger can reach an exchange within 
 Keep a record of everything before you file:
 
 * Take screenshots of every conversation with the scammer, whether by chat, direct message, email, or text message.
-* Write down the scammer's r-address[^2] and the [transaction ID](#user-content-fn-3)[^3] of every payment that left your account.
+* Write down the scammer's r-address[^3] and the [transaction ID](#user-content-fn-4)[^4] of every payment that left your account.
 * Keep the chat history and the apps you used until the police have what they need, since they may ask to see them.
 * Leave your phone and any other device you used with this account as they are. Let no one but the police examine them, including us, since a defense lawyer can challenge evidence that someone else has handled.
 
@@ -64,7 +64,7 @@ What we can do is go through your account's history on the XRP Ledger with you. 
 
 ### Watch out for a second scam
 
-Soon after a scam, many people hear from someone who offers to get their funds back for a fee. They may call themselves a recovery agent, a blockchain investigator, a lawyer, or even Xaman support. This is a [recovery scam](#user-content-fn-4)[^4], and it is the most common follow-up to a first scam. Only law enforcement can recover stolen funds, so anyone else who promises to do it is after more of your money. [_Recovery scams_](recovery-scams.md) explains how these offers work and how to spot them.
+Soon after a scam, many people hear from someone who offers to get their funds back for a fee. They may call themselves a recovery agent, a blockchain investigator, a lawyer, or even Xaman support. This is a [recovery scam](#user-content-fn-5)[^5], and it is the most common follow-up to a first scam. Only law enforcement can recover stolen funds, so anyone else who promises to do it is after more of your money. [_Recovery scams_](recovery-scams.md) explains how these offers work and how to spot them.
 
 Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. The Xaman Support xApp is the only official way to reach us, and we do not offer support on social media. Use it to report a suspicious address, token, or xApp too. If a message or a person claims to be from Xaman, [_Official communication channels_](official-communication-channels.md) shows how to check.
 
@@ -98,7 +98,7 @@ We hear this often, and we believe you. We cannot tell from here how your accoun
 
 **Will changing my passcode or signing password stop them?**
 
-No. Your passcode[^5] and your signing password unlock Xaman and protect the account secret on your phone. They do not change the account secret itself, so anyone who already has a copy of it can still sign for your account. To keep what is left out of their reach, follow the _Move anything that is left_ section.
+No. Your passcode[^6] and your signing password unlock Xaman and protect the account secret on your phone. They do not change the account secret itself, so anyone who already has a copy of it can still sign for your account. To keep what is left out of their reach, follow the _Move anything that is left_ section.
 
 
 
@@ -119,10 +119,12 @@ Still have questions? Tell us what happened, and we will help.
 
 [^1]: XRP or tokens locked on the XRP Ledger until a set time or condition, then released to a chosen account.
 
-[^2]: Your account's address on the XRP Ledger. It always starts with "r", and it is safe to share.
+[^2]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
 
-[^3]: A transaction's unique ID, also called a transaction hash. It helps you find the transaction in an explorer, or show support which one you mean.
+[^3]: Your account's address on the XRP Ledger. It always starts with "r", and it is safe to share.
 
-[^4]: A scam that targets people who have lost crypto, promising to get it back for a fee.
+[^4]: A transaction's unique ID, also called a transaction hash. It helps you find the transaction in an explorer, or show support which one you mean.
 
-[^5]: The six-digit code that unlocks Xaman and approves transactions on your phone. It is not your account secret.
+[^5]: A scam that targets people who have lost crypto, promising to get it back for a fee.
+
+[^6]: The six-digit code that unlocks Xaman and approves transactions on your phone. It is not your account secret.
