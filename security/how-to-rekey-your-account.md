@@ -6,11 +6,13 @@ description: How to let a second account sign for yours, and when it makes sense
 
 Every XRP Ledger (XRPL) account starts with one key, its [master key](#user-content-fn-1)[^1], which comes from its [account secret](#user-content-fn-2)[^2]. Rekeying adds a second key, called a regular key, that can sign for the account as well. The regular key belongs to another account you control, so you can approve transactions for your main account from that second account. Your XRP and tokens stay exactly where they are.
 
-People rekey for two main reasons. Some want a second way to sign, kept somewhere separate, so that losing one key does not lock them out. If you use Xaman cards, you have seen this already: your Backup card is a regular key for your Primary card's account. Others rekey because they believe their account secret has leaked, and want to take signing away from it, which takes a second step after this one. Xahau accounts can be rekeyed too, as [_How to rekey a Xahau account_](../xahau/how-to-rekey-a-xahau-account.md) explains.
+People rekey for two main reasons. Some want a second way to sign, kept somewhere separate, so that losing one key does not lock them out. If you use Xaman cards, you have seen this already: your Backup card is a regular key for your Primary card's account. Others rekey because they believe their account secret has leaked, and want to take signing away from it, which takes a second step after this one. Xahau accounts can be rekeyed too, as [_How to Rekey a Xahau account_](../xahau/how-to-rekey-a-xahau-account.md) explains.
 
 ### Before you get started
 
-* Your main account in Xaman, with **Full access** and enough XRP to pay the network fee.
+Check that you have both of these in place:
+
+* Your main account in Xaman, with **Full access** and enough XRP to pay the [network fee](#user-content-fn-3)[^3].
 * A second account in Xaman, also with **Full access**. It does not need any XRP, and it does not need to be activated.
 
 {% hint style="danger" %}
@@ -19,7 +21,9 @@ A regular key can sign anything for your account, including sending all of your 
 
 ### Set a regular key
 
-Xaman has no button for this on purpose. A regular key gives full control of an account, and scammers often try to talk people into setting one. To set a regular key, you use XRP Ledger Services, the site Xaman has pointed people to for years, made by an independent XRP Ledger developer. It prepares the transaction and sends it to Xaman, where you check it and sign. Xaman treats it as security sensitive, so before it shows the details, it asks a few questions about how you came to be signing. If someone else is walking you through this, stop and close the request.
+Xaman has no button for this on purpose. A regular key gives full control of an account, and scammers often try to talk people into setting one. To set a regular key, you use XRP Ledger Services, the site Xaman has pointed people to for years, made by an independent XRP Ledger developer. It prepares the transaction and sends it to Xaman, where you check it and sign.
+
+Xaman treats it as security sensitive, so before it shows the details, it asks a few questions about how you came to be signing. If someone else is walking you through this, stop and close the request. These steps use your phone, with XRP Ledger Services open in your phone's web browser.
 
 These steps use your phone, with XRP Ledger Services open in your phone's web browser.
 
@@ -42,7 +46,7 @@ Open **Settings** > **Accounts**. Under your second account's name, the status l
 
 A regular key on its own does not lock anyone out. The master key keeps working until you turn it off, so anyone who has your account secret can still sign anything for your account. They could send your funds away, or replace your regular key with one of their own. If they then turned off the master key, you would be locked out of your account for good. Your next step is to disable the master key, as soon as you can, with [_Disabling your master key_](how-to-disable-the-master-key.md).
 
-If you think someone is already using your account secret, moving your funds to a new account is often the safest choice, since it does not depend on getting there first. [_Account present on another device_](all-about-security/account-present-on-another-device.md) explains both options. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
+If you think someone is already using your account secret, moving your funds to a new account is often the safest choice, since it does not depend on getting there first. You can compare both options in [_Account present on another device_](all-about-security/account-present-on-another-device.md). Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
 
 ### Change or remove a regular key
 
@@ -58,11 +62,11 @@ Yes. Rekeying adds a second key alongside the first, so your master key keeps wo
 
 **Does the second account need XRP?**
 
-No. It only signs for your main account, so it does not need to be activated. The network fee is paid by your main account.
+No. It only signs for your main account, so it does not need to be activated. Your main account pays the network fee.
 
 **If someone else has my account secret, can they still use it after I rekey?**
 
-Yes, until you disable the master key. They can sign anything, replace your regular key with their own, and then turn off the master key to lock you out. _If you rekeyed because your account secret leaked_ explains what to do, and why moving your funds is often the safer choice.
+Yes, until you disable the master key. They can sign anything, replace your regular key with their own, and then turn off the master key to lock you out. The _If you rekeyed because your account secret leaked_ section explains what to do, and why moving your funds is often the safer choice.
 
 **Can the regular key move my funds?**
 
@@ -79,8 +83,10 @@ Not sure whether rekeying is right for you? Tell us what you are trying to do, a
 * [Account present on another device](all-about-security/account-present-on-another-device.md)
 * [I've been scammed](../scams-and-staying-safe/ive-been-scammed.md)
 * [Security in Xaman](security-in-xaman.md)
-* [How to rekey a Xahau account](../xahau/how-to-rekey-a-xahau-account.md)
+* [How to Rekey a Xahau account](../xahau/how-to-rekey-a-xahau-account.md)
 
 [^1]: The key created with your account, from its account secret. It can be turned off once another key is in place.
 
 [^2]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
+
+[^3]: A tiny amount of XRP paid with every transaction. It is destroyed, not paid to anyone, which protects the network from spam.
