@@ -64,7 +64,7 @@ What we can do is go through your account's history on the XRP Ledger with you. 
 
 ### Watch out for a second scam
 
-Soon after a scam, many people hear from someone who offers to get their funds back for a fee. They may call themselves a recovery agent, a blockchain investigator, a lawyer, or even Xaman support. This is a [recovery scam](#user-content-fn-5)[^5], and it is the most common follow-up to a first scam. Only law enforcement can recover stolen funds, so anyone else who promises to do it is after more of your money. [_Recovery scams_](recovery-scams.md) explains how these offers work and how to spot them.
+Soon after a scam, many people hear from someone who offers to get their funds back for a fee. They may call themselves a recovery agent, a blockchain investigator, a lawyer, or even Xaman support. This is a [recovery scam](#user-content-fn-5)[^5], and it is the most common follow-up to a first scam. Only law enforcement can recover stolen funds, so anyone else who promises to do it is after more of your money. To learn how these offers work and how to spot them, read [_Recovery scams_](recovery-scams.md).
 
 Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. The Xaman Support xApp is the only official way to reach us, and we do not offer support on social media. Use it to report a suspicious address, token, or xApp too. If a message or a person claims to be from Xaman, [_Official communication channels_](official-communication-channels.md) shows how to check.
 
@@ -82,7 +82,7 @@ Xaman has a lot of users. A weakness in the app would show up as many accounts e
 
 **Can Xaman reverse the transaction and get my funds back?**
 
-No. Once the XRP Ledger confirms a transaction, it is permanent, and the network has no administrator who can undo it. The only route to getting stolen funds back is law enforcement, which is why reporting matters so much. [_Can Xaman reverse, freeze or undo a transaction?_](../sending-receiving-and-cashing-out/can-xaman-reverse-freeze-or-undo-a-transaction.md) explains why.
+No. Once the XRP Ledger confirms a transaction, it is permanent, and the network has no administrator who can undo it. The only route to getting stolen funds back is law enforcement, which is why reporting matters so much. For the full reasons, see  [_Can Xaman reverse, freeze or undo a transaction?_](../sending-receiving-and-cashing-out/can-xaman-reverse-freeze-or-undo-a-transaction.md).
 
 **Can Xaman investigate what happened?**
 
