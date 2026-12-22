@@ -1,112 +1,98 @@
 ---
-description: How to send XRP  to your XRP Ledger account managed by Xaman
+description: How to move XRP from an exchange or another wallet into your Xaman account
 ---
 
-# Sending XRP to Xaman
+# Sending XRP to your Xaman account
 
-**Introduction**
+Moving XRP into Xaman works the same way from almost anywhere. You give the sender your account's r-address[^1], and they send the XRP to it. The sender might be an exchange[^2] where you bought XRP, another wallet of yours, or a friend. Every exchange's screens look a little different, but they all ask for the same few things, and this article shows you what to enter and what to leave empty.
 
-If you are new to Xaman (formerly Xumm), it can be a little bit confusing to understand what all the buttons and features do. Trust us when we say, **it does get easier** after a little bit of practice! 😉
+Once the sender sends it, XRP on the XRP Ledger (XRPL) arrives within seconds. Exchanges can take longer to send it, since they decide when a withdrawal goes out. If your account is new, the first XRP you send it also activates[^3] it, and that first payment needs to be large enough.
 
-This article talks about how to send XRP from another XRP Ledger (XRPL) account to your XRPL account managed by Xaman.
+### Before you get started
 
-### **Background**
+Check that you have both of these in place:
 
-The first thing to know is that your XRPL account is identified by an "r-address'.
+* Your account in Xaman. You only need its r-address, which is safe to share with anyone.
+* For a new account, enough XRP to cover the reserve[^4], plus any withdrawal fee the exchange charges. As of November 30, 2026, the base reserve is 1 XRP. [_Activating your XRP Ledger account_](../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/) explains how activation works.
 
-Here is where you can find you r-address in Xaman.
+### Copy your r-address
 
-<figure><img src="../.gitbook/assets/sending-xrp -1.png" alt=""><figcaption></figcaption></figure>
+1. In Xaman, select your account on the **Home** screen.
+2. Tap **Receive**. If your account is not activated yet, tap **Show account QR** instead.
+3. Under **Address (hold to copy):**, tap **Copy**.
 
-{% hint style="info" %}
-Of course, your r-address will be different than our r-address. Our account is a [Vanity r-address](../xaman-pro/features-of-pro/vanity-addresses.md).
+If the sender's app can scan a QR code, you can show them the QR code on the same screen instead.
+
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FTD2hudDtPQn90xKjTjnD%2Freceive-account-info-copy%402x.png?alt=media&#x26;token=2670bc72-0448-4593-a1f1-5e17854b0729" alt="The Account info screen showing the Stargate account&#x27;s r-address, with Share and Copy buttons" width="375"><figcaption><p>Copy your r-address to paste it into the exchange</p></figcaption></figure>
+
+### Send the XRP from the exchange or wallet
+
+Every exchange names its buttons a little differently, so look for the closest match to each step.
+
+1. In the exchange or wallet, open the option to withdraw or send XRP.
+2. Paste your r-address into the address field. Check that its first and last few characters match.
+3. If it asks for a network, choose the XRP Ledger. Some exchanges call it XRP, XRPL, or Ripple.
+4. Leave the [Destination Tag](#user-content-fn-5)[^5] field empty. If there is an option such as "No tag" or "Tag not required", select it.
+5. Enter the amount. For a new account, send at least the reserve, plus the exchange's withdrawal fee.
+6. Confirm the withdrawal, and complete any security checks the exchange asks for.
+
+{% hint style="warning" %}
+Some exchanges offer XRP on other networks too, such as BNB Smart Chain. Your Xaman account only receives XRP sent on the XRP Ledger. Choose the XRP Ledger as the network, whatever name the exchange gives it.
 {% endhint %}
 
-Your r-address basically is your account number on the XRP Ledger. It is the address that you will send your XRP to.
+If you have never withdrawn to this account before, you can send a small amount first and check that it arrives. Xaman is a self-custody wallet, and once the XRP Ledger confirms a payment, no one can reverse it, including us. A minute spent checking the r-address is always worth it.
 
-You should also know that there are two types of accounts on the XRPL.
+### Check that it arrived
 
-* **Self custodial** accounts - All accounts managed by Xaman are self custodial accounts. (After all, Xaman is a self custodial wallet.) With a self custodial account, you are solely responsible for managing your private keys.
-* **Custodial** accounts - A company is responsible for managing the private keys to their account. (Usually a crypto exchange.) You are provided an account address from the exchange and a (unique to your exchange) destination tag.
+Once the XRP is sent, it shows on your account's **Home** screen within seconds. The **Events** screen lists the payment too, with its sender and amount. If nothing arrives after a few minutes, check the withdrawal's status on the exchange, where you can usually find its [transaction ID](#user-content-fn-6)[^6].
 
-{% hint style="info" %}
-Destination Tags are usually required when using exchanges. Some exchanges give a different Destination Tag for each transaction. Some exchanges re-use the same Destination Tag for all transactions for your account. make sure you know how your exchange works.
-{% endhint %}
+### Sending from a specific exchange
 
-Since this article talks about how to send XRP to your XRPL account managed by Xaman, you will not need a destination tag.
-
-See this article for more details about Destination Tags:
-
-{% content-ref url="destination-tags.md" %}
-[destination-tags.md](destination-tags.md)
-{% endcontent-ref %}
-
-## The '**Send Flow**'
-
-Obviously we can not provide step-by-step instructions for every crypto wallet and crypto exchange. (There are just too many of them and they continually change their applications. We can't keep up with all of them!)
-
-You goal is to find the "**Send**" option or the "**Withdraw**" option.
-
-In Xaman it looks like this:
-
-<figure><img src="../.gitbook/assets/Xaman - Send button.png" alt=""><figcaption></figcaption></figure>
-
-In GateHub it looks like this:
-
-<figure><img src="../.gitbook/assets/GateHub send.png" alt=""><figcaption></figcaption></figure>
-
-In Kraken, it looks like this:
-
-<figure><img src="../.gitbook/assets/Kraken - Send.png" alt=""><figcaption></figcaption></figure>
-
-In Coinbase, it looks like this:
-
-<figure><img src="../.gitbook/assets/Coinbase - Send.png" alt=""><figcaption></figcaption></figure>
-
-From there, you often have to choose the **amount** you would like to send.
-
-Here is how it looks in Xaman.
-
-<figure><img src="../.gitbook/assets/Send screen - 2.png" alt=""><figcaption></figcaption></figure>
-
-You will also need to know the **r-address** that you are sending to.
-
-Your r-address basically is your account number on the XRP Ledger. It is the address that you will send your XRP to.
-
-See above on how to get your r-address in Xaman.
-
-In Xaman, you would enter would enter the **recipient's** account that you are sending your tokens to here.
-
-<figure><img src="../.gitbook/assets/Recipient screen.png" alt=""><figcaption></figcaption></figure>
-
-At this point, you might be asked to choose a "**Network type**". Many exchanges still refer to the XRP Ledger as the "Ripple" network, or simply the "XRP" network.
-
-You will have to contact your exchange if they call the XRP Ledger something else and it is not obvious.
-
-Finally, many exchanges as for a **destination tag**. XRP Ledger accounts do not require a Destination Tag/Memo ID/XRP tag unless they have been specifically configured to require one.
-
-If you exchange or wallet demands that you enter one, you can make up any number you like and try using it. For example, most people use this one: **1234** . In some cases, the exchange requires a 5 or 6 digit number, in which case, you could try: 12345 or 123456.
-
-If you are interested, this video provides some additional information on how Destination Tags work... [Destination tags](https://help.xumm.app/learning-more-about-xaman/destination-tags)
-
-In Xaman, the **Summary** screen is where you can review your transaction to make sure it is correct and where you would enter a destination tag if you needed to.
-
-<figure><img src="../.gitbook/assets/Summary.png" alt=""><figcaption></figcaption></figure>
-
-### Sending XRP from a crypto exchange account
-
-Each crypto exchange will have their own instructions for sending XRP.
-
-In the table below, you can find instructions for some of the more popular exchanges.
-
-<table><thead><tr><th width="352">How to transfer XRP from:</th><th>Link to open exchange website</th></tr></thead><tbody><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-gatehub.md"><mark style="color:blue;"><strong>Gatehub</strong></mark></a></td><td><a href="https://gatehub.net/"><mark style="color:blue;">Open</mark></a></td></tr><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-uphold.md"><strong>Uphold</strong></a></td><td><a href="https://uphold.com/">Open</a></td></tr><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-kraken.md"><strong>Kraken</strong></a></td><td><a href="https://www.kraken.com/">Open</a></td></tr><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-crypto.com.md"><strong>Crypto.com</strong></a></td><td><a href="https://crypto.com/">Open</a></td></tr><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-coinbase.md"><strong>Coinbase</strong></a></td><td><a href="https://www.coinbase.com/">Open</a></td></tr><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-kucoin.md"><strong>Kucoin</strong></a></td><td><a href="https://www.kucoin.com/">Open</a></td></tr><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-binance.md"><strong>Binance</strong></a></td><td><a href="https://www.binance.com/en">Open</a></td></tr><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-bitrue.md"><strong>Bitrue</strong></a></td><td><a href="https://www.bitrue.com/">Open</a></td></tr><tr><td><a href="../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/from-bitstamp.md"><strong>Bitstamp</strong></a></td><td><a href="https://www.bitstamp.net/">Open</a></td></tr></tbody></table>
+For step-by-step guides to popular exchanges, such as Coinbase, Kraken, and Binance, see [_Sending from an exchange_](../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/).
 
 ### Frequently asked questions
 
-#### How long does it take for me to get my funds?
+**The exchange asks for a Destination Tag. What do I enter?**
 
-Transactions on the XRP Ledger take about 4 seconds to complete, so after your exchange submits the transaction to the XRPL, you should see your XRP in your account almost immediately.
+Nothing. A Destination Tag tells an exchange which of its customers a payment is for, and your Xaman account belongs only to you, so it does not need one. Look for an option such as "No tag" or "Tag not required". If the exchange will not let you continue without a tag, ask its support team how to withdraw to a personal wallet.
 
-...unless your exchange does not submit your transaction to the XRP Ledger right away. In many cases, the exchange will say, "Your transaction has been submitted for processing", or "Your transaction is complete, we will submit it shortly." Remember, crypto exchange control your funds. They can decide if they want to send them, when they want to send them and where they want to send them. We've seen cases where an exchange waited 18 hours before submitting a transaction to the XRP Ledger. You are at their mercy when it comes to accessing your funds with them.
+**How long does it take?**
 
-If your funds do not arrive in your account within a minute or two, you should be contacting your exchange and find out what the delay is all about.
+On the XRP Ledger, a payment completes in a few seconds. Exchanges often hold a withdrawal for checks before they send it, sometimes for hours. If the exchange shows the withdrawal as complete but nothing has arrived, contact its support team with the transaction ID.
+
+**I sent XRP to my new account, but it is still not activated. Where is my XRP?**
+
+A first payment smaller than the reserve fails, since the XRP Ledger cannot create the account without it. The XRP stays with the sender, so check your balance on the exchange, and contact its support team if it is not there. Then send at least the reserve, plus the exchange's fee.
+
+**Can I send XRP to Xaman from another wallet?**
+
+Yes. The steps are the same: copy your r-address in Xaman, paste it into the other wallet, and leave the Destination Tag empty. You can also send XRP between your own accounts in Xaman, with [_Sending XRP and tokens from Xaman_](sending-tokens-from-xaman.md).
+
+**Is it safe to share my r-address?**
+
+Yes. Your r-address only lets people send to your account and see its balance. Never share your account secret, which is what controls your account.
+
+Still stuck on a withdrawal? Tell us which exchange or wallet you are sending from, and we will help.
+
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
+
+### See also
+
+* [Activating your XRP Ledger account](../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/)
+* [Sending from an exchange](../getting-xrp-into-xaman/how-to-activate-a-new-xrpl-account/sending-from-an-exchange/)
+* [Destination tags](destination-tags.md)
+* [Sending XRP and tokens from Xaman](sending-tokens-from-xaman.md)
+* [Reserves on the XRP Ledger](../xrp-ledger-basics/xrp-ledger-concepts/about-reserves.md)
+* [Deposit to exchange did not arrive](deposit-to-exchange-didnt-arrive.md)
+
+[^1]: Your account's address on the XRP Ledger. It always starts with "r", and it is safe to share.
+
+[^2]: A company that holds crypto for its customers, the way a bank holds money. You do not hold the keys to funds kept there.
+
+[^3]: Sending an account its first XRP, enough to cover its reserve. Until then, the account does not exist on the XRP Ledger.
+
+[^4]: XRP that every active XRP Ledger account must keep and cannot spend. The network sets the amount, and it can change.
+
+[^5]: A number that tells an exchange which customer a payment is for. Copy it exactly from the exchange's deposit page.
+
+[^6]: A transaction's unique ID, also called a transaction hash. It helps you find the transaction in an explorer, or show support which one you mean.

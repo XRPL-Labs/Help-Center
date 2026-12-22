@@ -63,7 +63,7 @@
 
 * [Sending XRP and tokens from Xaman](sending-receiving-and-cashing-out/sending-tokens-from-xaman.md)
 * [Sending tokens to Xaman](sending-receiving-and-cashing-out/sending-tokens-to-xaman.md)
-* [Sending XRP to Xaman](sending-receiving-and-cashing-out/sending-xrp-to-xaman.md)
+* [Sending XRP to your Xaman account](sending-receiving-and-cashing-out/sending-xrp-to-xaman.md)
 * [Destination tags](sending-receiving-and-cashing-out/destination-tags.md)
 * [All about the Address Book](sending-receiving-and-cashing-out/all-about-the-address-book.md)
 * [All about Checks](sending-receiving-and-cashing-out/all-about-checks.md)
