@@ -1,6 +1,6 @@
 # All about Checks
 
-#### **What is a Check?**
+#### What is a Check?
 
 A Check is a deferred payment on the XRP Ledger. One person writes you a Check for a set amount. No money moves at this point. The money only moves when you **cash** the Check.
 
@@ -8,7 +8,7 @@ Think of it like a paper check from a bank. The sender is promising to pay you u
 
 A Check is different from a normal payment. With a normal payment, the money leaves the sender immediately. With a Check, the sender keeps control of the funds until you cash the Check.
 
-#### **How a Check works**
+#### How a Check works
 
 Here is the life of a Check, step by step:
 
@@ -21,7 +21,7 @@ If the sender does not have enough money when you cash the Check, the cash fails
 
 Some Checks have an expiration date. Some do not. A Check without an expiration date stays on the ledger until someone cancels it.
 
-#### **A Check can be for XRP or for a token**
+#### A Check can be for XRP or for a token
 
 A Check can be written for XRP or for an issued token, such as a stablecoin. This matters because of trust lines.
 
@@ -29,19 +29,19 @@ A Check can be written for XRP or for an issued token, such as a stablecoin. Thi
 * **A Check for a token.** You must be able to hold that token. On the live XRP Ledger, cashing a token Check sets up the needed trust line for you automatically. In most cases you do not need to create the trust line yourself first.
 * **A token you issue yourself.** If the Check is for a token that your own account issues, you do not need a trust line at all.
 
-If a token Check fails to cash, see the section below on why a cash can fail. A common cause is that your account cannot yet hold the token. In that case, create a trust line to the token's issuer and try again. See [How to create a Trust Line](http://./all-about-scams/how-to-create-a-trust-line.md).
+If a token Check fails to cash, create a trust line to the token's issuer and try again. [_How to create a trust line_](https://help.xaman.app/app/tokens-trust-lines-and-nfts/how-to-create-a-trust-line) shows how to do this.
 
-#### **How to find a Check in Xaman**
+#### How to find a Check in Xaman
 
 A Check that someone has sent you shows up in your **Events** list.
 
-1. Tap the **Events** button on the home screen.
+1. Tap **Events** in the bottom navigation bar.
 2. Tap the **Requests** tab.
 3. Find the Check. From there you can cash it or cancel it.
 
 If you see a red dot next to the **Events** button, a Check (or another item) is waiting in **Requests** for your attention.
 
-#### **How to cash a Check**
+#### How to cash a Check
 
 When you open the Check in the **Requests** tab, you cash it by confirming the amount. You have two options:
 
@@ -50,7 +50,7 @@ When you open the Check in the **Requests** tab, you cash it by confirming the a
 
 When you sign, the XRP Ledger tries to move the funds from the sender to you. If the sender has enough, the funds arrive and the Check is gone. If the sender does not have enough, the cash fails and the Check stays.
 
-#### **Why a cash can fail**
+#### Why a cash can fail
 
 A failed cash does not hurt you. The Check remains, and you can retry. Here are the common reasons a cash fails:
 
@@ -63,7 +63,7 @@ A failed cash does not hurt you. The Check remains, and you can retry. Here are 
 
 If the Check is for a token with no holders and no visible backing, it is often a scam token. No amount of trust line setup will make an empty token deliver real value. Read the safety note below before you act.
 
-#### **Cancelling a Check**
+#### Cancelling a Check
 
 A Check can be cancelled at any time. Cancelling removes the Check from the ledger without moving any money.
 
@@ -72,7 +72,7 @@ A Check can be cancelled at any time. Cancelling removes the Check from the ledg
 
 You can cancel a Check you have received from the same **Requests** tab where you would cash it. Cancelling is useful if a Check was sent to you by mistake, or if it is a scam Check you do not want to keep around.
 
-#### **A word on safety**
+#### A word on safety
 
 A Check is not money in your pocket until you cash it. Keep these points in mind:
 
@@ -81,7 +81,7 @@ A Check is not money in your pocket until you cash it. Keep these points in mind
 * **Check the token before you cash.** If the token has no holders, no issuer you recognize, or no backing, treat the Check with strong suspicion.
 * **When in doubt, ask.** Open a ticket with Xaman Support. We can look at the Check and the token on the ledger before you act.
 
-#### **Frequently Asked Questions**
+#### Frequently Asked Questions
 
 **Do I need a trust line to cash a Check?**
 
