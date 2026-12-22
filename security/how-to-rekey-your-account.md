@@ -32,7 +32,7 @@ If XRP Ledger Services already shows **Logout**, you are signed in. Check that t
 1. In your phone's web browser, go to [XRP Ledger Services](https://xrpl.services/).
 2. Tap **Sign in with Xaman**. Xaman opens a **Sign In** request.
 3. Under **Sign As**, select your main account, then use **Slide to accept**.
-4. Enter your passcode or use biometrics, then tap **Next**. XRP Ledger Services opens again.
+4. Enter your passcode or use biometrics if Xaman asks, then tap **Next**. XRP Ledger Services opens again.
 5. Check that your main account's r-address shows under **Logout**.
 
 <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FKxnPuxgc5HLhpH8QP7mz%2Frekey-sign-in-sign-as%402x.png?alt=media&#x26;token=2dde5415-1759-4385-a3a2-f00e44a58c27" alt="Xaman&#x27;s Sign In screen with Stargate selected under Sign As, above the Slide to accept button" width="453"><figcaption><p>The account under Sign As is the one that changes</p></figcaption></figure>
@@ -45,7 +45,7 @@ Xaman treats this transaction as security sensitive, so before it shows the deta
 2. Enter your second account's r-address. Check it character by character.
 3. Tap **Send Set Regular Key to Xaman**.
 4. Check the address under **Set RegularKey to**, then tap **Sign with Xaman**. Xaman opens.
-5. Enter your passcode or use biometrics. The **Review transaction** screen opens.
+5. Enter your passcode or use biometrics if Xaman asks. The **Review transaction** screen opens.
 6. Answer each safety question.
 7. Check that **Sign with** shows your main account, and **Regular Key** shows your second account.
 8. Use **Slide to accept**.
@@ -86,11 +86,11 @@ Yes, until you disable the master key. They can sign anything, replace your regu
 
 Yes, and that is why it matters who holds it. A regular key can sign any transaction for your account, so set it only to an account you control.
 
-Not sure whether rekeying is right for you? Tell us what you are trying to do, and we will help you decide.
-
 **Why does Xaman ask which account should sign?**
 
 Once your account has a regular key, two accounts can sign for it: your main account, with its account secret, and your regular key account. When both are in Xaman, it shows a **Signing** sheet and asks which one to use. Either works, so you can keep your main account selected and tap **Sign**. If your master key is turned off, Xaman uses your regular key account without asking.
+
+Not sure whether rekeying is right for you? Tell us what you are trying to do, and we will help you decide.
 
 
 
