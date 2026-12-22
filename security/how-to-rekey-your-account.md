@@ -66,7 +66,7 @@ If you think someone is already using your account secret, moving your funds to 
 
 The XRP Ledger allows only one regular key per account. Setting a new one replaces the old one straight away, and the old account can no longer sign. To remove a regular key, sign in and tap **Set Regular Key** as above, then tap **Delete Regular Key** instead of entering an address. Check and sign the request the same way. You can sign the removal with your main account or with the regular key account.
 
-The XRP Ledger also refuses to remove the regular key when it is the only way left to sign. That happens when the master key is disabled and no multi-signing setup is in place. Removing the key would lock you out for good, so turn the master key back on first, with [_How to enable the Master Key_](how-to-enable-the-master-key.md). These are rules of the XRP Ledger itself, not of Xaman, so they work the same way in every wallet.
+The XRP Ledger also refuses to remove the regular key when it is the only way left to sign. That happens when the master key is disabled and no multi-signing[^4] setup is in place. Removing the key would lock you out for good, so turn the master key back on first, by following [_Enabling your master key_](https://help.xaman.app/app/security/how-to-enable-the-master-key). These are rules of the XRP Ledger itself, not of Xaman, so they work the same way in every wallet.
 
 ### Frequently asked questions
 
@@ -88,12 +88,18 @@ Yes, and that is why it matters who holds it. A regular key can sign any transac
 
 Not sure whether rekeying is right for you? Tell us what you are trying to do, and we will help you decide.
 
+**Why does Xaman ask which account should sign?**
+
+Once your account has a regular key, two accounts can sign for it: your main account, with its account secret, and your regular key account. When both are in Xaman, it shows a **Signing** sheet and asks which one to use. Either works, so you can keep your main account selected and tap **Sign**. If your master key is turned off, Xaman uses your regular key account without asking.
+
+
+
 <p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
 ### See also
 
 * [Disabling your master key](how-to-disable-the-master-key.md)
-* [How to enable the Master Key](how-to-enable-the-master-key.md)
+* [Enabling your master key](how-to-enable-the-master-key.md)
 * [Account present on another device](all-about-security/account-present-on-another-device.md)
 * [I've been scammed](../scams-and-staying-safe/ive-been-scammed.md)
 * [Security in Xaman](security-in-xaman.md)
@@ -104,3 +110,5 @@ Not sure whether rekeying is right for you? Tell us what you are trying to do, a
 [^2]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
 
 [^3]: A tiny amount of XRP paid with every transaction. It is destroyed, not paid to anyone, which protects the network from spam.
+
+[^4]: A setup where several keys must sign together before a transaction goes through.
