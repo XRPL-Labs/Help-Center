@@ -34,8 +34,8 @@ If you cannot find the account secret for an account, [contact us](https://xaman
 5. Install every system update, until the phone runs the latest version of its operating system.
 6. Install Xaman before any other app.
 7. Create a new XRP Ledger account in Xaman, and write down its account secret.
-8. Add the account that was taken, with its account secret.
-9. Send what is left in it to your new account right away, since the thief has the same account secret.
+8. Add each account whose account secret was on your old phone, not only the one that was taken.
+9. Send what is left in each one to your new account right away, since the thief may have those secrets too.
 
 If you have never created an account in Xaman, [_How to create an XRP Ledger account_](../getting-started-with-xaman/what-is-xaman/how-to-create-an-xrpl-account.md) walks you through it. The XRP you send in step 9 activates your new account, as long as it covers the reserve[^2]. For steps to move tokens, an escrow, or anything else left behind, open [_I've been scammed_](ive-been-scammed.md) and go to its _Move anything that is left_ section.
 
