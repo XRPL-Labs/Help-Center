@@ -46,12 +46,7 @@ If XRP Ledger Services already shows **Logout**, you are signed in. Check that t
 6. Check that **Sign with** shows your main account, and **Clear Flag** shows **asfDisableMaster**.
 7. Use **Slide to accept**.
 
-> **\[IMAGE PLACEHOLDER]**
->
-> * **File:** enable-review-transaction-clear-flag@2x.png (width 456)
-> * **Description:** The Review transaction screen for turning the master key back on, from Sign with to Clear Flag, with Stargate signing. The standard arrow points right at asfDisableMaster
-> * **Caption:** Clear Flag shows asfDisableMaster when you turn it back on
-> * **Alt text:** The Review transaction screen with Stargate under Sign with and asfDisableMaster under Clear Flag
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2F0IaBALVJi8xNuiNvYqoV%2Fenable-review-transaction-clear-flag%402x.png?alt=media&#x26;token=703ed518-754e-4d51-94a3-6da57a08d20e" alt="The Review transaction screen with Stargate under Sign with and asfDisableMaster under Clear Flag" width="456"><figcaption><p>Clear Flag shows asfDisableMaster when you turn it back on</p></figcaption></figure>
 
 ### Check that it worked
 
@@ -59,13 +54,13 @@ Xaman's **Accounts** screen cannot tell you, since your main account reads **Ful
 
 ### Your regular key keeps working
 
-Turning the master key back on does not remove your regular key. From now on, either key can sign anything for your main account, so whoever holds either one has full control of it. When you sign for your main account, Xaman may ask which of the two accounts should sign. If you no longer need the regular key, you can remove it by opening [_Rekeying your XRP Ledger account_](https://help.xaman.app/app/security/how-to-rekey-your-account) and going to its _Change or remove a regular key_ section.
+Turning the master key back on does not remove your regular key. From now on, either key can sign anything for your main account, so whoever holds either one has full control of it. When you sign for your main account, Xaman may ask which of the two accounts should sign. If you no longer need the regular key, you can remove it by opening [_Rekeying your XRP Ledger account_](how-to-rekey-your-account.md) and going to its _Change or remove a regular key_ section.
 
 ### If your account secret has leaked
 
 Turning the master key back on gives your account secret its power back, wherever a copy of it is. Anyone else who has that secret can sign anything for your account the moment the master key works again. They could send your funds away, set a regular key of their own, and turn the master key off to lock you out. A transaction they sign cannot be reversed, by Xaman or by the XRP Ledger.
 
-If your secret may have leaked, keep the master key off, or move your funds to a new account that only you control. You can compare both options in [_Account present on another device_](https://help.xaman.app/app/security/all-about-security/account-present-on-another-device). Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. We only offer support through the Xaman Support xApp, never through social media.
+If your secret may have leaked, keep the master key off, or move your funds to a new account that only you control. You can compare both options in [_Account present on another device_](all-about-security/account-present-on-another-device.md). Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. We only offer support through the Xaman Support xApp, never through social media.
 
 ### Frequently asked questions
 
@@ -91,11 +86,11 @@ Still unsure whether to turn your master key back on? Tell us why you turned it 
 
 ### See also
 
-* [Disabling your master key](https://help.xaman.app/app/security/how-to-disable-the-master-key)
-* [Rekeying your XRP Ledger account](https://help.xaman.app/app/security/how-to-rekey-your-account)
-* [Account present on another device](https://help.xaman.app/app/security/all-about-security/account-present-on-another-device)
-* [How to Test or Verify your Account Secret](https://help.xaman.app/app/security/how-to-test-your-account-secret)
-* [Security in Xaman](https://help.xaman.app/app/security/security-in-xaman)
+* [Disabling your master key](how-to-disable-the-master-key.md)
+* [Rekeying your XRP Ledger account](how-to-rekey-your-account.md)
+* [Account present on another device](all-about-security/account-present-on-another-device.md)
+* [How to Test or Verify your Account Secret](how-to-test-your-account-secret.md)
+* [Security in Xaman](security-in-xaman.md)
 
 [^1]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
 
