@@ -23,20 +23,34 @@ A regular key can sign anything for your account, including sending all of your 
 
 Xaman has no button for this on purpose. A regular key gives full control of an account, and scammers often try to talk people into setting one. To set a regular key, you use XRP Ledger Services, the site Xaman has pointed people to for years, made by an independent XRP Ledger developer. It prepares the transaction and sends it to Xaman, where you check it and sign.
 
-Xaman treats it as security sensitive, so before it shows the details, it asks a few questions about how you came to be signing. If someone else is walking you through this, stop and close the request. These steps use your phone, with XRP Ledger Services open in your phone's web browser.
+You sign in to XRP Ledger Services first, so it knows which account the regular key is for. If you skip that, the site asks you to sign in when you send the request, and you then have to send it a second time. These steps use your phone, with XRP Ledger Services open in your phone's web browser.
 
-These steps use your phone, with XRP Ledger Services open in your phone's web browser.
+#### Sign in to XRP Ledger Services
 
-1. In Xaman, switch to your main account on the **Home** screen.
-2. In your phone's web browser, go to [XRP Ledger Services](https://xrpl.services/).
-3. Open **Set Regular Key**.
-4. In **XRPL address which will be able to sign transactions**, enter your second account's r-address. Check it character by character.
-5. Tap **Send Set Regular Key to Xaman**.
-6. Check the address under **Set RegularKey to**, then tap **Confirm**. Xaman opens.
-7. Enter your passcode or use biometrics. The **Review transaction** screen opens.
-8. Answer each safety question.
-9. Check that **Sign with** shows your main account, and **Regular Key** shows your second account's r-address.
-10. Use **Slide to accept**.
+If XRP Ledger Services already shows **Logout**, you are signed in. Check that the r-address under it is your main account's, and if it is not, tap **Logout** and sign in again.
+
+1. In your phone's web browser, go to [XRP Ledger Services](https://xrpl.services/).
+2. Tap **Sign in with Xaman**. Xaman opens a **Sign In** request.
+3. Under **Sign As**, select your main account, then use **Slide to accept**.
+4. Enter your passcode or use biometrics, then tap **Next**. XRP Ledger Services opens again.
+5. Check that your main account's r-address shows under **Logout**.
+
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FKxnPuxgc5HLhpH8QP7mz%2Frekey-sign-in-sign-as%402x.png?alt=media&#x26;token=2dde5415-1759-4385-a3a2-f00e44a58c27" alt="Xaman&#x27;s Sign In screen with Stargate selected under Sign As, above the Slide to accept button" width="453"><figcaption><p>The account under Sign As is the one that changes</p></figcaption></figure>
+
+#### Send and sign the regular key
+
+Xaman treats this transaction as security sensitive, so before it shows the details, it asks a few questions about how you came to be signing. If someone else is walking you through this, stop and close the request.
+
+1. Tap **Set Regular Key** to open it.
+2. Enter your second account's r-address. Check it character by character.
+3. Tap **Send Set Regular Key to Xaman**.
+4. Check the address under **Set RegularKey to**, then tap **Sign with Xaman**. Xaman opens.
+5. Enter your passcode or use biometrics. The **Review transaction** screen opens.
+6. Answer each safety question.
+7. Check that **Sign with** shows your main account, and **Regular Key** shows your second account.
+8. Use **Slide to accept**.
+
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FjrzSDjSjXjWk12AYXY4f%2Frekey-review-transaction-regular-key%402x.png?alt=media&#x26;token=821143c3-bc5e-493c-be9b-8fb04f431d6d" alt="The Review transaction screen with Stargate under Sign with and Atlantis under Regular Key" width="457"><figcaption><p>Your second account should appear under Regular Key</p></figcaption></figure>
 
 ### Check that it worked
 
@@ -50,7 +64,7 @@ If you think someone is already using your account secret, moving your funds to 
 
 ### Change or remove a regular key
 
-The XRP Ledger allows only one regular key per account. Setting a new one replaces the old one straight away, and the old account can no longer sign. To remove a regular key, follow the first three steps, then tap **Delete Regular Key** instead of entering an address. Confirm and sign the request the same way. You can sign the removal with your main account or with the regular key account.
+The XRP Ledger allows only one regular key per account. Setting a new one replaces the old one straight away, and the old account can no longer sign. To remove a regular key, sign in and tap **Set Regular Key** as above, then tap **Delete Regular Key** instead of entering an address. Check and sign the request the same way. You can sign the removal with your main account or with the regular key account.
 
 The XRP Ledger also refuses to remove the regular key when it is the only way left to sign. That happens when the master key is disabled and no multi-signing setup is in place. Removing the key would lock you out for good, so turn the master key back on first, with [_How to enable the Master Key_](how-to-enable-the-master-key.md). These are rules of the XRP Ledger itself, not of Xaman, so they work the same way in every wallet.
 
