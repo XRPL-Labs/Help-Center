@@ -10,7 +10,7 @@ This article covers why, and what you can do today so you never depend on any on
 
 ### Your funds live on the XRP Ledger
 
-The XRP Ledger is run by computers all over the world, called validators[^4] and full history nodes, operated by many different people and organizations. No single company owns it, and XRPL Labs is one of many builders on it. Your account and everything in it exist on the XRP Ledger itself, so they last as long as the network does, whatever happens to any app. To see how the network keeps running, read [_Xaman & natural disasters_](../../security/all-about-security/xaman-and-natural-disasters.md)_._
+The XRP Ledger is run by computers all over the world, called validators[^4] and full history nodes, operated by many different people and organizations. No single company owns it, and XRPL Labs is one of many builders on it. Your account and everything in it exist on the XRP Ledger itself, so they last as long as the network does, whatever happens to any app. To see how the network keeps running, read [_Xaman & natural disasters_](../../security/all-about-security/xaman-and-natural-disasters.md).
 
 ### Xaman works without us
 
@@ -23,7 +23,7 @@ The app would stop receiving updates from us. Xaman's code is public, though, so
 Your account secret is the key to your account. Whichever app you use, it is what controls your funds, and it lets you open your account in another wallet if you ever stop using Xaman. XRPL Labs never has a copy of it, so we cannot recover a lost account secret for you. Looking after it is what keeps you independent of any app:
 
 * **Write it down** and store it offline, somewhere only you can reach.
-* **Check that you have it.** You can test your account secret in Xaman to make sure it is correct, as [_How to test your Account Secret_](../../security/how-to-test-your-account-secret.md) explains. If you cannot find it, deal with it now, while you can still use Xaman. [_I've lost my account secret!_](../../security/ive-lost-my-account-secret.md) walks you through what to do.
+* **Check that you have it.** You can test your account secret in Xaman to make sure it is correct, as [_How to Test or Verify your Account Secret_](../../security/how-to-test-your-account-secret.md) explains. If you cannot find it, deal with it now, while you can still use Xaman, and follow [_I've lost my account secret_](../../security/ive-lost-my-account-secret.md).
 
 {% hint style="danger" %}
 Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. We do not offer support through social media, so contact us only through the Xaman Support xApp.
@@ -46,7 +46,7 @@ Any wallet, website, or device you enter your account secret into could expose i
 
 Your cards do not depend on Xaman either. [Xaman cards](#user-content-fn-9)[^9] are made by Tangem, and a card set up in Xaman also works in the Tangem app, from the App Store or Google Play. If you ever cannot use Xaman, you can reach the account on each card there. There is no account secret to write down for a card, since the secret never leaves its chip, so the cards themselves are your fallback.
 
-Since the cards are your fallback, where you keep them matters. Store your Primary card and Backup card in different places, so one fire, flood, or break-in cannot take both. [_Best security practices for the Xaman cards_](../../xaman-cards/best-security-practices-using-a-xaman-card.md) has more ways to protect your cards from loss and theft.
+Since the cards are your fallback, where you keep them matters. Store your Primary card and Backup card in different places, so one fire, flood, or break-in cannot take both. For more ways to protect your cards from loss and theft, read [_Best security practices for the Xaman cards_](../../xaman-cards/best-security-practices-using-a-xaman-card.md).
 
 ### Where to get help
 
