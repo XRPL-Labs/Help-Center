@@ -23,7 +23,7 @@ Check that you have both of these in place:
 
 <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FTD2hudDtPQn90xKjTjnD%2Freceive-account-info-copy%402x.png?alt=media&#x26;token=2670bc72-0448-4593-a1f1-5e17854b0729" alt="The Account info screen showing the Stargate account&#x27;s r-address, with Share and Copy buttons" width="375"><figcaption><p>Copy your r-address to paste it into the exchange</p></figcaption></figure>
 
-If the sender's app can scan a QR code, you can show them the QR code on the same screen instead.
+If the sender's app can scan a QR code, you can show them the QR code under **Or share your account as QR:** instead.
 
 ### Send the XRP from the exchange or wallet
 
