@@ -1,67 +1,75 @@
 ---
-description: Which tokens does Xaman support?
+description: Which tokens Xaman can hold, and why it does not support other blockchains
 ---
 
 # Supported tokens
 
-Xaman (formerly known as Xumm) supports both the XRP Ledger and the Xahau blockchain. Any token issued on either network is supported by Xaman.
+Xaman works with two networks: the XRP Ledger (XRPL) and Xahau. It holds XRP on the XRP Ledger and XAH on Xahau, and any token issued on either network, once you add it to your account. Tokens and coins that live on other blockchains, such as Bitcoin or Ethereum, cannot be held in Xaman. This article explains the difference, which often catches people out, and what to do if you are not sure where a token lives.
 
-### **Why doesn’t Xaman support other blockchains?**
+### Tokens issued on the XRP Ledger and Xahau
 
-The XRPL protocol is our passion and our specialty and while there are other blockchain technologies that might show promise or potential, we are committed to developing the XRPL ecosystem. Splitting our focus between various blockchains or becoming a “jack of all trades” wallet is just not in line with our desire to support the XRPL community.
+Anyone can issue a token on the XRP Ledger or Xahau, from stablecoins such as RLUSD and USDC to community projects. To hold one in Xaman, you add it to your account, which creates a [Trust Line](#user-content-fn-1)[^1] to its issuer[^2]. A token's value depends entirely on the issuer that stands behind it.
 
-### **Do you plan to support other blockchains?**
+Xaman can hold any of these tokens, but holding one is not the same as recommending it. We are not affiliated with any token on the XRP Ledger or Xahau, and we do not endorse any of them. Before you add a token, check who issued it and what backs it, as [_Token vetting and the token warning_](token-vetting-and-the-token-warning.md) explains.
 
-No. Our focus is the XRP Ledger and the Xahau network.
+### Tokens named after other blockchains' coins
 
-### **… But I see BTC, ETH, SGB, FLR, etc. tokens on the XRPL. How does that make sense if you don't support those networks?**
+You may see tokens such as BTC, ETH, SGB, or FLR on the XRP Ledger. These are issued tokens, created on the XRP Ledger to represent an asset from another blockchain, usually by a company that holds the real coins on your behalf. They are not the native coins themselves.
 
-Those tokens are all issued currencies. They were created on the XRPL/Xahau network to represent specific assets. Anyone can create a token on the XRP Ledger. (Xaman actually contains an xApp called [_**Token Creator**_](https://xumm.app/detect/xapp:nixer.tokencreate) to walk you through the process of doing this.)
+This means you cannot send BTC issued on the XRP Ledger to the Bitcoin network, or ETH issued on the XRP Ledger to an Ethereum wallet. The networks are separate and cannot talk to each other. To turn such a token into the real coin, you go through its issuer, usually by depositing it with them and withdrawing on the other blockchain. To see how this works with one well-known issuer, read [_GateHub's issued tokens_](gatehubs-issued-tokens.md).
 
-The BTC/ETH/SGB/FLR tokens that were issued on the XRPL are not the same as the native BTC/ETH/SGB/FLR tokens on their respective blockchains.
+### Coins from other blockchains
 
-For example, you can not send BTC issued on the XRPL directly to the Bitcoin network because the Bitcoin network and the XRP Ledger are separate and incompatible networks.
+Coins that are native to another blockchain cannot be sent to your XRP Ledger or Xahau account. Here are some that people ask about most:
 
-People/companies issue tokens on XRPL to enjoy all the benefits of the XRPL but who don't want the limitations or issues associated with other blockchains.
+* **ETH**, native to Ethereum
+* **XLM**, native to Stellar
+* **SGB**, native to Songbird
+* **XDC**, native to XDC Network (formerly XinFin)
+* **BTC**, native to Bitcoin
 
-If your are interested in learning more about this, check out this article:
+{% hint style="warning" %}
+A coin sent from another blockchain never arrives in your Xaman account. Many exchanges reject an r-address for these coins, but if a transfer does go through, the coins may be lost for good. Always send XRP Ledger assets to your r-address, and nothing else.
+{% endhint %}
 
-* [How do Gatehub’s issued tokens work](https://support.xumm.app/hc/en-us/articles/4619198806802)
+### Why Xaman does not support other blockchains
 
-### **So can I send ETH coins directly to the XRPL?**
+The XRP Ledger is what we know best and care about most. Rather than spreading ourselves across many blockchains and doing none of them well, we focus on the XRP Ledger and Xahau, and on the people who use them. We have no plans to add other blockchains.
 
-No. ETH is the native token on the Ethereum blockchain. The Ethereum blockchain and the XRPL are separate and incompatible networks.
+### Finding a token
 
-### **What about XLM?**
+No complete, official list of tokens on the XRP Ledger exists, since anyone can issue one at any time. You can search for most of them on the [XRP Ledger Services token list](https://xrpl.services/tokens), made by an independent XRP Ledger developer. A token showing up there, or anywhere else, does not mean it is safe, so always check its issuer before you add it.
 
-No. XLM is the native token on the Stellar blockchain. The Stellar blockchain and the XRPL are separate and incompatible networks.
+### Frequently asked questions
 
-### Can I send XRP using my Lobstr wallet to my XRPL account managed by Xaman?
+**Can I send XRP from my Lobstr wallet to my Xaman account?**
 
-No. Tokens on the Stellar network can not be directly sent to an XRP Ledger account. As well, Xaman does not support the Stellar network. It only supports the XRP Ledger and Xahau networks.
+No. Lobstr is a wallet for the Stellar network, so anything called XRP there is a token issued on Stellar, not real XRP. Stellar and the XRP Ledger are separate networks, so it cannot be sent to your XRP Ledger account. To move value between them, you need an exchange that supports both.
 
-### **SGB?**
+**Is USDT on the XRP Ledger?**
 
-No. SGB is the native token on the Songbird blockchain. The Songbird blockchain and the XRPL are separate and incompatible networks.
+As of December 2026, Tether has not issued USDT on the XRP Ledger or Xahau. Two well-known dollar stablecoins are on the XRP Ledger: RLUSD, issued by Ripple, and USDC, issued by Circle. You can add either one to your account, as [_How to create a RLUSD Trust Line_](how-to-create-a-rlusd-trust-line.md) and [_How to create a USDC Trust Line_](how-to-create-a-usdc-trust-line.md) explain.
 
-### **How about XDC?**
+**Which tokens is Xaman affiliated with, or does it endorse?**
 
-No. XDC is the native token on the XinFin blockchain. The XinFin blockchain and the XRPL are separate and incompatible networks.
+None. Xaman is not affiliated with any token on the XRP Ledger or Xahau, and we do not endorse any of them. If someone tells you a token is approved or backed by Xaman, they are not telling the truth.
 
-### **.and USDT?**
+**Will Xaman ever support other blockchains?**
 
-No. USDT (aka Tether) has been issued on fourteen protocols and blockchains, but not on the XRP Ledger or Xahau yet. They might decide to issue on the XRPL/Xahau, but as of November 2024, there are no reports of this .
+No. We have no plans to support other blockchains. Our focus stays on the XRP Ledger and Xahau.
 
-### **Where can I see a list of the tokens that you support?**
+Not sure whether a token can live in your Xaman account? Tell us which token and where you hold it now, and we will help.
 
-There is not a definitive and updated list of tokens on the XRP Ledger, but you can do a search for most of them here:
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
-{% embed url="https://xrpl.services/tokens" %}
-XRPL Services Tokens page
-{% endembed %}
+### See also
 
-<figure><img src="../.gitbook/assets/XRPL Servceis - Search Bar.png" alt=""><figcaption><p>Search function on XRPL Services</p></figcaption></figure>
+* [How issued tokens work on the XRP Ledger](how-issued-tokens-work-on-the-xrp-ledger.md)
+* [Token vetting and the token warning](token-vetting-and-the-token-warning.md)
+* [Trust lines on the XRP Ledger](trust-lines-on-the-xrp-ledger.md)
+* [GateHub's issued tokens](gatehubs-issued-tokens.md)
+* [Understanding the XAH token on the XRP Ledger](../xahau/understanding-the-xah-token-on-the-xrp-ledger.md)
 
-### **Which XRPL tokens are you affiliated with and which ones do you endorse?**
+[^1]: Your account's permission to hold a specific token from a specific issuer. Each one adds to your reserve while it exists.
 
-_Xaman is **not** affiliated with any token on the XRPL or the Xahau network and we **do not** endorse any of them._
+[^2]: The account that created a token, and that stands behind its value.
