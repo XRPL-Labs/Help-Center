@@ -14,7 +14,7 @@ You cannot find the place where you wrote down your account secret. You may stil
 
 Your account secret is the only key to your account, and it comes in one of these forms:
 
-* **Secret Numbers:** eight rows of six digits, labeled A to H, if you created the account in Xaman.&#x20;
+* **Secret Numbers:** eight rows of six digits, labeled A to H, if you created the account in Xaman.
 * **Family Seed:** a code that starts with the letter "s".
 * **Mnemonic:** a list of 12, 16, or 24 words.
 * **Xaman card:** the account secret is created inside the card's chip and never leaves it, so there are no numbers or words to write down.
@@ -36,7 +36,7 @@ If your account still has **Full access** in Xaman, on this phone or any other d
 5. On the new account, add a [trust line](#user-content-fn-3)[^3] for each token you hold.
 6. Send your tokens, then the rest of your XRP, to the new account.
 
-Your funds have moved once they show in the new account. NFTs move with a transfer through the marketplace or app you use for them. Once the old account is empty, you can delete it to get back most of its reserve, with _How to delete an XRPL account_.
+Your funds have moved once they show in the new account. NFTs move with a transfer through the marketplace or app you use for them. Once the old account is empty, you can delete it to get back most of its reserve, as [_How to delete an XRPL account_](../your-accounts/importing-your-account/how-to-delete-an-xrpl-account.md) explains.
 
 #### If your account is on a Xaman card
 
@@ -44,7 +44,7 @@ The card is the key, so there are no Secret Numbers to lose. If you still have t
 
 #### If your account has a regular key
 
-If you once set a [regular key](#user-content-fn-4)[^4], the account it belongs to can still sign for your account. Add your account to Xaman in **Read only** mode, using its r-address[^5], and sign with the regular key account when Xaman asks. Then move your funds to a new account, as described above. _How to Rekey an XRP Ledger (XRPL) Account_ explains how regular keys work.
+If you once set a [regular key](#user-content-fn-4)[^4], the account it belongs to can still sign for your account. Add your account to Xaman in **Read only** mode, using its r-address[^5], and sign with the regular key account when Xaman asks. Then move your funds to a new account, as described above. To learn how regular keys work, read [_Rekeying your XRP Ledger account_](how-to-rekey-your-account.md).
 
 #### If someone else has a copy
 
@@ -66,9 +66,7 @@ Look again wherever you might have stored it, such as a notebook, a safe, or an 
 People will offer to recover your account secret for a fee. Nobody can do that, from your r-address or anything else, and they will take your money or your remaining funds. Do not pay them, do not download anything they send, and never share an account secret.
 {% endhint %}
 
-If you are unsure which option fits, we are happy to help you work it out. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
-
-
+If you are unsure which option fits, we are happy to help you work it out.&#x20;
 
 ### Frequently asked questions
 
@@ -88,7 +86,7 @@ A bank or an exchange holds your money for you, in an account it created and con
 
 Picture a building with about 340 undecillion apartments, one for every possible account secret, each with its own lock. Every secret is a key that opens exactly one apartment, and Xaman goes straight to the one your key opens. If that apartment is empty, the key belongs to a different account than the one you are looking for, however sure you are of it. A single mistyped character, a word from the wrong list, or a secret from another account all lead to a different, empty account.
 
-Not sure which option fits your situation? Tell us what happened, and we will help you work it out.
+Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
 
 <p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
