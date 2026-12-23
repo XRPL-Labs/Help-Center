@@ -19,7 +19,7 @@ Your account secret is the only key to your account, and it comes in one of thes
 * **Mnemonic:** a list of 12, 16, or 24 words.
 * **Xaman card:** the secret is created on the card's chip and never leaves it, so there is nothing to write down. The card itself is the key.
 
-The XRP Ledger has no administrator and no back door, so nobody can look up or reset an account secret. Xaman is a self-custody[^1] wallet, which means only you ever held the secret, and we cannot recover it, freeze the account, or reverse a transaction. Xaman also never shows a secret again after setup, so that a thief who takes your phone cannot read it. [_Can I view/export my account secret?_](can-i-view-export-my-account-secret.md) explains that choice.
+The XRP Ledger has no administrator and no back door, so nobody can look up or reset an account secret. Xaman is a self-custody[^1] wallet, which means only you ever held the secret, and we cannot recover it, freeze the account, or reverse a transaction. Xaman also never shows a secret again after setup, so that a thief who takes your phone cannot read it. [_Can I view or export my account secret?_](can-i-view-export-my-account-secret.md) explains that choice.
 
 ### What you can do
 
@@ -90,7 +90,7 @@ Picture a building with about 340 undecillion apartments, one for every possible
 
 ### See also
 
-* [Can I view/export my account secret?](can-i-view-export-my-account-secret.md)
+* [_Can I view or export my account secret?_](can-i-view-export-my-account-secret.md)
 * [How to Test or Verify your Account Secret](how-to-test-your-account-secret.md)
 * [Lost or damaged cards](../xaman-cards/lost-or-damaged-cards.md)
 * [Rekeying your XRP Ledger account](how-to-rekey-your-account.md)
