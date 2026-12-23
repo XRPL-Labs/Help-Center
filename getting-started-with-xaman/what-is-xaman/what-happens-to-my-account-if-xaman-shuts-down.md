@@ -10,7 +10,7 @@ This article covers why, and what you can do today so you never depend on any on
 
 ### Your funds live on the XRP Ledger
 
-The XRP Ledger is run by computers all over the world, called validators[^4] and full history nodes, operated by many different people and organizations. No single company owns it, and XRPL Labs is one of many builders on it. Your account and everything in it exist on the XRP Ledger itself, so they last as long as the network does, whatever happens to any app. [_Xaman & natural disasters_](../../security/all-about-security/xaman-and-natural-disasters.md) explains how the network keeps running.
+The XRP Ledger is run by computers all over the world, called validators[^4] and full history nodes, operated by many different people and organizations. No single company owns it, and XRPL Labs is one of many builders on it. Your account and everything in it exist on the XRP Ledger itself, so they last as long as the network does, whatever happens to any app. To see how the network keeps running, read [_Xaman & natural disasters_](../../security/all-about-security/xaman-and-natural-disasters.md)_._
 
 ### Xaman works without us
 
@@ -33,8 +33,8 @@ Our support team will never ask for your account secret. Anyone who asks for it 
 
 If you ever want or need to use another wallet, what you enter depends on your account secret's format: a [Family Seed](#user-content-fn-6)[^6], a Mnemonic[^7], or Xaman's own [Secret Numbers](#user-content-fn-8)[^8].
 
-* **A Family Seed or a Mnemonic: enter it as it is.** Most XRP Ledger wallets accept both formats directly.
-* **Secret Numbers: convert them first.** Not every wallet reads Secret Numbers, so convert them to a Family Seed, which most XRP Ledger wallets accept. [_Moving your XRPL account to another wallet_](../../your-accounts/importing-your-account/moving-your-xrpl-account-to-another-wallet.md) explains how.
+* **A Family Seed or a Mnemonic: enter it as it is.** The Family Seed is the XRP Ledger's own format, and a Mnemonic is a list of words that many blockchains use. Either one works only in a wallet that supports the XRP Ledger, so check that the wallet does before you rely on it.
+* **Secret Numbers: convert them first.** Not every wallet reads Secret Numbers, so convert them to a Family Seed and use a wallet that supports the XRP Ledger and the Family Seed format. To learn how, read [_Moving your XRPL account to another wallet_](../../your-accounts/importing-your-account/moving-your-xrpl-account-to-another-wallet.md).
 
 Secret Numbers are an open, proposed standard, and the code that reads and converts them is public. Converting them never depends on Xaman, even if the app were gone.
 
@@ -57,7 +57,7 @@ If you have questions about keeping access to your account, we are glad to help.
 ### See also
 
 * [Understanding self-custody](understanding-self-custody.md)
-* [Self-Custody 101: Staying Safe with Xaman](self-custody-101-staying-safe-with-xaman.md)
+* [Self-custody 101: staying safe with Xaman](self-custody-101-staying-safe-with-xaman.md)
 * [Moving your XRPL account to another wallet](../../your-accounts/importing-your-account/moving-your-xrpl-account-to-another-wallet.md)
 * [Xaman & natural disasters](../../security/all-about-security/xaman-and-natural-disasters.md)
 * [Best security practices for the Xaman cards](../../xaman-cards/best-security-practices-using-a-xaman-card.md)
