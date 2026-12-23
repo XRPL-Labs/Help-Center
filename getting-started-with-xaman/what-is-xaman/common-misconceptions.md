@@ -1,27 +1,57 @@
+---
+description: What people often get wrong about Xaman, and how it really works
+---
+
 # Common misconceptions
 
-When it comes to platforms as powerful as Xaman (formerly Xumm), it is normal for misinformation to circulate around some of its features and capabilities. Let's see if we can clear some of this up...
+A wallet that handles real assets attracts a lot of rumours, and Xaman is no exception. Some of them come from how other apps work, and some are simply old information that never got corrected. This article takes the ones we hear most and sets each one straight. Each heading says what is actually true, so you can skim it and still come away with the right picture.
 
-### Xaman stores your XRP&#x20;
+### Your XRP is on the XRP Ledger, not in Xaman
 
-The native currency on the XRP Ledger is called XRP. XRP exists on the XRPL and can not be moved off of the XRPL so technically, XRP is always "stored" on the XRP Ledger. What Xaman actually stores is the private key to access your XRP Ledger account.&#x20;
+XRP lives in your account on the XRP Ledger (XRPL), and it never leaves the XRP Ledger. What Xaman keeps on your phone is your [account secret](#user-content-fn-1)[^1], the key that lets you sign transactions for that account. If your phone breaks, your XRP is still safe on the XRP Ledger, as long as you have your account secret. To learn more, read [_Where are your funds stored?_](where-are-your-funds-stored.md).
 
-### Xaman has access to your funds
+### Xaman cannot reach your funds
 
-Once you enter your private key into Xaman, it is immediately encrypted and placed into an area secure location we call, "The Vault". There is no way for us to access the Vault remotely.
+When you add an account, Xaman encrypts its account secret and stores it on your phone, protected by your passcode[^2]. We cannot see it, use it, or reach it from anywhere else. That also means we cannot recover it for you, so keep your own backup of it somewhere safe and offline.
 
-### Xaman is a custodial wallet
+### Xaman is a self-custody wallet
 
-A custodial wallet is basically a customer account in a crypto exchange's company database. It is not an XRP Ledger account. Xaman is a self-custodial wallet. It stores the private key to access your XRP Ledger account.&#x20;
+With a custodial wallet, such as an account at an exchange, a company holds the keys to your funds and you have a balance in its records. With Xaman, you hold the keys yourself, and your account exists on the XRP Ledger in your own name. Only you can sign for it. To see the difference in more detail, read [_Understanding self-custody_](understanding-self-custody.md).
 
-### You can't buy XRP using Xaman - You certainly can!
+### You can buy XRP in Xaman
 
-This is false. We have partnered with several exchanges who would be happy to sell you XRP. Simply select [**this link**](https://xumm.app/detect/xapp:xumm.buysellxrp) and you can explore the many options we offer.
+Xaman works with several payment partners, so you can buy XRP without leaving the app. Each partner has its own prices, payment methods, and countries it serves, and you complete the purchase with them. To see the partners and how buying works, read [_Buying XRP_](../../getting-xrp-into-xaman/buying-xrp/).
 
-### Xaman is not as safe as a cold wallet
+### How Xaman compares with a cold wallet
 
-There are many attack vectors for both cold and hot wallets and both types have their uses, their strengths and their **potential** weaknesses. Xaman was designed and coded by one of the strongest coding teams in the entire blockchain space and has been audited by one of the most advanced security audit firms in the world.  We would argue that there is no safer wallet on the planet, either hot or cold, than Xaman.  &#x20;
+A cold wallet is a device that keeps your account secret offline, away from the internet. Xaman keeps it encrypted on your phone, and Xaman's code has been audited by an independent security firm, as [_Has Xaman been audited?_](../../security/all-about-security/has-xaman-been-audited.md) explains. If you want your account secret off your phone altogether, Xaman cards keep it on a chip that never shares it. With any wallet, the biggest risk is someone tricking you into sharing your secret or signing something harmful, and no device can protect you from that.
 
-### Xaman offers staking
+### Xaman does not offer staking
 
-No, the XRP Ledger is not a Proof of Stake network so there is no way to offer staking natively on the XRPL. Furthermore, there is no need to stake coins since the validation process is a cooperative based system, not a competitive based system.&#x20;
+The XRP Ledger does not use staking to run the network, so there is no staking for XRP on the XRP Ledger, and Xaman does not run a staking program. You can still earn yield on XRP with the Flare XRPFi Yield xApp, which moves your XRP to the Flare network, where a vault earns yield with it. That is not staking, and it comes with fees and risks of its own. To compare your options, read [_Staking and earning yield with Xaman_](../../earning-yield-with-flare/does-xaman-offer-staking.md).
+
+### Frequently asked questions
+
+**Can Xaman reverse a transaction?**
+
+No. Once the XRP Ledger confirms a transaction, no one can reverse it, including us. That is why checking the details before you sign matters so much. To learn more, read [_Can Xaman reverse, freeze or undo a transaction?_](../../sending-receiving-and-cashing-out/can-xaman-reverse-freeze-or-undo-a-transaction.md).
+
+**Is Xaman owned by Ripple?**
+
+No. Xaman is developed by XRPL Labs, which is independent of Ripple. To learn how the two companies relate, read [_Xaman and Ripple_](../../about-xaman/is-xaman-owned-by-ripple.md).
+
+Heard something else about Xaman and not sure whether it is true? Tell us what you heard, and we will set it straight.
+
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
+
+### See also
+
+* [What is Xaman?](./)
+* [Understanding self-custody](understanding-self-custody.md)
+* [Where are your funds stored?](where-are-your-funds-stored.md)
+* [Xaman cards](../../xaman-cards/xaman-tangem-cards.md)
+* [Staking and earning yield with Xaman](../../earning-yield-with-flare/does-xaman-offer-staking.md)
+
+[^1]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
+
+[^2]: The six-digit code that unlocks Xaman and approves transactions on your phone. It is not your account secret.
