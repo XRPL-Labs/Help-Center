@@ -72,4 +72,4 @@ Not sure whether a token can live in your Xaman account? Tell us which token and
 
 [^1]: Your account's permission to hold a specific token from a specific issuer. Each one adds to your reserve while it exists.
 
-[^2]: The account that created a token, and that stands behind its value.
+[^2]: The account that creates a token. Anyone can be an issuer, and any issuer can give a token any name.
