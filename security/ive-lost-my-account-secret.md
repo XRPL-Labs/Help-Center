@@ -66,8 +66,6 @@ Look again wherever you might have stored it, such as a notebook, a safe, or an 
 People will offer to recover your account secret for a fee. Nobody can do that, from your r-address or anything else, and they will take your money or your remaining funds. Do not pay them, do not download anything they send, and never share an account secret.
 {% endhint %}
 
-If you are unsure which option fits, we are happy to help you work it out.&#x20;
-
 ### Frequently asked questions
 
 **Can Xaman show me my account secret?**
@@ -87,6 +85,8 @@ A bank or an exchange holds your money for you, in an account it created and con
 Picture a building with about 340 undecillion apartments, one for every possible account secret, each with its own lock. Every secret is a key that opens exactly one apartment, and Xaman goes straight to the one your key opens. If that apartment is empty, the key belongs to a different account than the one you are looking for, however sure you are of it. A single mistyped character, a word from the wrong list, or a secret from another account all lead to a different, empty account.
 
 Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
+
+Not sure which option fits your situation? Tell us what happened, and we will help you work it out.
 
 <p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
