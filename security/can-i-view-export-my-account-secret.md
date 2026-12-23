@@ -1,61 +1,89 @@
-# Can I view/export my account secret?
+---
+description: Why Xaman does not show your account secret again, and what to do instead
+---
 
-### Overview
+# Can I view or export my account secret?
 
-On the XRP Ledger, a private key is called an **account secret**.
+Once your account secret is safely on paper, Xaman does not show it again, and it has no way to display or export it. Keeping the secret off the screen keeps it out of reach of anyone who gets hold of your phone, and of any harmful app on it. The one exception is a new account set up with fast onboarding, which shows its Secret Numbers until you back them up.
 
-An account secret comes in three main forms:
+Your account secret is the key to your account on the [XRP Ledger (XRPL)](#user-content-fn-1)[^1]. This article explains the forms it comes in, why Xaman keeps it off the screen, and what to do if you need it. If you have lost yours, [_I've lost my account secret_](ive-lost-my-account-secret.md) walks you through your options.
 
-#### _Secret Numbers_
+### The forms of an account secret
 
-If your XRP Ledger account was created using Xumm, you would have received a set of secret numbers. (8 rows, A-H, each with 6 digits)
+An account secret comes in one of these forms, depending on how the account was created:
 
-<figure><img src="../.gitbook/assets/Secret numbers - 7.png" alt=""><figcaption></figcaption></figure>
+* **Secret Numbers.** Eight rows of six digits, labeled A to H, which you write down when you create an account in Xaman.
+* **Family Seed.** A code that starts with the letter "s", in a format made for the XRP Ledger. Only wallets that support the XRP Ledger and the Family Seed format can use it, so check before you rely on one.
+* **Mnemonic.** A list of 12, 16, or 24 words, sometimes called a recovery phrase. Many blockchains use word lists like this, but a wallet still has to support the XRP Ledger to open your account from them.
+* **Xaman card.** The account secret is created inside the card's chip and never leaves it, so there are no numbers or words to write down. You sign by tapping the card to your phone, and a Backup card can sign for you if the card is ever lost.
 
-#### _Family Seed_
+### Why Xaman does not show your account secret
 
-A 29 character string of numbers and letters starting with the letter "s".
+Showing an account secret on a screen puts it at risk. Anyone nearby can see it, and a harmful app on the phone can read it. Anyone who gets a copy can take everything in the account, and no one can reverse it. Xaman avoids that risk by not showing the secret again once you have written it down.
 
-A typical family seed looks something like this:
+Xaman is a self-custody[^2] wallet, so only you ever hold the secret. Xaman keeps it encrypted on your phone, never sends it anywhere, and uses it only to sign the transactions you approve. XRPL Labs, the company behind Xaman, never has a copy. That also means we cannot recover a lost account secret, freeze your account, or reverse a transaction.
 
-sn3e4r5t6ygtfr5tgy6tr4edse3wq
+A Xaman card goes a step further. Its chip creates the account secret and signs with it, and the secret never leaves the chip. No one can ever see it, including you and Xaman, so there is nothing for anyone to copy.
 
-#### _Mnemonic_
+### Fast onboarding: the one exception
 
-A set of 12, 16 or 24 words chosen from the [BIP 39 list](https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt).
+If you chose fast onboarding when you created your first account, Xaman kept that account's Secret Numbers so you could write them down later. Until you do, the account's Home screen shows a red banner and a red **Back up** button. Tapping **Back up** shows the eight rows one at a time, then asks you to type each row again from your paper. Once every row matches, the banner goes away, and Xaman no longer shows the numbers anywhere.
 
-Each account on the XRPL will have its own account secret and in order to access that account, you need to know the correct account secret.
+If your account still shows the red banner, back it up now. Until you do, you cannot recover the account if your phone is lost, stolen, or damaged. Every screen of the backup is in [_Fast onboarding_](../getting-started-with-xaman/what-is-xaman/fast-onboarding.md).
 
-### **Can I see my account secret in Xumm?**
+### If you need your account secret
 
-Xumm does **not** display account secrets.
+What to do depends on why you need it:
 
-Once your account secret has been imported into Xumm, it is immediately encrypted and there is no way to access, view or export it. In the case of the secret numbers, they were only displayed once so if they are lost or destroyed, there is no way to access the account they belong to.
+* **You want to check the secret you wrote down: test it.** Xaman can show you which account a secret belongs to without adding it, as [_How to Test or Verify your Account Secret_](how-to-test-your-account-secret.md) shows.
+* **You lost it, but the account still has Full access: move to a new account.** Create a new account, write down its secret, and move your funds across while you can still sign. The other options are in _I've lost my account secret_.
+* **You want to use the account in another wallet: use the secret on your paper.** Xaman cannot export it, but the secret you wrote down works in other wallets that support the XRP Ledger. Secret Numbers may need converting to a Family Seed first: open [_What happens to my account if Xaman shuts down?_](../getting-started-with-xaman/what-is-xaman/what-happens-to-my-account-if-xaman-shuts-down.md) and go to its _Moving your account to another wallet_ section.
+* **You created the account in another app: ask that app.** Some wallets and platforms keep a copy or offer their own recovery. Xaman cannot recover a secret that another app created.
+* **Your account came from the CasinoCoin swap: follow its own steps.** Those accounts were created in a different way, as [_How to recover a Casinocoin (CSC) account_](../your-accounts/importing-your-account/how-to-recover-a-casinocoin-csc-account.md) explains.
 
-If your XRPL account was created in an application other than Xumm, (e.g. - website, application, wallet), it is possible that there is a way to view or access the account secrets, but it would depend on if they have some kind of backup or recovery method.
+If you post online that you lost your account secret, expect messages from people offering to recover it for a fee. This is a [recovery scam](#user-content-fn-3)[^3]. No tool or person can work out an account secret from an r-address[^4], so anyone who promises it is after your money.
 
-## Frequently asked Questions
+{% hint style="danger" %}
+Anyone who offers to show, recover, or export your account secret is trying to take your funds. Paying them or following their steps only adds to what you lose. Never pay a recovery fee, and never share an account secret.
+{% endhint %}
 
-#### **Can I see my account secret on my Xumm (Tangem) card?**
+### Frequently asked questions
 
-When you first activate a Xumm (Tangem) card, an account secret is generated **on the card.** There is no opportunity to view the account secret and it is not displayed. It is encrypted on the card and can not be viewed.
+**Can Xaman support show me my account secret?**
 
-#### **Some wallets display their account secrets, why doesn't Xumm?**
+No. Xaman never has a copy of your account secret, so our support team cannot see it or send it to you. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
 
-Once you enter your account secret into Xumm, it is encrypted so you can trust that no one, not you, not us, not anyone can view it. We choose not to display your account secret because there are several scenarios where displaying your account secret could be dangerous (think compromised phone, malware, viruses, malicious apps, spyware, etc.) Our main focus is protecting your assets and one of the ways we do this is by **not** displaying your account secret under any circumstances.
+**Why do some other wallets let me see my account secret again?**
 
-#### **What if I created my XRPL account outside of Xumm?**
+Each wallet makes its own choice. We decided that Xaman should not show it again, since a secret on the screen can be read by a harmful app or seen by someone nearby. The paper you wrote it on is the copy to keep safe.
 
-Depending on how you created your XRPL account, it is possible that the website or application that you used might have kept a copy of your account secret or has the ability to recover it. You can try to contact them and see if they have a recovery option.
+**Can I see the account secret on my Xaman card?**
 
-#### **I created my XRPL account during the CasinoCoin swap...**
+No. The secret is created inside the card's chip and never leaves it, so no app can show it, including Xaman. If a card is lost, your Backup card can still sign for your Primary account, as [_Xaman cards_](../xaman-cards/xaman-tangem-cards.md) explains.
 
-Accounts that were created during the CasinoCoin swap used a slightly different method of generating an account secret. You can read all about this here:
+**Can I take a screenshot of my Secret Numbers while Back up shows them?**
 
-<table data-view="cards"><thead><tr><th align="center"></th><th data-hidden></th><th data-hidden></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="files"></th></tr></thead><tbody><tr><td align="center">How to Recover a CasinoCoin account</td><td></td><td></td><td><a href="../your-accounts/importing-your-account/how-to-recover-a-casinocoin-csc-account.md">how-to-recover-a-casinocoin-csc-account.md</a></td><td><a href="../.gitbook/assets/Castle.png">Castle.png</a></td></tr></tbody></table>
+No. Xaman blocks screenshots by default, and a photo or screenshot can end up in a cloud backup or be read by a harmful app. Write the numbers on paper, and keep the paper somewhere only you can reach.
 
-#### **I have lost my account secret, what can I do?**
+Not sure which of these fits your situation? Tell us what happened, and we will help you work out your next step.
 
-We have an article that explains your options. You can review it here:
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
-* [I lost my secret numbers! What can I do?](https://support.xumm.app/hc/en-us/articles/360018166319)
+### See also
+
+* [I've lost my account secret](ive-lost-my-account-secret.md)
+* [How to Test or Verify your Account Secret](how-to-test-your-account-secret.md)
+* [Fast onboarding](../getting-started-with-xaman/what-is-xaman/fast-onboarding.md)
+* [What happens to my account if Xaman shuts down?](../getting-started-with-xaman/what-is-xaman/what-happens-to-my-account-if-xaman-shuts-down.md)
+* [Self-custody 101: staying safe with Xaman](../getting-started-with-xaman/what-is-xaman/self-custody-101-staying-safe-with-xaman.md)
+* [Xaman cards](../xaman-cards/xaman-tangem-cards.md)
+* [How to recover a Casinocoin (CSC) account](../your-accounts/importing-your-account/how-to-recover-a-casinocoin-csc-account.md)
+* [Recovery scams](../scams-and-staying-safe/recovery-scams.md)
+
+[^1]: A public network, run by independent computers around the world, that records who owns what. XRP is its native coin.
+
+[^2]: You alone hold the keys to your account. No company, including Xaman, can move, freeze, or recover your funds for you.
+
+[^3]: A scam that targets people who have lost crypto, promising to get it back for a fee.
+
+[^4]: Your account's address on the XRP Ledger. It always starts with "r", and it is safe to share.
