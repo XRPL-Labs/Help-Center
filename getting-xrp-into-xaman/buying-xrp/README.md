@@ -24,6 +24,8 @@ Every partner works in a different set of countries and accepts different ways t
 3. Review the partners listed under **Supported providers**.
 4. Tap **Open** next to the partner you want to use.
 
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FTLvQ7EUtlHqqwZiMpPpa%2Fbuy-sell-xrp-supported-providers%402x.png?alt=media&#x26;token=139b07e1-559a-49dc-93f7-78d492ffd4f1" alt="The Buy/Sell XRP xApp listing supported partners, each with an Open button" width="461"><figcaption><p>Partners appear for the country or currency you select</p></figcaption></figure>
+
 The partner's own xApp opens inside Xaman. Partners under **Unsupported providers** are not available where you live, based on the country or currency you selected.
 
 ### Buy XRP from the partner
