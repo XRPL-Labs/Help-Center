@@ -1,136 +1,112 @@
 ---
 description: >-
-  What the service fees are, which transactions they apply to, and why Xaman
-  charges them.
+  Which transactions have a service fee, how much it is, and why Xaman charges
+  it
 ---
 
-# Understanding Xaman Service Fees
+# Understanding Xaman service fees
 
-**Xaman is a feature-complete, secure wallet for the XRP Ledger and Xahau. A small service fee on certain transactions is how we keep building it, running the infrastructure, and supporting you. This page explains the fees, what is free, and how the fees work.**
+Xaman is free to download, and most of what you do in it is free too. A small service fee on some transactions, such as swaps and very large payments, is how XRPL Labs keeps building Xaman, runs its servers, and pays for support. This article lists which transactions are free, which ones have a fee, and how to check the fee before you sign.
+
+The rates on this page are current as of December 2026. Xaman can change them, and the **Review transaction** screen shows the fee for your transaction before you sign, with one exception: a limit order that waits on the DEX pays its fee when it fills.
 
 ### Transactions that are free
 
-Most transactions are free. These transactions do not incur a service fee:
+Most transactions have no service fee at all, including these:
 
-* Sending XRP or tokens up to $50,000 USD in value
+* Sending XRP or tokens worth up to $50,000
 * Receiving any amount of XRP or tokens
-* Creating or changing trust lines (TrustSet)
-* Removing trust lines
+* Sending any amount to another account you manage in Xaman
+* Creating, changing, or removing [Trust Lines](#user-content-fn-1)[^1]
 * Canceling offers
-* Deleting an account on the XRP Ledger
-* Minting and listing NFTs
-* Trading NFTs
+* Deleting an XRP Ledger account
+* Minting, listing, and trading NFTs
 * Creating and voting on AMMs
-* Changing account settings (AccountSet)
-* Sending funds to an account you manage in Xaman
+* Changing account settings
 
 ### Transactions with a service fee
 
 A service fee applies to transactions that use extra processing or trading resources.
 
-**Trading: 0.8%**
+#### Trading: 0.8%
 
-* Token swaps
-* AMM deposits and withdrawals
-* Market trades on the XRP Ledger DEX
+Token swaps, AMM deposits and withdrawals, and trades on the XRP Ledger DEX have a 0.8% service fee. A swap is only charged when the trade actually moves value, so a swap that did nothing costs no service fee. A limit order that waits on the DEX pays its fee when it fills, rather than when you sign.
 
-Note: If you place a swap, the service fee is only charged when the trade actually moves value, so you won't pay a service fee on a swap that did nothing.
+#### Yield products: 0.5%
 
-**Yield products: 0.5%**
+Depositing into a supported yield product has a 0.5% service fee. Xaman shows which yield products are supported when you deposit. Withdrawals, reward claims, and receiving funds have no service fee.
 
-* Deposits into supported yield products
-* The app shows you which yield products are available when you deposit
-* Does not apply to withdrawals, reward claims, or receiving funds
+#### Pathfinding payments: 0.15 XRP
 
-**Pathfinding payments: 0.15 XRP**
+A pathfinding payment, which pays someone in a different currency than the one you send, has a fixed service fee of 0.15 XRP. Xaman needs extra calculation to find the best route for it.
 
-* A fixed fee for pathfinding payments. These need extra calculation to find the best route for the transaction.
+#### High-value payments: 0.1% or 0.07%
 
-**High-value payments: 0.1% or 0.07%**
+Sending XRP or tokens worth more than $50,000 has a 0.1% service fee, and more than $100,000 has a 0.07% service fee. The thresholds count everything sent between the same two accounts within a rolling 12-hour window, so several payments to the same account in that time count together. Payments to another account you manage in Xaman are always free, at any amount.
 
-* Payments over $50,000 USD have a 0.1% service fee.
-* Payments over $100,000 USD have a 0.07% service fee.
-* These thresholds apply to large-value movements between the same source and destination within a rolling 12-hour window.
+### Checking the fee before you sign
 
-### Why This Model Exists
+Every transaction shows a **Network & Service Fee** line on the screen where you sign it: **Review transaction** for most transactions, or **Summary** when you send XRP or tokens from Xaman. That line is the total in XRP: the [network fee](#user-content-fn-2)[^2] plus the Xaman service fee. To see the two parts separately, follow these steps.
 
-This fee structure brings Xaman in line with industry standards used by wallets across the XRP Ledger, Ethereum, and Solana ecosystems. By using a transparent per-use fee model, Xaman ensures:
+1. On the **Review transaction** or **Summary** screen, tap the info icon beside **Network & Service Fee**. <br>
 
-* A sustainable and independent financial model
-* No arbitrary limitations or access restrictions
-* Users pay based on actual usage
+<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FGKEC93I6k8YTIvwNl3aG%2Ffees-review-transaction-swap%402x.png?alt=media&#x26;token=57c1e871-d9df-4a15-8cf2-436b81bc6b6f" alt="The Review transaction screen for a swap, with the Network &#x26; Service Fee line and its info icon" width="457"><figcaption><p>The total includes the network fee and the service fee</p></figcaption></figure>
 
-These principles support Xaman's mission to deliver best-in-class self-custodial security, ongoing innovation, and continued growth.
+2.  The **Fees** sheet opens. Check the amount next to **Service Fee**.\
+    <br>
 
-For more details, visit: [Building a Sustainable Future for Xaman](https://xaman.app/blog/building-a-sustainable-future-for-xaman-introducing-monetization-and-revenue-sharing)
+    <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FJBw9YLXqiMGNEn8Issp3%2Ffees-sheet-service-fee%402x.png?alt=media&#x26;token=cacef3c5-ef40-4fb9-aee9-a56235cb18d6" alt="The Fees sheet, with the three network fee speeds and the Service Fee amount" width="452"><figcaption><p>                             The Fees sheet shows each part on its own</p></figcaption></figure>
+3. To change the network fee speed, select **Low**, **Medium**, or **High**, then tap **Apply**.
+4. Back on the screen you came from, slide to sign: **Slide to accept** on **Review transaction**, or **Slide to send** on **Summary**.
 
-#### Where you will see the service fee in Xaman
-
-Every transaction that has a service fee shows a **Network & Service Fee** line on the **Review transaction** screen. The line shows the total in XRP. That total is made of two parts: the XRP Ledger network fee, and the Xaman service fee.
-
-To see the two parts separately:
-
-1. On the **Review transaction** screen, tap the info icon next to the **Network & Service Fee** line.
-
-<div align="left"><figure><img src="../../.gitbook/assets/fee_trade_518.png" alt="" width="290"><figcaption></figcaption></figure></div>
-
-2. In the **Fees** sheet, the total is broken down:
-
-* **Network fee** : the fee paid to the XRP Ledger. You can choose the speed: Low, Medium, or High.
-* **Service fee** : our fee for the transaction. The amount is already calculated and shown.
-
-<div align="left"><figure><img src="../../.gitbook/assets/fee_breakdown.png" alt="" width="300"><figcaption></figcaption></figure></div>
-
-3. If you want a different network fee speed, select it and tap **Apply**.
-4. Return to the **Review transaction** screen. Slide to accept to sign, or close to cancel.
-
-Here is an example from a token swap. The trading rate is 0.8%. The service fee is 0.8% of the XRP-equivalent value of the moved value of the trade:
+Here is an example from swapping 1 XRP for RLUSD, at the 0.8% trading rate. The service fee is 0.8% of the XRP value that the trade actually moved:
 
 | Part                                             | Amount       |
 | ------------------------------------------------ | ------------ |
-| Service fee                                      | 3.172372 XRP |
+| Service fee                                      | 0.008 XRP    |
 | Network fee (Low)                                | 0.000012 XRP |
-| Total shown on the **Review transaction** screen | 3.172384 XRP |
+| Total shown on the **Review transaction** screen | 0.008012 XRP |
 
-If a transaction qualifies for a service fee, you will always see it before you sign.
+If you would rather not see service fee events in your activity list, open **Settings** > **General** and turn on **Hide Service Fee events**. This only hides the events from the list, and any fee a transaction has still applies.
 
-If you do not want service fee events to show in your activity list, you can hide them. In **Settings**, go to **General** and turn on **Hide Service Fee events**. This only hides the events in the list. The fee still applies when a transaction has one.
+### Why Xaman charges a service fee
+
+Instead of limiting features or charging for access, Xaman charges a small fee on some transactions. That fee pays for the app, the servers and backup systems, the security work, and the support team, and it keeps XRPL Labs independent. You pay only when you use a transaction that has a fee, at the rates on this page. To read how XRPL Labs made this choice, see its blog post [_Building a Sustainable Future for Xaman_](https://xaman.app/blog/building-a-sustainable-future-for-xaman-introducing-monetization-and-revenue-sharing).
 
 ### Frequently asked questions
 
-**What is the difference between a Xaman service fee and an XRP Ledger network fee?**
+**What is the difference between a service fee and a network fee?**
 
-Every transaction on the XRP Ledger pays a small network fee to the network. That fee is separate from the Xaman service fee.
+The network fee is a tiny amount of XRP that every transaction on the XRP Ledger pays, and it goes to no one, including us. The Xaman service fee goes to Xaman, and only some transactions have one. The **Fees** sheet shows each one on its own.
 
-* **Network fee** : paid to the XRP Ledger. It is small. It applies to every transaction.
-* **Xaman service fee** : paid to Xaman. It applies only to certain transactions. This page is about our fees.
+**Do I pay a fee to send XRP or tokens?**
 
-The exact service fee for your transaction is shown in the app before you confirm it. You always see the amount before you sign.
-
-**I am sending less than $50,000. Do I pay a fee?**
-
-No. Sending XRP or tokens up to $50,000 USD in value is free.
-
-**I want to send more than $50,000 to an account I manage in Xaman. Do I pay a fee?**
-
-No. Sending funds to an account you manage in Xaman does not incur a service fee, even over $50,000.
-
-**I want to send more than $50,000 out of my Xaman account to another address. Do I pay a fee?**
-
-Yes. A payment of XRP or tokens with a value over $50,000 USD from your Xaman account to another address has a 0.1% service fee. A payment over $100,000 USD has a 0.07% service fee. The app shows the exact fee before you sign.
+Not for most payments. Sending XRP or tokens worth up to $50,000 is free, and so is sending any amount to another account you manage in Xaman. A payment worth more than $50,000 to someone else has a 0.1% service fee, and more than $100,000 has a 0.07% service fee.
 
 **The fee was small last time. Why is it larger now?**
 
-The fee depends on the size of the transaction. A larger transaction has a larger fee. The rate did not change. Only the size of your transaction changed. The app always shows the exact fee before you sign, so you can check it each time.
+The fee depends on the size of the transaction, so a larger transaction has a larger fee. The rate did not change, only the size of your transaction. You can check the exact fee on the **Review transaction** screen each time.
 
-**Where does the service fee go?**
+**Why did I not see a service fee when I placed my limit order?**
 
-The service fee goes to Xaman. It funds the software, the servers and backup systems, the security work, and the support team. It is separate from the small network fee that every transaction pays to the XRP Ledger.
+A limit order that waits on the DEX pays its service fee when it fills, not when you sign. If part of the order fills, the fee applies to the part that filled. Your **Events** screen shows the fee once it is paid.
 
-**I didn't know Xaman had service fees. Can I get a refund?**
+**I did not know Xaman had service fees. Can I get a refund?**
 
-Xaman has charged a service fee on covered transactions since **September 2024**, when monetization was introduced with Xaman v3.0.
+Xaman has charged a service fee on some transactions since September 2024, when Xaman 3.0 introduced it. Apart from waiting limit orders, the **Review transaction** screen shows the fee before you sign, and you only sign a transaction if you choose to. We do not refund service fees.
 
-In addition, the app displays the network fee and service fee before you sign any transaction. You only sign a transaction if you choose to.
+Not sure whether a transaction you are planning has a service fee? Tell us what you would like to do, and we will help.
 
-We do not issue refunds for our service fees.
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
+
+### See also
+
+* [What is Xaman?](./)
+* [Swapping tokens from the Home screen](../../using-the-xaman-app/swapping-tokens-from-the-home-screen.md)
+* [DEX Trade](../../xapps/xaman-xapps/dex-trade.md)
+* [Path Finding](../../xapps/xaman-xapps/path-finding.md)
+* [Fees in the Flare xApp](../../earning-yield-with-flare/using-the-flare-xapp/fees-in-the-flare-xapp.md)
+
+[^1]: Your account's permission to hold a specific token from a specific issuer. Each one adds to your reserve while it exists.
+
+[^2]: A tiny amount of XRP paid with every transaction. It is destroyed, not paid to anyone, which protects the network from spam.
