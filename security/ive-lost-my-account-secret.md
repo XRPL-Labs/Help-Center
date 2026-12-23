@@ -14,12 +14,12 @@ You cannot find the place where you wrote down your account secret. You may stil
 
 Your account secret is the only key to your account, and it comes in one of these forms:
 
-* **Secret Numbers:** eight rows of six digits, labeled A to H, if you created the account in Xaman. The last digit of each row is a check digit, so Xaman tells you straight away if a row is mistyped.
+* **Secret Numbers:** eight rows of six digits, labeled A to H, if you created the account in Xaman.&#x20;
 * **Family Seed:** a code that starts with the letter "s".
 * **Mnemonic:** a list of 12, 16, or 24 words.
-* **Xaman card:** the secret is created on the card's chip and never leaves it, so there is nothing to write down. The card itself is the key.
+* **Xaman card:** the account secret is created inside the card's chip and never leaves it, so there are no numbers or words to write down.
 
-The XRP Ledger has no administrator and no back door, so nobody can look up or reset an account secret. Xaman is a self-custody[^1] wallet, which means only you ever held the secret, and we cannot recover it, freeze the account, or reverse a transaction. Xaman also never shows a secret again after setup, so that a thief who takes your phone cannot read it. [_Can I view or export my account secret?_](can-i-view-export-my-account-secret.md) explains that choice.
+The XRP Ledger has no administrator and no back door, so nobody can look up or reset an account secret. Xaman is a self-custody[^1] wallet, which means only you ever held the secret, and we cannot recover it, freeze the account, or reverse a transaction. Xaman also does not show a secret again once it is safely on paper, so a thief who takes your phone cannot read it. To see why Xaman works this way, read [_Can I view or export my account secret?_](can-i-view-export-my-account-secret.md).
 
 ### What you can do
 
@@ -40,7 +40,7 @@ Your funds have moved once they show in the new account. NFTs move with a transf
 
 #### If your account is on a Xaman card
 
-The card is the key, so there are no Secret Numbers to lose. If you still have the card, tap it to sign as usual, and keep it somewhere safe. If the card is lost or damaged,[ _Lost or damaged cards_](../xaman-cards/lost-or-damaged-cards.md) explains what to do, including how a Backup card gets you back in.
+The card is the key, so there are no Secret Numbers to lose. If you still have the card, tap it to sign as usual, and keep it somewhere safe. If the card is lost or damaged, [_Lost or damaged cards_](../xaman-cards/lost-or-damaged-cards.md) explains what to do, including how a Backup card gets you back in.
 
 #### If your account has a regular key
 
@@ -68,13 +68,13 @@ People will offer to recover your account secret for a fee. Nobody can do that, 
 
 If you are unsure which option fits, we are happy to help you work it out. Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it.
 
-<a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Open the Xaman Support xApp</a>
+
 
 ### Frequently asked questions
 
 **Can Xaman show me my account secret?**
 
-No. Xaman never displays an account secret after setup, so a thief who takes your phone cannot read it either. If you can still sign, the first option under _What you can do_ is the way forward.
+No. Once your account secret is safely on paper, Xaman does not show it again, so a thief who takes your phone cannot read it either. The one exception is an account set up with fast onboarding that you have not backed up yet: its red **Back up** button still shows the Secret Numbers. If you can still sign, the first option under _What you can do_ is the way forward.
 
 **I can prove the account is mine with ID. Does that not make a difference?**
 
@@ -88,9 +88,13 @@ A bank or an exchange holds your money for you, in an account it created and con
 
 Picture a building with about 340 undecillion apartments, one for every possible account secret, each with its own lock. Every secret is a key that opens exactly one apartment, and Xaman goes straight to the one your key opens. If that apartment is empty, the key belongs to a different account than the one you are looking for, however sure you are of it. A single mistyped character, a word from the wrong list, or a secret from another account all lead to a different, empty account.
 
+Not sure which option fits your situation? Tell us what happened, and we will help you work it out.
+
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
+
 ### See also
 
-* [_Can I view or export my account secret?_](can-i-view-export-my-account-secret.md)
+* [Can I view or export my account secret?](can-i-view-export-my-account-secret.md)
 * [How to Test or Verify your Account Secret](how-to-test-your-account-secret.md)
 * [Lost or damaged cards](../xaman-cards/lost-or-damaged-cards.md)
 * [Rekeying your XRP Ledger account](how-to-rekey-your-account.md)
