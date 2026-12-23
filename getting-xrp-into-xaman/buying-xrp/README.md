@@ -4,33 +4,27 @@ description: How to buy XRP in Xaman through one of our partners
 
 # Buying XRP
 
-### Background
-
 Xaman does not sell XRP[^1] itself. Instead, it works with partners that do, companies that sell crypto where they are allowed to, and you reach them without leaving the app. You pay the partner, and the partner sends the XRP to your own account on the [XRP Ledger (XRPL)](#user-content-fn-2)[^2]. Your XRP never passes through Xaman, and Xaman never handles your money.
 
-This article explains how to find a partner that works where you live, what happens when you buy, and who can help if something goes wrong. Buying in Xaman is available on the XRP Ledger only.&#x20;
+This article explains how to find a partner that works where you live, what happens when you buy, and who can help if something goes wrong. Buying in Xaman is available on the XRP Ledger only, not on Xahau. If you would rather buy on an exchange, the _Other ways to get XRP_ section covers that too.
 
 ### Before you get started
+
+Check that you have both of these in place:
 
 * An XRP Ledger account in Xaman, to receive the XRP.
 * An ID document. Most partners check who you are before your first purchase, a step called KYC[^3].
 
 ### Choose a partner
 
-Every partner works in a different set of countries and accepts different ways to pay, such as cards, bank transfers, or mobile wallets. Rather than making you check each one, the Buy/Sell XRP xApp[^4] shows you which partners serve the country or currency you choose. Some partners list buying and selling separately, such as **Moonpay Buy** and **Moonpay Sell**, so pick the one for buying.
+Every partner works in a different set of countries and accepts different ways to pay, such as cards, bank transfers, or mobile wallets. Rather than making you check each one, the **Buy/Sell XRP** xApp[^4] shows you which partners serve the country or currency you choose. Some partners list buying and selling separately, such as **Moonpay Buy** and **Moonpay Sell**, so pick the one for buying.
 
-1. On the **Home** screen, tap **Buy** next to XRP. The [**Buy/Sell XRP**](https://xumm.app/detect/xapp:xumm.buysellxrp) xApp opens.
+1. On the **Home** screen, tap **Buy** next to XRP. The [**Buy/Sell XRP**](https://xaman.app/detect/xapp:xumm.buysellxrp) xApp opens.
 2. Under **Select your country or currency**, select your country or currency.
 3. Review the partners listed under **Supported providers**.
 4. Tap **Open** next to the partner you want to use.
 
 The partner's own xApp opens inside Xaman. Partners under **Unsupported providers** are not available where you live, based on the country or currency you selected.
-
-> **\[IMAGE PLACEHOLDER]**
->
-> * **Description:** The Buy/Sell XRP xApp with a country selected, cropped to the country selector and the first two cards under Supported providers. One standard arrow pointing at the country selector.
-> * **Caption:** Partners appear for the country or currency you select
-> * **Alt text:** The Buy/Sell XRP xApp listing supported partners, each with an Open button
 
 ### Buy XRP from the partner
 
@@ -39,12 +33,12 @@ From here, the partner takes over, and its screens are its own. Most partners as
 When the purchase is complete, the partner sends the XRP to your account. You can check that it arrived on the **Home** screen, where your balance goes up, and on the **Events** screen, where the payment appears.
 
 {% hint style="danger" %}
-Fake buying sites and fake support agents ask for account secrets. Anyone who has your account secret can take everything in your account. Buy only through the [Buy/Sell XRP](https://xumm.app/detect/xapp:xumm.buysellxrp) xApp, and never share your account secret with anyone, including a partner.
+Fake buying sites and fake support agents ask for account secrets. Anyone who has your account secret can take everything in your account. Buy only through the [Buy/Sell XRP](https://xaman.app/detect/xapp:xumm.buysellxrp) xApp, and never share your account secret with anyone, including a partner.
 {% endhint %}
 
 ### Other ways to get XRP
 
-You can also buy XRP on a crypto exchange and send it to your Xaman account. The Help Center has step-by-step guides for many exchanges in [_Sending from an exchange_](../how-to-activate-a-new-xrpl-account/sending-from-an-exchange/). Each exchange sets its own rules and fees, so read them before you sign up.
+You can also buy XRP on a crypto exchange and send it to your Xaman account. The Help Center has step-by-step guides for many exchanges in [_Sending from an exchange_](../how-to-activate-a-new-xrpl-account/sending-from-an-exchange/), and [_Sending XRP to your Xaman account_](../../sending-receiving-and-cashing-out/sending-xrp-to-xaman.md) explains what to enter on any exchange. Each exchange sets its own rules and fees, so read them before you sign up.
 
 ### Frequently asked questions
 
@@ -58,16 +52,20 @@ The partner you bought from. Each partner handles its purchases from start to fi
 
 **Can I sell XRP the same way?**
 
-Yes. The Buy/Sell XRP xApp also lists partners that buy XRP from you, such as **Moonpay Sell**. See [Cashing out your XRP](../../sending-receiving-and-cashing-out/cashing-out-your-xrp.md) for the steps.
+Yes. The **Buy/Sell XRP** xApp also lists partners that buy XRP from you, such as **Moonpay Sell**. To see the steps, read [_Cashing out your XRP_](../../sending-receiving-and-cashing-out/cashing-out-your-xrp.md).
 
 Crypto assets can change in value. This article explains how the feature works and is not financial advice.
+
+Not sure which partner to use, or stuck on a purchase? Tell us where you live and what happened, and we will help.
+
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
 ### See also
 
 * [Cashing out your XRP](../../sending-receiving-and-cashing-out/cashing-out-your-xrp.md)
 * [Sending from an exchange](../how-to-activate-a-new-xrpl-account/sending-from-an-exchange/)
-
-We offer several easy ways to purchase XRP from the Xaman platform. Take a minute to read through the following options and determine which one best meets your needs.
+* [Sending XRP to your Xaman account](../../sending-receiving-and-cashing-out/sending-xrp-to-xaman.md)
+* [Activating your XRP Ledger account](../how-to-activate-a-new-xrpl-account/)
 
 [^1]: The native coin of the XRP Ledger. Every account needs some to exist, and every transaction pays a tiny fee in XRP.
 
