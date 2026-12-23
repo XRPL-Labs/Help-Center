@@ -48,16 +48,16 @@ Sending XRP or tokens worth more than $50,000 has a 0.1% service fee, and more t
 
 Every transaction shows a **Network & Service Fee** line on the screen where you sign it: **Review transaction** for most transactions, or **Summary** when you send XRP or tokens from Xaman. That line is the total in XRP: the [network fee](#user-content-fn-2)[^2] plus the Xaman service fee. To see the two parts separately, follow these steps.
 
-1. On the **Review transaction** or **Summary** screen, tap the info icon beside **Network & Service Fee**. <br>
+1.  On the **Review transaction** or **Summary** screen, tap the info icon beside **Network & Service Fee**.
 
-<figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FGKEC93I6k8YTIvwNl3aG%2Ffees-review-transaction-swap%402x.png?alt=media&#x26;token=57c1e871-d9df-4a15-8cf2-436b81bc6b6f" alt="The Review transaction screen for a swap, with the Network &#x26; Service Fee line and its info icon" width="457"><figcaption><p>The total includes the network fee and the service fee</p></figcaption></figure>
+    <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FGKEC93I6k8YTIvwNl3aG%2Ffees-review-transaction-swap%402x.png?alt=media&#x26;token=57c1e871-d9df-4a15-8cf2-436b81bc6b6f" alt="The Review transaction screen for a swap, with the Network &#x26; Service Fee line and its info icon" width="457"><figcaption><p>The total includes the network fee and the service fee</p></figcaption></figure>
+2.  The **Fees** sheet opens. Check the amount next to **Service Fee**.
 
-2.  The **Fees** sheet opens. Check the amount next to **Service Fee**.\
-    <br>
-
-    <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FJBw9YLXqiMGNEn8Issp3%2Ffees-sheet-service-fee%402x.png?alt=media&#x26;token=cacef3c5-ef40-4fb9-aee9-a56235cb18d6" alt="The Fees sheet, with the three network fee speeds and the Service Fee amount" width="452"><figcaption><p>                             The Fees sheet shows each part on its own</p></figcaption></figure>
+    <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FJBw9YLXqiMGNEn8Issp3%2Ffees-sheet-service-fee%402x.png?alt=media&#x26;token=cacef3c5-ef40-4fb9-aee9-a56235cb18d6" alt="The Fees sheet, with the three network fee speeds and the Service Fee amount" width="452"><figcaption><p>The Fees sheet shows each part on its own</p></figcaption></figure>
 3. To change the network fee speed, select **Low**, **Medium**, or **High**, then tap **Apply**.
 4. Back on the screen you came from, slide to sign: **Slide to accept** on **Review transaction**, or **Slide to send** on **Summary**.
+
+
 
 Here is an example from swapping 1 XRP for RLUSD, at the 0.8% trading rate. The service fee is 0.8% of the XRP value that the trade actually moved:
 
