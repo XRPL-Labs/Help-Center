@@ -1,89 +1,106 @@
 ---
-description: >-
-  Self-custody means you, and only you, control your funds. That is the freedom
-  Xaman is built on. The cost of that freedom is responsibility, and
-  responsibility matters more than usual.
+description: The habits that protect your account from scams aimed at self-custody users
 ---
 
-# Self-Custody 101: Staying Safe with Xaman
+# Self-custody 101: staying safe with Xaman
 
-This guide gives you the rules that will keep you safe. Read it. Take it seriously. The basics here will defeat almost every scam currently aimed at self-custody users.
+Self-custody means you, and only you, control your funds. No bank, exchange, or company can freeze your account or move your XRP, and that includes Xaman. The other side of that freedom is that no one can step in when something goes wrong, so good habits matter. None of them is hard, and together they protect you from the scams aimed at people who hold their own keys.
 
-#### The one rule that matters above all others
+Your XRP and tokens live in your own account on the [XRP Ledger (XRPL)](#user-content-fn-1)[^1], not with Xaman. If self-custody is new to you, [_Understanding self-custody_](understanding-self-custody.md) explains how it differs from an account at a bank or an exchange. This article picks up from there, with the one rule that matters most and the habits that keep you safe. It also covers what to do if something has already gone wrong.
 
-Your **Secret Numbers** are the keys to your account. Anyone who has them can control your funds. Completely. Irreversibly. (If you imported an account, its secret may be a Family Seed or Mnemonic instead. Everything in this guide applies to those too.)
+### Never share your account secret
 
-> **Never share your Secret Numbers with anyone. Not Xaman. Not a website. Not an xApp. Not a developer, validator, exchange. Not anyone, anywhere, for any reason.**
+Your [account secret](#user-content-fn-2)[^2] is the key to your account. It is the Secret Numbers you wrote down when you created the account in Xaman, or the Family Seed or Mnemonic of an account you imported. Anyone who has it can move everything in your account, from any wallet and any phone, and no one can undo what they do. Keep it on paper, somewhere only you can reach, and never type it into a website, another app, or a message.
 
-If someone asks for them, they are trying to steal from you. That is the entire test. There is no exception, no special case, no real support process that ever needs them.
+This one rule protects you from more scams than any other. A scammer may pose as Xaman support, an exchange, a developer, or a validator, or promise you a reward or the return of lost funds. Sooner or later, though, the story leads to the same request. No real service ever needs your account secret, so the request itself tells you who you are dealing with.
 
-Xaman does not have a copy of yours and cannot recover them for you, because that is the whole point of self-custody.
+{% hint style="danger" %}
+Anyone who has your account secret can take everything in your account, and no one can reverse it. Scammers ask for it in many disguises, including as Xaman support. Never share it with anyone, for any reason.
+{% endhint %}
 
-This single rule blocks the majority of scams hitting self-custody users today.
+### What self-custody means for you
 
-#### What self-custody actually means
+When you keep money in a bank, or crypto on an exchange, that company holds it for you. It can also freeze or restrict your access whenever it decides to. With Xaman, your funds stay in your own account, and only you hold its key. Xaman keeps your account secret encrypted on your phone and never sends it anywhere, and XRPL Labs, the company behind Xaman, never has a copy. On a [Xaman card](#user-content-fn-3)[^3], the secret never leaves the card's chip at all.
 
-When you keep money in a bank, the bank holds it. When you keep crypto on an exchange like Coinbase or Binance, the exchange holds it. In both cases, someone else has custody of your funds, and they can freeze, block, or restrict your access whenever they decide to.
+That control comes with responsibility. Xaman cannot recover a lost account secret, freeze your account, or reverse a transaction, and neither can anyone else. Once the XRP Ledger confirms a transaction, it is permanent. Take a moment with every request you sign, and treat your account secret like the key to your savings, since that is what it is.
 
-Xaman is different. Your private key (your Secret Numbers) is encrypted and stored only inside a separate secure, encrypted chip on your phone, inside a secure area we call the Vault. No bank, no government, no exchange, and not even XRPL Labs can touch it. We do not have a copy. We cannot reset it. We cannot recover it for you.
+Your account does not depend on Xaman either. Your funds stay on the XRP Ledger whatever happens to any app. Your account secret lets you reach them from another wallet if you ever need to. To see how that works, read [_What happens to my account if Xaman shuts down?_](what-happens-to-my-account-if-xaman-shuts-down.md)
 
-That is the freedom. The responsibility is that there is no one to call if something goes wrong. Once a transaction is signed and confirmed on the ledger, it is permanent. No one can reverse it. Not us, not Ripple, not the government.
+### How to spot a scam
 
-This is not meant to alarm you. It is meant to set the right expectations, so you treat your Secret Numbers and your sign approvals with the seriousness they deserve.
+Scams aimed at self-custody users change their wording all the time, but most follow a few familiar patterns. Once you know them, they become much easier to recognize:
 
-For the background on custodial and self-custodial accounts, see [Understanding self-custody](https://help.xaman.app/app/getting-started-with-xaman/what-is-xumm/understanding-self-custody). Your account also doesn't depend on Xaman, since your funds live on the ledger: see [What happens to my account if Xaman shuts down?](https://help.xaman.app/app/learning-more-about-xaman/what-happens-to-my-account-if-xaman-shuts-down)
+* **Fake support.** Someone on X, Telegram, Instagram, Discord, or YouTube says they are from Xaman and offers to help. We do not offer support on social media, so a message like this never comes from us.
+* **Fake airdrops and giveaways.** A post or message says you have won something, and you only need to connect your wallet and sign to claim it. Xaman does not run airdrops, and a real airdrop[^4] never needs your account secret or a signature to claim it.
+* **Fake websites.** A phishing[^5] site copies a real one, often with a single letter changed in its address, and paid ads sometimes promote it. Bookmark the sites you use, rather than searching for them and clicking the first result.
+* **Impersonated people.** Accounts pretend to be well-known founders, developers, or members of our team. The real people do not message you first.
+* **Panic messages.** A message says your account is at risk and you must act right now. A real problem with your account is never solved by sharing your account secret or signing something in a hurry.
+* **Payments with a message.** A tiny payment arrives with a link or instructions in its memo[^6]. The payment itself cannot harm your account, but following the link or the instructions can.
+* **Offers to recover lost funds.** Soon after a loss, someone offers to get your crypto back for a fee. Only law enforcement can recover stolen funds, so anyone else who promises it is running a second scam, as [_Recovery scams_](../../scams-and-staying-safe/recovery-scams.md) explains.
 
-#### How to spot the scams hitting self-custody users
+### Habits that keep you safe
 
-You do not need to memorize every variant. They almost all follow the same shapes:
+Most scams fail against a handful of habits, as long as you keep them every time:
 
-* **Fake support accounts.** Someone on X, Telegram, Instagram, Discord, or YouTube claims to be from Xaman. They DM you offering help. **We do not provide support on social media. Ever.** Anyone DMing you as "Xaman Support" is a scammer.
-* **Fake airdrops and giveaways.** A post or DM says you have won, qualified, or been selected, and you just need to "verify your wallet". Real airdrops never ask for your Secret Numbers.
-* **Fake websites.** A site that looks identical to a real one, sometimes with a single letter changed in the URL. Often promoted through paid ads. Bookmark the real ones. Do not search and click.
-* **Impersonations of well-known people in crypto.** Fake founders, fake developers, fake team members. The real ones do not DM you first.
-* **"Account compromised" panic messages.** A message claims your funds are at risk and demands you act immediately. Real account issues are never resolved by handing over your keys.
-* **Spam transactions with malicious memos.** A small unsolicited transaction lands in your account with a link or instructions. The transaction itself is harmless. Following the instructions is not.
+* **If you did not start it, do not engage.** Treat unexpected messages, payments, and offers of help as suspicious until you have checked them.
+* **If it sounds too good to be true, it is.** Guaranteed returns, free tokens, and special allocations do not arrive from strangers in your messages.
+* **Slow down.** Every scam tries to rush you, and a few minutes to think are often enough to see through it.
+* **Read every request before you sign.** Each [sign request](#user-content-fn-7)[^7] shows what it will do, such as its type, its destination, and its amount. If any part is unclear, do not sign it.
+* **Check every address.** Xaman's website is `xaman.app`, and some older links still use `xumm.app`. Check a site's address character by character before you sign in, scan a code, or sign anything.
+* **Protect your phone.** Keep it updated, lock it with a strong passcode, and install apps only from the App Store or Google Play. Never install a screen-sharing or remote-access app because someone asks you to.
+* **Consider a Xaman card for larger balances.** A card creates its account secret inside its chip, so no app on your phone can copy it. To learn how cards work, read [_Xaman cards_](../../xaman-cards/xaman-tangem-cards.md).
 
-#### The rules that keep you safe
+### If you think you have been scammed
 
-Six rules, applied consistently, will protect you from almost everything.
+If something has already gone wrong, you are not alone, and there is still a lot you can do. Stop replying to the person involved, close any site they sent you to, and do not sign anything else. From a phone you trust, move anything left in your account to a new account right away. Anyone with your account secret can still sign for it. Then report it to your local police, who can trace stolen funds and ask an exchange to freeze them.
 
-1. **If you did not start it, do not engage.** Unsolicited messages, transactions, offers, and "support" reaching out to you should all be treated as hostile by default.
-2. **If it sounds too good to be true, it is.** Guaranteed yields, free money, exclusive allocations. Real opportunities exist. None of them arrive in your DMs from a stranger.
-3. **Slow down.** Every scam manufactures urgency. The few seconds you take to think kill almost every attempt.
-4. **Read every transaction before you sign it.** Xaman shows you exactly what a transaction will do. Look at the destination, the amount, the type. If anything is unclear, do not approve.
-5. **Verify URLs character by character.** Our only official domain is **xaman.app** (and its subdomains, sometimes xumm.app). Our developer docs live at **docs.xaman.dev**.
-6. **Protect your phone.** Keep it updated. Install apps only from the official App Store or Google Play. Avoid public WiFi for wallet activity. Set a strong device passcode. For larger balances, consider a Xaman (Tangem) card, where your key is generated inside the card chip and physically cannot be extracted or shared. See [Getting started with your new cards](https://help.xaman.app/app/xaman-tangem-cards/getting-started).
+Keep your old phone and any other device you used as they are for now, since the police may need them as evidence. Reset them only when the police say you can. If you are not sure which phone to trust, [_Keeping your devices clean after a scam_](../../scams-and-staying-safe/keeping-your-devices-clean-after-a-scam.md) shows how to set one up without losing what the police need. For every step in detail, follow [_I've been scammed_](../../scams-and-staying-safe/ive-been-scammed.md) from the top.
 
-#### If you think you have been scammed
+### How to reach Xaman
 
-Move quickly. Calmly.
+The Xaman Support xApp is the only official way to reach our support team. It opens inside Xaman, so you always know you are talking to us. To find it, tap **xApps** in the bottom navigation bar, then tap **Xaman Support**. We do not offer support on social media, by email, or by phone. Anyone who contacts you there claiming to be Xaman support is not us.
 
-1. **Stop.** Close the site. Stop replying. Do not sign anything else.
-2. **Move whatever funds remain to a new account.** If your Secret Numbers may have leaked, treat the old account as lost. Create a new account in Xaman and transfer your remaining assets there. (You can also [re-key](../../security/how-to-rekey-your-account.md) and [disable the master key](../../security/how-to-disable-the-master-key.md); both options are in our help center.)
-3. **Report it to your local police.** Most countries now have cyber crime or financial crime units that handle blockchain cases. The ledger is public and traceable; law enforcement has tools we do not.
-4. **Identify how it happened** before you continue using the same device. If you cannot, wipe your phone and reinstall apps fresh from official sources. Do not restore from backup.
+Our support team will never ask for your account secret. Anyone who asks for it is trying to take your funds, so never share it. To check whether a website or an account really belongs to Xaman, compare it with the list in [_Official communication channels_](../../scams-and-staying-safe/official-communication-channels.md).
 
-For more information see: [I've been scammed!](../../scams-and-staying-safe/ive-been-scammed.md)
+### Frequently asked questions
 
-We cannot reverse transactions. No one can. What we can do is help you secure what is left.
+**Can Xaman recover my account secret if I lose it?**
 
-#### How to actually reach Xaman
+No. Xaman never has a copy of your account secret, so no one at Xaman can see it or recover it for you. If the account is still in Xaman with **Full access**, you can move your funds to a new account and write down its secret carefully. Every option is in [_I've lost my account secret_](../../security/ive-lost-my-account-secret.md).
 
-This is the gap scammers exploit most:
+**Is it safe to keep a photo of my account secret?**
 
-* **The only official Xaman support is the Xaman Support xApp**, inside the Xaman app. Tap **xApps** at the bottom of the screen, then **Xaman Support**.
-* We do not offer support on X, Telegram, Instagram, email, or phone.
-* Our official X accounts (announcements only, not support) are **@XamanWallet**, **@XamanHelp**, and **@xrpllabs**.
+No. Harmful apps can scan your photos for a picture of an account secret. A photo can also end up in a cloud backup without you noticing. Write it on paper instead, and keep the paper somewhere only you can reach.
 
-If a "support agent" reaches out to you anywhere else, it is not us.
+**Someone from Xaman messaged me on social media. Is it really you?**
 
-#### Final word
+No. We do not offer support on social media, and our support team does not message people first. Do not reply, and do not click anything they send. If you want to check, ask us in the Xaman Support xApp, and tell us about the account so we can warn others.
 
-Self-custody is freedom. Bad actors are always lurking, and you are the target, but they are also predictable. Once you know the shapes, you can spot them in seconds.
+Not sure whether a message or request is genuine? Ask us before you act, and we will help you check it.
 
-Hold on to your freedom carefully.
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
-Stay sharp. Protect each other.
+### See also
 
-— The Xaman team
+* [Understanding self-custody](understanding-self-custody.md)
+* [What happens to my account if Xaman shuts down?](what-happens-to-my-account-if-xaman-shuts-down.md)
+* [Security in Xaman](../../security/security-in-xaman.md)
+* [I've been scammed](../../scams-and-staying-safe/ive-been-scammed.md)
+* [Keeping your devices clean after a scam](../../scams-and-staying-safe/keeping-your-devices-clean-after-a-scam.md)
+* [Recovery scams](../../scams-and-staying-safe/recovery-scams.md)
+* [Official communication channels](../../scams-and-staying-safe/official-communication-channels.md)
+* [Xaman cards](../../xaman-cards/xaman-tangem-cards.md)
+
+[^1]: A public network, run by independent computers around the world, that records who owns what. XRP is its native coin.
+
+[^2]: The secret that controls your account, as Secret Numbers, a Family Seed, or a Mnemonic. Never share it with anyone.
+
+[^3]: A physical card with a secure chip that creates and keeps an account secret. The secret never leaves the card.
+
+[^4]: Free tokens sent to many accounts at once. A real one never asks for your account secret or a signature to claim it.
+
+[^5]: A fake website, message, or app that copies a real one, to trick you into signing something or sharing your account secret.
+
+[^6]: An optional note attached to a payment. It is not the same as a Destination Tag.
+
+[^7]: A transaction an app or website prepares and sends to Xaman for you to review. Nothing happens unless you sign it.

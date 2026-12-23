@@ -9,7 +9,7 @@
   * [Where are your funds stored?](getting-started-with-xaman/what-is-xaman/where-are-your-funds-stored.md)
   * [Common misconceptions](getting-started-with-xaman/what-is-xaman/common-misconceptions.md)
   * [What happens to my account if Xaman shuts down?](getting-started-with-xaman/what-is-xaman/what-happens-to-my-account-if-xaman-shuts-down.md)
-  * [Self-Custody 101: Staying Safe with Xaman](getting-started-with-xaman/what-is-xaman/self-custody-101-staying-safe-with-xaman.md)
+  * [Self-custody 101: staying safe with Xaman](getting-started-with-xaman/what-is-xaman/self-custody-101-staying-safe-with-xaman.md)
   * [Understanding Xaman service fees](getting-started-with-xaman/what-is-xaman/understanding-the-xaman-service-fee.md)
   * [Installing Xaman](getting-started-with-xaman/what-is-xaman/installing-xaman.md)
   * [Your first XRP Ledger account](getting-started-with-xaman/what-is-xaman/your-first-xrp-ledger-account.md)
