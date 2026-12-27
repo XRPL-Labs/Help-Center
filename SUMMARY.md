@@ -87,7 +87,7 @@
 * [How to create a USDC Trust Line](tokens-trust-lines-and-nfts/how-to-create-a-usdc-trust-line.md)
 * [Adding an Icon/Logo to a Trust Line in Xaman](tokens-trust-lines-and-nfts/adding-an-icon-logo-to-a-trust-line-in-xaman.md)
 * [Token freezes and clawback](tokens-trust-lines-and-nfts/token-freezes-and-clawback.md)
-* [Xaman & AMM](tokens-trust-lines-and-nfts/xaman-and-amm.md)
+* [AMM pools on the XRP Ledger](tokens-trust-lines-and-nfts/xaman-and-amm.md)
 * [How Non-Fungible Tokens (NFTs) work on the XRP Ledger](tokens-trust-lines-and-nfts/nfts/README.md)
   * [How to Burn an NFT](tokens-trust-lines-and-nfts/nfts/nft-burn-process.md)
 

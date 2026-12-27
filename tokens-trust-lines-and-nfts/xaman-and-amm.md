@@ -1,91 +1,78 @@
 ---
-description: All about Xaman and the AMM amendment
+description: What an AMM pool is, how Xaman works with one, and how to stay safe
 ---
 
-# Xaman & AMM
+# AMM pools on the XRP Ledger
 
-On March 22, 2024, the AMM amendment was implemented on the XRP Ledger mainnet.&#x20;
+An automated market maker (AMM[^1]) pool holds two assets side by side, such as XRP and a stablecoin, and lets anyone trade one for the other at a rate a formula sets. AMM pools are built into the [XRP Ledger (XRPL)](#user-content-fn-2)[^2] itself, so they work without a company in the middle. Xaman can sign every kind of AMM transaction, and it already uses AMM pools behind the scenes when you swap. This article explains how pools work, where Xaman fits in, and what to check before you put assets into one.
 
-On the same day, Xaman v2.8 was released to support it.
+### How an AMM pool works
 
-This article answers some frequently asked questions about AMM.
+Each pool holds a pair of assets, and the XRP Ledger has at most one pool for each pair. When someone trades, they add one asset to the pool and take the other out, and the pool's formula sets the rate from how much of each it holds. Every trade also pays a small trading fee, which stays in the pool. The assets in a pool come from people who add them, and anyone can do that.
 
-### **What is AMM?**
+When you add assets, the pool gives you [LP tokens](#user-content-fn-3)[^3], which represent your share of it. As the pool collects trading fees, your share is worth a little more. When you take your assets out, you return the LP tokens and receive your share of both assets, which may be in a different mix from what you put in.
 
-Put simply, Automated Market Makers (AMMs) work by pooling two tokens together to form a liquidity pool. Each AMM holds a pool of two assets which enables users to swap between them at an exchange rate set by a formula.
+### Why a pool can lose value
 
-For more information, here are a couple of good resources:
+Adding assets to a pool is not risk free. If the price of one asset rises or falls a lot against the other, trading shifts the mix of assets you own, and your share can end up worth less than if you had simply held the two assets. The trading fees you earn may or may not make up the difference. Treat a pool as a way to earn trading fees with real risk, never as guaranteed income, and be wary of anyone who promises a steady return from one.
 
-{% embed url="https://xrpl.org/docs/concepts/tokens/decentralized-exchange/automated-market-makers/" %}
+A pool with a token in it also depends on that token's issuer[^4]. Depending on its settings, an issuer may be able to freeze its token or claw it back, and if one of a pool's assets is frozen, the LP tokens for that pool are frozen too. [_Token freezes and clawback_](token-freezes-and-clawback.md) explains what an issuer can do.
 
-{% embed url="https://learn.xrpl.org/course/deep-dive-into-xrpl-defi/lesson/what-is-an-automated-market-maker-amm/" %}
+### Where Xaman fits in
 
-### What role does Xaman play in AMMs?
+Xaman signs AMM transactions the same way it signs any other XRP Ledger transaction. When you use the **Swap** button on your **Home** screen, Xaman Swap finds a path through the XRP Ledger's DEX[^5] and AMM pools for you, so you may already be trading with pools without knowing it. [_Xaman Swap_](../xapps/xaman-xapps/xaman-swap.md) explains how a swap works.
 
-Beginning with version 2.8, Xaman fully supports AMM transaction signing on the XRP Ledger. &#x20;
+Xaman itself has no way to add assets to a pool. To do that, you use an AMM interface: a website or xApp that prepares AMM transactions for you to sign in Xaman. We do not recommend any particular interface, so the choice is yours, and the next section explains what to check.
 
-### That sounds just like the way you support other XRPL amendments such as NFTs.
+### Choosing an AMM interface
 
-Exactly. When the NFT amendment was implemented on the XRPL, Xaman (formerly Xumm) supported transaction signing for NFT transactions.
+An AMM interface asks you to sign transactions that move your assets, which makes it a natural target for copycat sites. A few checks make a big difference:
 
-Shortly after implementation, several NFT platforms appeared in the community providing NFT marketplaces, NFT minting, exchanges, sales, marketing, technical support, etc. These NFT platforms specialized in NFTs and many of them worked with us to create various xApps in Xaman.&#x20;
+* **Find it yourself.** Type an address you already know, or follow a link from the project's own channels, rather than one from a direct message, an ad, or a reply on social media.
+* **Read every sign request.** Xaman shows what each [sign request](#user-content-fn-6)[^6] does before you sign it. If it would send your assets somewhere you did not expect, reject it.
+* **Know who runs it.** A service with a public team, a track record, and its own support is easier to trust than one that appeared last week.
 
-In the case of the AMM amendment, there are already several companies who have created AMM user interfaces. Those interfaces will allow you to interact with the various liquidity pools on the XRPL. while we continue to focus on our area of expertise.... namely keeping your account secrets safe and secure.
+If you are weighing up a service you have not used before, [_Trust in the XRPL community_](../scams-and-staying-safe/trust-in-the-xrpl-community.md) goes through these checks in more detail.
 
-### Are there any AMM user interfaces that you recommend?
+{% hint style="danger" %}
+Any site or app that asks for your account secret is trying to take your funds. With it, they control your account and everything in it. An AMM interface only ever needs you to sign in Xaman, so never type your account secret anywhere.
+{% endhint %}
 
-AMM is still very new and while there are a few companies offering AMM user interfaces, we are going to wait and see how they manage their pools (and their users) before we offer any recommendations.
+### Frequently asked questions
 
-In the meantime, here's a list of companies that offer AMM interfaces:
+**How much can I earn from an AMM pool?**
 
-* [https://dexfi.pro](https://dexfi.pro)   (link to xApp -> [https://xumm.app/detect/xapp:dexfi.pro](https://xumm.app/detect/xapp:dexfi.pro) )
-* [https://orchestra.finance/](https://orchestra.finance/)
-* [https://xpmarket.com/amm](https://xpmarket.com/amm)
-* [https://anodos.finance/](https://anodos.finance/)
+There is no set amount. What you earn depends on how much trading the pool sees, its trading fee, and how the prices of its two assets move while you are in it. You can come out ahead, or with less than you put in.
 
-### Can I use another AMM interface?
+**Can I use any AMM interface I like?**
 
-You are free to use whichever AMM interface you like, but please be vigilant when deciding. There are bound to be _**scam sites**_ out there so make sure you do your research before choosing.
+Yes. Every interface works with the same pools on the XRP Ledger, so the interface you choose does not change the pool itself. Choose carefully, though, using the checks in the _Choosing an AMM interface_ section.
 
-### How do I provide liquidity to an AMM pool?
+**How do I report AMM earnings or losses on my taxes?**
 
-Once you have selected an AMM interface, you should work with them to learn how to use it. They will have instructions on how to participate in the various liquidity pools, what . Try reaching out to their customer service team for specific instructions on how to do that.
+Each country has its own rules for crypto gains and losses, including from AMM pools, and a tax professional in your country can tell you what to report. If they need your account's history, [_Taxes and your XRPL/Xahau accounts_](../your-accounts/taxes-and-your-xrpl-account.md) explains how to export it.
 
-### How much passive income can I expect to receive by participating in an AMM pool?
+Crypto assets can change in value. This article explains how the feature works and is not financial advice.
 
-Liquidity pools are not a guaranteed path to consistent income and should not be viewed as a 'get rich quick" investment. AMM's are complicated and often volatile investment instruments that can sometimes lead to passive income but other times, can lead to a complete loss of invested assets.
+Still have questions about AMM pools? Tell us what you are trying to do, and we will help.
 
-We strongly recommend that you seek financial advice before investing in an AMM liquidity pool. Any AMM provider that guarantees consistent passive income should be avoided.
+<p align="center"><a href="https://xaman.app/detect/xapp:xumm.support-md" class="button primary">Get help from Xaman Support</a></p>
 
-### How do I report AMM earnings/losses on my taxes?
+### See also
 
-Each country will have their own rules when calculating gains/losses related to funds invested in AMMs. It is up to you to contact a tax professional in your country to determine the necessary reporting requirements.
+* [Xaman Swap](../xapps/xaman-xapps/xaman-swap.md)
+* [Trust in the XRPL community](../scams-and-staying-safe/trust-in-the-xrpl-community.md)
+* [Token freezes and clawback](token-freezes-and-clawback.md)
+* [Staking and earning yield with Xaman](../earning-yield-with-flare/does-xaman-offer-staking.md)
 
-### Is there a step by step guide to getting started with AMM on the XRPL?
+[^1]: Automated Market Maker: a pool of two assets on the XRP Ledger that anyone can trade with or add to.
 
-No, not really.
+[^2]: A public network, run by independent computers around the world, that records who owns what. XRP is its native coin.
 
-The first thing to do is to install the latest version of Xaman. Doing this will give you the ability to sign AMM transaction types on the XRPL.
+[^3]: A token you receive for adding assets to an AMM pool. It represents your share of that pool.
 
-Next you should do some research and investigate some of the AMM user interfaces in the community. This list above is a good starting place.
+[^4]: The account that creates a token. Anyone can be an issuer, and any issuer can give a token any name.
 
-Once you have decided on one, they should have a "Getting started" guide explaining how to use their services.
+[^5]: The XRP Ledger's built-in marketplace, where you can trade XRP and tokens straight from your account.
 
-### I created my own token. How do I get my token added to an AMM pool?
-
-You can find instructions on how create an AMM for a given asset pair:
-
-{% embed url="https://xrpl.org/docs/tutorials/how-tos/use-tokens/create-an-automated-market-maker/" %}
-
-
-
-
-
-
-
-
-
-
-
-
-
+[^6]: A transaction an app or website prepares and sends to Xaman for you to review. Nothing happens unless you sign it.
