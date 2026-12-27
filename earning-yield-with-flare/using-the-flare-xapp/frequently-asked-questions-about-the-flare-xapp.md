@@ -6,7 +6,7 @@ description: >-
 
 # Frequently asked questions about the Flare xApp
 
-The **Flare XRPFi Yield** xApp lets you earn yield on XRP from your XRP Ledger (XRPL) account. This article answers common questions about how it works. For the full picture, see [_The Flare XRPFi Yield xApp_](the-flare-xrpfi-yield-xapp.md).
+The **Flare XRPFi Yield** xApp lets you earn yield on XRP from your XRP Ledger (XRPL) account. This article answers common questions about how it works. For the full picture, see [_The Flare XRPFi Yield xApp_](/broken/pages/ui5gl3BJKTPPbRc4PkkZ).
 
 ### About the xApp
 
@@ -106,7 +106,7 @@ Crypto assets can change in value. This article explains how the feature works a
 
 ### See also
 
-* [The Flare XRPFi Yield xApp](the-flare-xrpfi-yield-xapp.md)
+* [The Flare XRPFi Yield xApp](/broken/pages/ui5gl3BJKTPPbRc4PkkZ)
 * [Depositing XRP with the Flare xApp](depositing-xrp-with-the-flare-xapp.md)
 * [Fees in the Flare xApp](fees-in-the-flare-xapp.md)
 * [Break-even time in the Flare xApp](break-even-time-in-the-flare-xapp.md)

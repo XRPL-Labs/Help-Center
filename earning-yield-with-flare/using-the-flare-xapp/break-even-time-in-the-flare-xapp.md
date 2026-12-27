@@ -67,7 +67,7 @@ Crypto assets can change in value. This article explains how the feature works a
 
 * [Fees in the Flare xApp](fees-in-the-flare-xapp.md)
 * [Depositing XRP with the Flare xApp](depositing-xrp-with-the-flare-xapp.md)
-* [The Flare XRPFi Yield xApp](the-flare-xrpfi-yield-xapp.md)
+* [The Flare XRPFi Yield xApp](/broken/pages/ui5gl3BJKTPPbRc4PkkZ)
 
 ***
 

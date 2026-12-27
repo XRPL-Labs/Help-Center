@@ -184,7 +184,7 @@
 * [Staking and earning yield with Xaman](earning-yield-with-flare/does-xaman-offer-staking.md)
 * [Xaman and the Flare network](earning-yield-with-flare/xaman-and-the-flare-network.md)
 * [Using the Flare xApp](earning-yield-with-flare/using-the-flare-xapp/README.md)
-  * [The Flare XRPFi Yield xApp](earning-yield-with-flare/using-the-flare-xapp/the-flare-xrpfi-yield-xapp.md)
+  * [Flare Smart Accounts xApp](earning-yield-with-flare/using-the-flare-xapp/flare-smart-accounts-xapp.md)
   * [Fees in the Flare xApp](earning-yield-with-flare/using-the-flare-xapp/fees-in-the-flare-xapp.md)
   * [Depositing XRP with the Flare xApp](earning-yield-with-flare/using-the-flare-xapp/depositing-xrp-with-the-flare-xapp.md)
   * [Break-even time in the Flare xApp](earning-yield-with-flare/using-the-flare-xapp/break-even-time-in-the-flare-xapp.md)

@@ -85,7 +85,7 @@ Crypto assets can change in value. This article explains how the feature works a
 
 ### See also
 
-* [The Flare XRPFi Yield xApp](the-flare-xrpfi-yield-xapp.md)
+* [The Flare XRPFi Yield xApp](/broken/pages/ui5gl3BJKTPPbRc4PkkZ)
 * [Fees in the Flare xApp](fees-in-the-flare-xapp.md)
 * [Understanding Xaman Service Fees](../../getting-started-with-xaman/what-is-xaman/understanding-the-xaman-service-fee.md)<br>
 
