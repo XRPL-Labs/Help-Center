@@ -45,7 +45,7 @@ No. We do not know Flare wallets well enough to give an honest recommendation, a
 
 **How do I contact Flare support?**
 
-We are glad to help with Flare questions through the Xaman Support xApp, our only official support channel, so start there. For details only Flare can see, its support page, [_Technical Support (Flare)_](https://flare.network/resources/technical-support) \[VERIFY LINK], sends questions about Flare Smart Accounts and FAssets to Flare's Telegram channel. The **Flare Smart Accounts** xApp's details in the xApps directory also link to Flare's Discord. If you join either one, be wary of anyone who messages you privately to offer help, since scammers often pose as support staff. Xaman does not offer support through social media, and our support team will never ask for your account secret.
+We are glad to help with Flare questions through the Xaman Support xApp, our only official support channel, so start there. For details only Flare can see, its support page, [_Technical Support (Flare)_](https://flare.network/resources/technical-support), sends questions about Flare Smart Accounts and FAssets to Flare's Telegram channel. The **Flare Smart Accounts** xApp's details in the xApps directory also link to Flare's Discord. If you join either one, be wary of anyone who messages you privately to offer help, since scammers often pose as support staff. Xaman does not offer support through social media, and our support team will never ask for your account secret.
 
 Crypto assets can change in value. This article explains how the feature works and is not financial advice.
 
