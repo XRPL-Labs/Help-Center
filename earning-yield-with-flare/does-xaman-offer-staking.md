@@ -27,7 +27,7 @@ This is not staking, even though it can look similar. Your XRP is converted rath
 
 #### AMM pools on the XRP Ledger
 
-The XRP Ledger has built-in automated market maker (AMM[^5]) pools, each holding two assets that anyone can trade with. When you add assets to a pool, you earn a share of the trading fees it collects. The value of what you put in can also go down, especially when the price of one asset moves a lot against the other. To learn more, [_Xaman & AMM_](../tokens-trust-lines-and-nfts/xaman-and-amm.md) answers common questions about AMM pools in Xaman.
+The XRP Ledger has built-in automated market maker (AMM[^5]) pools, each holding two assets that anyone can trade with. When you add assets to a pool, you earn a share of the trading fees it collects. The value of what you put in can also go down, especially when the price of one asset moves a lot against the other. To learn more, [_AMM pools on the XRP Ledger_](../tokens-trust-lines-and-nfts/xaman-and-amm.md) answers common questions about AMM pools in Xaman.
 
 #### Balance Adjustment on Xahau
 
@@ -50,7 +50,7 @@ Still have questions about earning with Xaman? Tell us what you are looking at, 
 ### See also
 
 * [Flare Smart Accounts xApp](using-the-flare-xapp/flare-smart-accounts-xapp.md)
-* [Xaman & AMM](../tokens-trust-lines-and-nfts/xaman-and-amm.md)
+* [AMM pools on the XRP LedgerM](../tokens-trust-lines-and-nfts/xaman-and-amm.md)
 * [Balance Adjustment](../xahau/xahau-xapps/balance-adjustment.md)
 * [Token freezes and clawback](../tokens-trust-lines-and-nfts/token-freezes-and-clawback.md)
 
