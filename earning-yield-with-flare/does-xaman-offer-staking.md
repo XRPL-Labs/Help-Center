@@ -50,7 +50,7 @@ Still have questions about earning with Xaman? Tell us what you are looking at, 
 ### See also
 
 * [Flare Smart Accounts xApp](using-the-flare-xapp/flare-smart-accounts-xapp.md)
-* [AMM pools on the XRP LedgerM](../tokens-trust-lines-and-nfts/xaman-and-amm.md)
+* [AMM pools on the XRP Ledger](../tokens-trust-lines-and-nfts/xaman-and-amm.md)
 * [Balance Adjustment](../xahau/xahau-xapps/balance-adjustment.md)
 * [Token freezes and clawback](../tokens-trust-lines-and-nfts/token-freezes-and-clawback.md)
 
