@@ -61,7 +61,7 @@ No. You can send, receive, and manage your assets in Xaman without verifying you
 
 **Will Xaman share my identity with anyone?**
 
-Whether an account is verified is not private, since services, xApps, and some explorers can check it. Your personal details are a different matter, and we share them only as our [_Privacy Statement_](https://help.xaman.app/app/about-xaman/where-can-i-find-your-privacy-statement) sets out. That includes Veriff, which runs the identity check for us, and authorities when the law requires or allows it. We keep your KYC data for five years after your verification is complete.
+Whether an account is verified is not private, since services, xApps, and some explorers can check it. Your personal details are a different matter, and we share them only as our [_Privacy Statement_](../about-xaman/where-can-i-find-your-privacy-statement.md) sets out. That includes Veriff, which runs the identity check for us, and authorities when the law requires or allows it. We keep your KYC data for five years after your verification is complete.
 
 **Can Xaman give me a written confirmation or certificate of my KYC?**
 
@@ -88,7 +88,7 @@ Still have questions about verifying your account? Tell us what you need, and we
 * [Understanding self-custody](../getting-started-with-xaman/what-is-xaman/understanding-self-custody.md)
 * [What do "Full" and "Read Only" mean in Xaman?](../getting-started-with-xaman/what-is-xaman/what-do-full-and-read-only-mean-in-xaman.md)
 * [How to convert a Read only account to Full access](../your-accounts/importing-your-account/how-to-convert-a-read-only-account-to-full-access.md)
-* [How to create a RLUSD Trust Line](https://help.xaman.app/app/tokens-trust-lines-and-nfts/how-to-create-a-rlusd-trust-line)
+* [How to create a RLUSD Trust Line](../tokens-trust-lines-and-nfts/how-to-create-a-rlusd-trust-line.md)
 * [What is a blackholed account?](../xrp-ledger-basics/xrp-ledger-concepts/what-is-a-blackholed-account.md)
 
 
