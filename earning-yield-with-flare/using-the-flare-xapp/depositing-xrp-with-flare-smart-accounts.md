@@ -62,7 +62,7 @@ When the mint finishes, your new FXRP appears under **FXRP balance** in **Your P
 1. Tap **Deposit** on the card of the vault you want.
 2. Tap **Deposit**, the option for FXRP you already hold.
 3. Enter the amount of FXRP, or tap **Max**.
-4. Check the fee under **Fees**, then tap **Deposit** \[VERIFY UI LABEL]. The **Review transaction** screen opens.
+4. Check the fee under **Fees**, then tap **Deposit**. The **Review transaction** screen opens.
 5. Check the **Amount** and the **Network & Service Fee**, then slide to accept.
 6. On the xApp's main screen, follow the deposit under **Processing Transactions**.
 
@@ -91,7 +91,7 @@ The xApp waits on **Action needed** until you sign. To try again, tap **Click** 
 
 **Why does my vault show 9.99 FXRP when I deposited 10?**
 
-Your vault position shows the value of your share of the vault, which can come out a hair under the amount you put in. \[Uncertain: the reason, most likely the vault's share price and rounding] As the vault earns, your share grows from there.
+Your vault position shows the value of your share of the vault, which can come out a hair under the amount you put in. As the vault earns, your share grows from there.
 
 **Why is my Realized APY negative right after a deposit?**
 
