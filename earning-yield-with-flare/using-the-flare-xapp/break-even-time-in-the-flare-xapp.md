@@ -2,6 +2,8 @@
 description: >-
   How long the yield on a deposit takes to cover the fees of depositing and
   withdrawing
+hidden: true
+noIndex: true
 ---
 
 # Break-even time in the Flare xApp

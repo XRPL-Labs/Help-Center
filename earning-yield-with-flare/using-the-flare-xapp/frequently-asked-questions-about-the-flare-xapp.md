@@ -2,6 +2,8 @@
 description: >-
   Answers to common questions about depositing, earning, and withdrawing with
   the Flare xApp
+hidden: true
+noIndex: true
 ---
 
 # Frequently asked questions about the Flare xApp

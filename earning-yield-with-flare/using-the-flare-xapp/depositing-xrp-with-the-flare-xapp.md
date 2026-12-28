@@ -1,5 +1,7 @@
 ---
 description: How to deposit XRP into the Flare yield vault, and what each signature does
+hidden: true
+noIndex: true
 ---
 
 # Depositing XRP with the Flare xApp

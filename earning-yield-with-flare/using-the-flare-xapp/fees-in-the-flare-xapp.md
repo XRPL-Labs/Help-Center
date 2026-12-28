@@ -1,5 +1,7 @@
 ---
 description: The fees you pay to deposit, hold, and withdraw XRP with the Flare xApp
+hidden: true
+noIndex: true
 ---
 
 # Fees in the Flare xApp
