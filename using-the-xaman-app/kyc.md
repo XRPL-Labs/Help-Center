@@ -47,8 +47,6 @@ Verification works only for an account you can sign for, since your signature is
 6. Sign[^8] the transaction.
 7. Follow the steps in the xApp to verify your identity with Veriff. These usually include a photo of your ID document and one of yourself.
 
-**\[Uncertain: how the reader knows verification worked, and how long it usually takes. Waiting on the KYC screenshots item in the to-do list.]**
-
 <figure><img src="https://3221812686-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMiHAzvIPISVuuzt0AeOR%2Fuploads%2FV2qt7rxRNb3T1FbrljFU%2Fxaman-kyc-start.png?alt=media&#x26;token=bfd4a7e5-fabd-45c9-b5a9-44750d490cd6" alt="The Xaman KYC xApp, asking you to verify your account by signing a transaction and paying the 15 RLUSD KYC fee, with a Continue: Verify account button" width="297"><figcaption><p>Check the account under Your account before you continue</p></figcaption></figure>
 
 {% hint style="danger" %}
