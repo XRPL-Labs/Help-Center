@@ -4,7 +4,7 @@ description: What KYC is, and why you might choose to verify your identity in Xa
 
 # How to verify your identity (KYC)
 
-KYC stands for Know Your Customer: the checks a company runs to confirm who someone is. In Xaman, verifying your identity is optional. Xaman is a self-custody[^1] wallet, so you hold your own keys, and you can send, receive, and manage your assets without ever verifying who you are. Some people choose to verify anyway, and this article explains why, what you need, and how it works.
+KYC stands for Know Your Customer: the checks a company runs to confirm who someone is. In Xaman, verifying your identity is optional. Xaman is a self-custody[^1] wallet, so you hold your own keys and can send, receive, and manage your assets without verifying who you are. Some people choose to verify anyway, and this article explains why, what you need, and how it works.
 
 Banks, payment companies, and other regulated financial services must check who their customers are before they do business with them. These checks help keep fraud and crime out of the financial system. Many governments now apply the same rules to crypto, which is why most exchanges ask you to complete KYC when you sign up. Rules for self-custody wallets differ from country to country and are still changing, so you may meet identity checks more often in the future.
 
@@ -26,7 +26,7 @@ Verifying links your identity to an [XRP Ledger](#user-content-fn-4)[^4] account
 
 Xaman works with Veriff, a professional identity verification company, to check your document and your photo. Veriff sees your ID, never your keys. Verification works by signing a transaction from your account, and a signature proves the account is yours without revealing anything that controls it. That is also why the fee is paid from the account itself: the payment and the proof are the same transaction.
 
-Your verified status stays on the account, even after the ID document you used expires. Verifying does not change how your account works, though. It is still a self-custody account, so Xaman cannot recover a lost account secret, freeze your account, or reverse a transaction.
+Your account stays verified, even after the ID document you used expires. Verifying does not change how your account works, though. It is still a self-custody account, so Xaman cannot recover a lost account secret, freeze your account, or reverse a transaction.
 
 ### Which accounts you can verify
 
@@ -34,7 +34,7 @@ Verification works only for an account you can sign for, since your signature is
 
 * **A Full access account: yes.** Its account secret is in Xaman, so you can sign the KYC transaction from your phone.
 * **An account on a Xaman card: yes.** A card account has **Full access**, so you sign the KYC transaction with your card, the same way you sign any other transaction.
-* **A Read only account: no.** Anyone can add any XRP Ledger account to Xaman in **Read only** mode, so a Read only account does not prove that the account is yours. If the account is yours, [_How to convert a Read only account to Full access_](../your-accounts/importing-your-account/how-to-convert-a-read-only-account-to-full-access.md) explains how to change it.
+* **A Read only account: no.** Anyone can add any XRP Ledger account to Xaman in **Read only** mode, so a Read only account does not prove the account is yours. If the account is yours, [_How to convert a Read only account to Full access_](../your-accounts/importing-your-account/how-to-convert-a-read-only-account-to-full-access.md) explains how to change it.
 * **A blackholed account: no.** No one can sign for a [blackholed account](#user-content-fn-7)[^7], so no one can prove they own it.
 
 ### Verify your identity
