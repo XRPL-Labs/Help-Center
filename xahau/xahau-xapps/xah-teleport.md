@@ -11,7 +11,7 @@ This article covers XAH Teleport for your Xahau account. It walks you through a 
 ### Before you get started
 
 * **The same account in Xaman on both networks, with Full access.** XAH Teleport only moves XAH between the two sides of one r-address, so you need to be able to sign for that account.
-* **An activated Xahau account.** \[Uncertain: confirm whether XAH Teleport can activate a Xahau account, or only send to one that is already active.] If your account is not active on Xahau yet, [_Activating a Xahau account_](../../getting-started-with-xumm/activating-a-xahau-account/) shows you the ways to do it.
+* **An activated Xahau account.** If your account is not active on Xahau yet, [_Activating a Xahau account_](../../getting-started-with-xumm/activating-a-xahau-account/) shows you the ways to do it.
 * **To teleport from the XRP Ledger: XAH tokens from GateHub.** Your XRP Ledger account holds them through a [trust line](#user-content-fn-4)[^4] for GateHub's XAH token. If you do not have one yet, [_How to create a XAH Trust Line in your XRPL account_](../how-to-create-a-xah-trust-line-in-your-xrpl-account.md) walks you through it.
 * **At least 0.5 XAH to teleport.** XAH Teleport does not move smaller amounts.
 * **To teleport to Xahau: no Hooks on your Xahau account.** XAH Teleport does not send XAH into a Xahau account that has Hooks installed. The _Frequently asked questions_ section explains why, and what you can do.
@@ -33,7 +33,7 @@ On Xahau, there is a quicker way in. On the **Home** screen, tap **Teleport** ne
 
 ### Teleport XAH
 
-The XAH Teleport screen shows the network your XAH leaves from at the top, under **From network**, and the network it goes to at the bottom, under **To network**, each with its balance. In between, **Press to Teleport:** offers three set amounts, worked out from your balance: a small amount, about half your balance, and all of it. \[Uncertain: confirm whether the smallest amount is always 10 XAH.] Under them, XAH Teleport shows your daily limit for that direction, and how much of it you can still use.
+The XAH Teleport screen shows the network your XAH leaves from at the top, under **From network**, and the network it goes to at the bottom, under **To network**, each with its balance. In between, **Press to Teleport:** offers three set amounts, worked out from your balance: a small amount, about half your balance, and all of it. Under them, XAH Teleport shows your daily limit for that direction, and how much of it you can still use.
 
 1. Check **From network** and **To network**. The XAH moves from the top network to the bottom one.
 2. To change the direction, tap **Invert direction**.
@@ -108,7 +108,9 @@ Tap **Switch network**, then tap **SWITCH** to confirm. Xaman moves to that netw
 
 **Can I use XAH Teleport to activate my Xahau account?**
 
-No.&#x20;
+No. Your Xahau account has to be active before you use XAH Teleport. If it is not active yet, _Activating a Xahau account_ explains the ways to activate one.
+
+
 
 Crypto assets can change in value. This article explains how the feature works and is not financial advice.
 
