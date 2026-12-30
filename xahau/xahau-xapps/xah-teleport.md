@@ -108,7 +108,7 @@ Tap **Switch network**, then tap **SWITCH** to confirm. Xaman moves to that netw
 
 **Can I use XAH Teleport to activate my Xahau account?**
 
-No. Your Xahau account has to be active before you use XAH Teleport. If it is not active yet, [Activating a Xahau account](../../getting-started-with-xumm/activating-a-xahau-account/) explains the ways to activate one.
+No. Your Xahau account has to be active before you use XAH Teleport. If it is not active yet, [_Activating a Xahau account_](../../getting-started-with-xumm/activating-a-xahau-account/) explains the ways to activate one.
 
 
 
