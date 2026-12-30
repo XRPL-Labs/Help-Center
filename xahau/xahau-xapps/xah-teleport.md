@@ -90,7 +90,7 @@ The account holds less than 0.5 XAH on the network you are sending from, so ther
 
 **Why will XAH Teleport not send XAH into my Xahau account?**
 
-If your Xahau account has Hooks installed, XAH Teleport does not start a teleport into it, and nothing reaches the network. A Hook is a small program attached to a Xahau account, which runs automatically when transactions involve that account. XAH Teleport cannot be sure what a Hook would do with an incoming teleport, so it does not send one. To teleport into that account, its Hooks have to be removed first.&#x20;
+If your Xahau account has Hooks installed, XAH Teleport does not start a teleport into it, and nothing reaches the network. A Hook is a small program attached to a Xahau account, which runs automatically when transactions involve that account. XAH Teleport cannot be sure what a Hook would do with an incoming teleport, so it does not send one. To teleport into that account, its Hooks have to be removed first. If you are not sure how to remove them, contact us through the Xaman Support xApp, and we will help.
 
 **Can I teleport XAH to a different account?**
 
